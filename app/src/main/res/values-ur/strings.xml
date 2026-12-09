@@ -121,7 +121,6 @@
     <string name="action_source">سورس دیکھیں</string>
     <string name="action_translate">ترجمہ کریں</string>
     <string name="title_edit_folder">فولڈر ایڈٹ کریں</string>
-    <string name="msg_delete_folder">کیا آپ یہ فولڈر ڈیلیٹ کرنا چاہتے ہیں؟</string>
     <string name="desc_suggestion">تجاویز</string>
     <string name="desc_home">ہوم</string>
     <string name="desc_menu">مینو</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">آپ کے موجودہ لوکل بک مارکس اور سیٹنگز اوور رائٹ ہو جائیں گی۔ کیا جاری رکھیں؟</string>
     <string name="upload_prompt">آپ کے موجودہ لوکل بک مارکس اور سیٹنگز اپ لوڈ ہو جائیں گی۔ کیا جاری رکھیں؟</string>
     <string name="none">کوئی نہیں</string>
-    <string name="check_permission">اجازت دینے سے انکار کر دیا گیا۔ کیا آپ اسے ابھی سیٹنگز میں سیٹ کرنا چاہیں گے؟</string>
+    <string name="check_permission">%1$s — اجازت دینے سے انکار کر دیا گیا۔ کیا آپ اسے ابھی سیٹنگز میں سیٹ کرنا چاہیں گے؟</string>
     <string name="restore_tabs_hint">کیا آپ پچھلے سیشن کے کھلے ہوئے ٹیبز بحال کرنا چاہتے ہیں؟</string>
     <string name="restore_tabs">ایپ شروع ہونے پر ٹیبز بحال کریں</string>
     <string name="log_page_hint">بلاک کی گئی لسٹ %1$s میں ہے۔\nآپ لسٹ ایڈٹ کر سکتے ہیں، یا کسی بھی آئٹم کو بلاک/ان بلاک کرنے کے لیے اسے دیر تک دبا کر رکھیں۔</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">ڈاؤن لوڈز</string>
     <string name="empty_username_info">براہ کرم اپنا یوزر نیم لکھیں</string>
     <string name="empty_password_info">براہ کرم اپنا پاس ورڈ لکھیں</string>
-    <string name="offline_page_hint">یہ محفوظ کردہ ویب پیجز ہیں۔ آپ آف لائن ہونے پر بھی انہیں کھول سکتے ہیں۔</string>
-    <string name="history_page_hint_when_incognito">جب آپ \"انکوگنیٹو موڈ\" میں ہوں گے تو ہسٹری محفوظ نہیں کی جائے گی۔</string>
     <string name="action_preview">پریویو (Preview)</string>
     <string name="action_page_info">پیج کی معلومات</string>
     <string name="page_info_title">ٹائٹل:</string>
@@ -269,7 +266,7 @@
     <string name="chinese_server">چائنیز</string>
     <string name="global_server">گلوبل</string>
     <string name="server_message">ان سرورز کا ڈیٹا سنک نہیں ہے۔ آپ کو دوبارہ لاگ ان کرنا پڑے گا۔</string>
-    <string name="delete_bookmark_folder_message">فولڈر %1$s کے بک مارکس بھی ڈیلیٹ ہو جائیں گے۔ کیا آپ کو یقین ہے؟</string>
+    <string name="delete_bookmark_folder_message">اس سے %1$s فولڈر اور اس میں موجود بُک مارکس حذف ہو جائیں گے۔</string>
     <string name="action_new">نیا</string>
     <string name="block_hint">بلاک ہو گیا: %1$s\nلاگو کرنے کے لیے ریفریش کریں۔</string>
     <string name="unblock_hint">ان بلاک ہو گیا: %1$s\nلاگو کرنے کے لیے ریفریش کریں۔</string>
@@ -352,7 +349,7 @@
     <string name="move">منتقل کریں</string>
     <string name="done">ڈن (Done)</string>
     <string name="root_folder">روٹ فولڈر (Root folder)</string>
-    <string name="delete_item_message">کیا آپ واقعی %1$s کو ڈیلیٹ کرنا چاہتے ہیں؟</string>
+    <string name="delete_item_message">اس سے %1$s حذف ہو جائے گا۔</string>
     <string name="item_has_been_deleted">\"%1$s\" ڈیلیٹ ہو گیا ہے</string>
     <string name="undo">ان ڈو (Undo)</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">حروف تہجی کے لحاظ سے ترتیب دیتے وقت لسٹ کو سورٹ نہیں کیا جا سکتا</string>
@@ -376,8 +373,6 @@
     <string name="desc_favorite_icon">پسندیدہ کا آئیکن</string>
     <string name="action_save">محفوظ کریں</string>
     <string name="reset_to_default_settings">ڈیفالٹ سیٹنگز پر ری سیٹ کریں</string>
-    <string name="save_data">ڈیٹا بچائیں</string>
-    <string name="save_data_description">مطابقت رکھنے والی ویب سائٹس پر ڈیٹا سیونگ موڈ آن کریں</string>
     <string name="action_manage_favorites">فیورٹ مینیجر</string>
     <string name="check_for_updates">اپ ڈیٹس چیک کریں</string>
     <string name="checking_for_updates">اپ ڈیٹس چیک کی جا رہی ہیں</string>
@@ -433,7 +428,6 @@
     <string name="today_and_yesterday">آج اور کل</string>
     <string name="last_seven_days">پچھلے 7 دن</string>
     <string name="all_time">ہر وقت کی</string>
-    <string name="delete_history_from">ہسٹری ڈیلیٹ کریں</string>
     <string name="save_as_pdf">پی ڈی ایف (PDF) کے طور پر محفوظ کریں</string>
     <string name="export">ایکسپورٹ کریں</string>
     <string name="export_successfully">کامیابی سے ایکسپورٹ ہو گیا</string>
@@ -564,7 +558,6 @@
     <string name="toast_parsing_script">اسکرپٹ پارس ہو رہا ہے…</string>
     <string name="title_add_metadata_block">میٹا ڈیٹا بلاک شامل کریں</string>
     <string name="message_add_metadata_block">اس اسکرپٹ میں میٹا ڈیٹا بلاک نہیں ہے اس لیے اسے محفوظ نہیں کیا جا سکتا۔ کیا آپ اس میں ڈیفالٹ میٹا ڈیٹا بلاک شامل کرنا چاہتے ہیں؟</string>
-    <string name="title_disable_safe_browsing">سیف براؤزنگ آف کریں</string>
     <string name="title_close_all_tabs">تمام ٹیبز بند کریں</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">کیا آپ انکوگنیٹو موڈ آف کرنے سے پہلے تمام ٹیبز بند کرنا چاہتے ہیں؟</string>
     <string name="action_close">بند کریں</string>
@@ -602,13 +595,11 @@
     <string name="message_delete_following_items">کیا آپ واقعی درج ذیل آئٹمز کو ڈیلیٹ کرنا چاہتے ہیں؟</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">ری سیٹ کریں</string>
-    <string name="title_reset_site_conf">سائٹ کنفیگریشن ری سیٹ کریں</string>
-    <string name="message_reset_site_conf">کیا آپ واقعی %1$s کے لیے سائٹ کنفیگریشن ری سیٹ کرنا چاہتے ہیں؟</string>
+    <string name="message_reset_site_conf">اس سے %1$s کی سائٹ کی ترتیبات ری سیٹ ہو جائیں گی۔</string>
     <string name="title_ignore_ssl_warnings">SSL سرٹیفکیٹ کی وارننگز نظر انداز کریں</string>
     <string name="title_ignore_ssl_warnings_description">محتاط رہیں، SSL سرٹیفکیٹ وارننگز کو نظر انداز کرنے سے ویب سائٹ سے کنکشن غیر محفوظ ہو سکتا ہے</string>
     <string name="message_ignore_ssl_warnings">SSL سرٹیفکیٹس ویب سائٹس کی شناخت اور کنکشن کو انکرپٹ (محفوظ) کرنے کے لیے استعمال ہوتے ہیں۔ جب آپ اسے نظر انداز کرتے ہیں تو آپ کا ڈیٹا چوری ہونے کا خطرہ ہوتا ہے۔</string>
     <string name="title_ignore_ssl_warnings_confirmation">میں جانتا ہوں کہ اس سے کنکشن غیر محفوظ ہو سکتا ہے</string>
-    <string name="title_disable_safe_browsing_description">سیف براؤزنگ لنکس کی تصدیق کر کے مالویئر (malware) اور فشنگ (phishing) حملوں سے بچاتی ہے</string>
     <string name="action_close_all_tabs">تمام ٹیبز بند کریں</string>
     <string name="action_close_other_tabs">باقی ٹیبز بند کریں</string>
     <string name="action_close_tabs_to_the_bottom">نیچے والے ٹیبز بند کریں</string>
@@ -756,7 +747,6 @@
     <string name="camera_add_site_exception_allow">کسی خاص سائٹ کو کیمرہ استعمال کرنے کی اجازت دیں۔</string>
     <string name="camera_add_site_exception_block">کسی خاص سائٹ کو کیمرہ استعمال کرنے سے بلاک کریں۔</string>
     <string name="tab_is_closed">ٹیب بند ہے</string>
-    <string name="recently_closed_tabs">بند کیے گئے ٹیبز</string>
     <string name="tabs">ٹیبز</string>
     <string name="tab_settings">ٹیب سیٹنگز</string>
     <string name="show_toast_to_undo_closing_tab">ٹیب بند کرنے کو ان ڈو (undo) کرنے کے لیے ٹوسٹ دکھائیں</string>
@@ -840,7 +830,6 @@
     <string name="disable_webrtc">WebRTC آف کریں</string>
     <string name="lock">لاک (Lock)</string>
     <string name="unlock">ان لاک (Unlock)</string>
-    <string name="delete_items_message">کیا آپ واقعی %1$d آئٹمز ڈیلیٹ کرنا چاہتے ہیں؟</string>
     <string name="pip">پکچر ان پکچر (Picture in picture)</string>
     <string name="game_mode">گیم موڈ</string>
     <string name="game_mode_is_on">گیم موڈ آن ہے، باہر نکلنے کے لیے بیک کی (back key) دو بار دبائیں</string>
@@ -858,8 +847,6 @@
     <string name="update_item_failed">%1$s اپ ڈیٹ ناکام ہو گیا</string>
     <string name="update_scripts_completed">اسکرپٹس اپ ڈیٹ مکمل ہو گیا۔</string>
     <string name="request_item_update">کیا آپ واقعی %1$s کو اپ ڈیٹ کرنا چاہتے ہیں؟</string>
-    <string name="vibrate">وائبریٹ کریں</string>
-    <string name="vibrate_allowed_description">سائٹس کو وائبریٹ کرنے کی اجازت دیں</string>
     <string name="requires">تقاضے (Requires)</string>
     <string name="resources">ریسورسز</string>
     <string name="info_name">نام</string>
@@ -882,14 +869,8 @@
     <string name="no_camera">کوئی کیمرہ نہیں</string>
     <string name="two_row_toolbar">دو لائنوں والا ٹول بار</string>
     <string name="experimental">تجرباتی</string>
-    <string name="blur_effect">بلر ایفیکٹ (Blur effect)</string>
-    <string name="blur_effect_description">ایپ کے لیے بلر ایفیکٹ آن کریں۔ ہو سکتا ہے کچھ فونز اسے سپورٹ نہ کریں۔</string>
-    <string name="show_background_in_settings">سیٹنگز میں بیک گراؤنڈ دکھائیں</string>
-    <string name="show_background_in_settings_toast">یہ اگلی بار سیٹنگز کھولنے پر لاگو ہوگا</string>
     <string name="toolbars_settings">ٹول بارز سیٹنگز</string>
     <string name="user_agent_in_desktop_mode">ڈیسک ٹاپ موڈ میں یوزر ایجنٹ</string>
-    <string name="user_agent_reduction">یوزر ایجنٹ کی کمی</string>
-    <string name="user_agent_reduction_description">یوزر ایجنٹ سے ڈیوائس اور چھوٹے ورژنز کی معلومات ہٹا دیں</string>
     <string name="operation_opendownloads">ڈاؤن لوڈز کھولیں</string>
     <string name="closed_tab">%1$s بند ہو گیا</string>
     <plurals name="tabs_closed">

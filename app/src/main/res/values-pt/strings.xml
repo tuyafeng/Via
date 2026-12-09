@@ -115,7 +115,6 @@
     <string name="action_source">Mostrar Código</string>
     <string name="action_translate">Traduzir</string>
     <string name="title_edit_folder">Editar pasta</string>
-    <string name="msg_delete_folder">Excluir esta pasta?</string>
     <string name="desc_suggestion">sugestão</string>
     <string name="desc_home">início</string>
     <string name="desc_menu">menu</string>
@@ -181,7 +180,7 @@
     <string name="sync_prompt">Isso irá substituir os seus favoritos e configurações locais. Continuar?</string>
     <string name="upload_prompt">Isso carregará os seus favoritos e as configurações locais atuais. Continuar?</string>
     <string name="none">Nenhum</string>
-    <string name="check_permission">Permissão negada. Defini-las nas configurações agora?</string>
+    <string name="check_permission">%1$s — Permissão negada. Defini-las nas configurações agora?</string>
     <string name="restore_tabs_hint">Restaurar as guias não fechadas da última vez?</string>
     <string name="restore_tabs">Restaurar guias quando iniciar</string>
     <string name="log_page_hint">Você pode copiar o link ou domínio a seguir e colá-lo em %1$s para bloqueá-lo com Bloqueio Personalizado.</string>

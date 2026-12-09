@@ -9,6 +9,7 @@
     <string name="action_bookmarks">Bookmarks</string>
     <string name="action_add_bookmark">Add bookmark</string>
     <string name="action_night">Night mode</string>
+    <string name="action_day">Day mode</string>
     <string name="action_copy">Copy link</string>
     <string name="action_block_domain">Block domain</string>
     <string name="action_unblock_domain">Unblock domain</string>
@@ -36,7 +37,7 @@
     <string name="search">Search engine</string>
     <string name="search_hint">Search</string>
     <string name="action_delete">Delete</string>
-    <string name="action_delete_all">Delete all</string>
+    <string name="action_delete_all">Clear</string>
     <string name="action_blank">Blank page</string>
     <string name="agent_chrome">Chrome (PC)</string>
     <string name="agent_ie">Windows (IE 11)</string>
@@ -53,6 +54,7 @@
     <string name="title_edit_bookmark">Edit bookmark</string>
     <string name="action_edit">Edit</string>
     <string name="action_incognito">Incognito mode</string>
+    <string name="action_exit_incognito">Exit incognito</string>
     <string name="action_find">Find in page</string>
     <string name="download_pending">Starting download\u2026</string>
     <string name="cannot_download">It can be downloaded only from \"http\" or \"https\" URLs.</string>
@@ -69,6 +71,7 @@
     <string name="google_url">Google</string>
     <string name="sougou_url">Sogou</string>
     <string name="block_ads">Ad blocking</string>
+    <string name="action_disable_adblock">Disable blocking</string>
     <string name="title_form_resubmission">Form resubmission</string>
     <string name="message_form_resubmission">Would you like to resend the data?</string>
     <string name="message_location">\nWould like to use your location</string>
@@ -120,10 +123,10 @@
     <string name="url_box">URL field content</string>
     <string name="url_box_domain">Domain</string>
     <string name="action_pcview">Desktop site</string>
+    <string name="action_mobile_site">Mobile site</string>
     <string name="action_source">View source</string>
     <string name="action_translate">Translate</string>
     <string name="title_edit_folder">Edit folder</string>
-    <string name="msg_delete_folder">Would you like to delete this folder?</string>
     <string name="desc_suggestion">Suggestion</string>
     <string name="desc_home">Home</string>
     <string name="desc_menu">Menu</string>
@@ -178,7 +181,10 @@
     <string name="sync_prompt">Your current local bookmarks and settings will be overwritten. Continue?</string>
     <string name="upload_prompt">Your current local bookmarks and settings will be uploaded. Continue?</string>
     <string name="none">None</string>
-    <string name="check_permission">Permission denied. Would you like to set it in settings now?</string>
+    <string name="check_permission">Permission required: %1$s. Open settings now?</string>
+    <string name="permission_storage">Storage</string>
+    <string name="permission_local_network">Local network</string>
+    <string name="permission_camera_and_microphone">Camera and microphone</string>
     <string name="restore_tabs_hint">Would you like to restore unclosed tabs from the last session?</string>
     <string name="restore_tabs">Restore tabs on startup</string>
     <string name="log_page_hint">Blocked list is in %1$s.\nYou can edit the list, or long-press the following item to enable/disable its blockade.</string>
@@ -203,6 +209,7 @@
     <string name="action_open_in_background">Open in background</string>
     <string name="cannot_work">It can only work with \"http\" or \"https\" URLs.</string>
     <string name="action_fullscreen">Full-screen</string>
+    <string name="action_exit_fullscreen">Exit full-screen</string>
     <string name="settings_general">General</string>
     <string name="no_bookmark">No bookmarks</string>
     <string name="import_or_export_bookmarks">Import/export bookmarks</string>
@@ -225,8 +232,6 @@
     <string name="action_downloads">Downloads</string>
     <string name="empty_username_info">Please input your username</string>
     <string name="empty_password_info">Please input your password</string>
-    <string name="offline_page_hint">These are saved webpages. You can open them even when you are offline.</string>
-    <string name="history_page_hint_when_incognito">History will not be recorded when you are in \"Incognito mode\".</string>
     <string name="action_preview">Preview</string>
     <string name="action_page_info">Page info</string>
     <string name="page_info_title">Title:</string>
@@ -272,7 +277,7 @@
     <string name="chinese_server">Chinese</string>
     <string name="global_server">Global</string>
     <string name="server_message">The data of these servers are not synchronized. You will be required to log in again.</string>
-    <string name="delete_bookmark_folder_message">Bookmarks in folder %1$s will also be deleted. Are you sure?</string>
+    <string name="delete_bookmark_folder_message">This will delete the folder %1$s and the bookmarks it contains.</string>
     <string name="action_new">New</string>
     <string name="block_hint">Blocked: %1$s\nRefresh to take effect.</string>
     <string name="unblock_hint">Unblocked: %1$s\nRefresh to take effect.</string>
@@ -355,7 +360,10 @@
     <string name="move">Move</string>
     <string name="done">Done</string>
     <string name="root_folder">Root folder</string>
-    <string name="delete_item_message">Are you sure you want to delete %1$s?</string>
+    <string name="delete_item_message">This will delete %1$s.</string>
+    <string name="clear_debug_logs_message">This will clear the debug logs.</string>
+    <string name="password_delete_confirmation">This will delete the saved password for %2$s on %1$s.</string>
+    <string name="no_username">No username</string>
     <string name="item_has_been_deleted">\"%1$s\" has been deleted</string>
     <string name="undo">Undo</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Can not sort the list when sorting alphabetically</string>
@@ -378,9 +386,9 @@
     <string name="clear_website_icon_cache_message">Note that this will clear all the favorite icons on the homepage. Each icon will be downloaded the next time you visit the corresponding website.</string>
     <string name="desc_favorite_icon">Icon of a favorite</string>
     <string name="action_save">Save</string>
+    <string name="reset_menu_message">This will restore the default menu.</string>
+    <string name="reset_context_menu_message">This will restore the default context menu.</string>
     <string name="reset_to_default_settings">Reset to default settings</string>
-    <string name="save_data">Save data</string>
-    <string name="save_data_description">Enable data-savings mode on compatible websites</string>
     <string name="action_manage_favorites">Favorite manager</string>
     <string name="check_for_updates">Check for updates</string>
     <string name="checking_for_updates">Checking for updates</string>
@@ -438,7 +446,7 @@
     <string name="today_and_yesterday">Today and yesterday</string>
     <string name="last_seven_days">Last 7 days</string>
     <string name="all_time">All time</string>
-    <string name="delete_history_from">Delete history from</string>
+    <string name="history_delete_confirmation">This will clear browsing history for %1$s.</string>
     <string name="save_as_pdf">Save as PDF</string>
     <string name="export">Export</string>
     <string name="export_successfully">Exported successfully</string>
@@ -502,7 +510,7 @@
     <string name="message_delete_selected_download_tasks">Delete these download tasks (%1$d in total)?</string>
     <string name="file_name">File name</string>
     <string name="rename">Rename</string>
-    <string name="message_re_download">Are you sure you want to delete the downloaded file and re-download %1$s?</string>
+    <string name="message_re_download">This will delete the existing file and download %1$s again.</string>
     <string name="share_image">Share image</string>
     <string name="action_copy_image">Copy image</string>
     <string name="ssl_warning_insecure_connection_message">Connection to %1$s is not secure:\n%2$s\nProceed anyway?</string>
@@ -629,7 +637,6 @@
     <string name="toast_parsing_script">Parsing script…</string>
     <string name="title_add_metadata_block">Add metadata block</string>
     <string name="message_add_metadata_block">This script has no metadata block so it cannot be saved. Do you want to add a default metadata block to it?</string>
-    <string name="title_disable_safe_browsing">Disable safe browsing</string>
     <string name="title_close_all_tabs">Close all tabs</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Do you want to close all tabs before disabling incognito mode?</string>
     <string name="action_close">Close</string>
@@ -667,13 +674,11 @@
     <string name="message_delete_following_items">Are you sure you want to delete the following items?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Reset</string>
-    <string name="title_reset_site_conf">Reset site configuration</string>
-    <string name="message_reset_site_conf">Are you sure you want to reset site configuration for %1$s?</string>
+    <string name="message_reset_site_conf">This will reset the site settings for %1$s.</string>
     <string name="title_ignore_ssl_warnings">Ignore SSL certificate warnings</string>
     <string name="title_ignore_ssl_warnings_description">Be careful, ignoring ssl certificate warnings may make connection to website insecure</string>
     <string name="message_ignore_ssl_warnings">SSL certificates are used to verify website identities and encrypt connection. It\'s like putting a letter in an envelope and posting it, only you and the website can open envelope and read the letter.\n\nOnce you ignore the SSL warnings, the connection to the website may be insecure, which means that the data transmitted with the website may be stolen. It\'s like putting the letter in a broken envelope and posting it, someone who forged the certificate could open it.</string>
     <string name="title_ignore_ssl_warnings_confirmation">I know this may make connection insecure</string>
-    <string name="title_disable_safe_browsing_description">Safe browsing allows WebView to protect against malware and phishing attacks by verifying the links</string>
     <string name="action_close_all_tabs">Close all tabs</string>
     <string name="action_close_other_tabs">Close other tabs</string>
     <string name="action_close_tabs_to_the_bottom">Close tabs to the bottom</string>
@@ -731,6 +736,9 @@
     <string name="load_skin">Load skin</string>
     <string name="load_skin_failed">Load skin failed</string>
     <string name="skin_changed">Skin changed</string>
+    <string name="skin_icons">Skin icons</string>
+    <string name="skin_icon_ui">Interface icons</string>
+    <string name="skin_icon_menu">Menu icons</string>
     <string name="import_script_from_url">Import script from URL</string>
     <string name="import_script_from_file">Import script from file</string>
     <string name="script_invalid">Script invalid</string>
@@ -777,6 +785,13 @@
     <string name="sync_push_description">Overwrite remote data with local data</string>
     <string name="sync_push_confirm">Are you sure you want to override remote data with local data?</string>
     <string name="sync_pull_description">Overwrite local data with remote data</string>
+    <string name="bookmark_conflict_title">Bookmark conflict</string>
+    <string name="bookmark_conflict_message">Choose a data version. Last cloud update: %1$s.</string>
+    <string name="unknown">Unknown</string>
+    <string name="bookmark_conflict_changed">Bookmarks have changed since this conflict was detected. Sync again to review the latest changes.</string>
+    <string name="bookmark_use_cloud">Cloud</string>
+    <string name="bookmark_use_local">Local</string>
+    <string name="bookmarks_updated">Bookmarks updated</string>
     <string name="sync_pull_confirm">Are you sure you want to override local data with remote data?</string>
     <string name="sync_merge_description">Merge local data with remote data</string>
     <string name="mark_as_ad_expand">Expand</string>
@@ -823,7 +838,6 @@
     <string name="camera_add_site_exception_allow">Allow a specific site to use your camera.</string>
     <string name="camera_add_site_exception_block">Block a specific site to use your camera.</string>
     <string name="tab_is_closed">Tab is closed</string>
-    <string name="recently_closed_tabs">Closed tabs</string>
     <string name="tabs">Tabs</string>
     <string name="tab_settings">Tab settings</string>
     <string name="show_toast_to_undo_closing_tab">Show toast to undo closing tab</string>
@@ -907,7 +921,10 @@
     <string name="disable_webrtc">Disable WebRTC</string>
     <string name="lock">Lock</string>
     <string name="unlock">Unlock</string>
-    <string name="delete_items_message">Are you sure you want to delete %1$d items?</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="one">%1$d selected item will be deleted.</item>
+        <item quantity="other">%1$d selected items will be deleted.</item>
+    </plurals>
     <string name="pip">Picture in picture</string>
     <string name="game_mode">Game mode</string>
     <string name="game_mode_is_on">Game mode is on, press the back key twice to exit</string>
@@ -925,8 +942,6 @@
     <string name="update_item_failed">Update %1$s failed</string>
     <string name="update_scripts_completed">Scripts update completed.</string>
     <string name="request_item_update">Are you sure you want to update %1$s?</string>
-    <string name="vibrate">Vibrate</string>
-    <string name="vibrate_allowed_description">Allow sites to vibrate</string>
     <string name="requires">Requires</string>
     <string name="resources">Resources</string>
     <string name="info_name">Name</string>
@@ -949,15 +964,9 @@
     <string name="no_camera">No camera</string>
     <string name="two_row_toolbar">Two-row toolbar</string>
     <string name="experimental">Experimental</string>
-    <string name="blur_effect">Blur effect</string>
-    <string name="blur_effect_description">Enable blur effect for the app. Some devices may not support it.</string>
-    <string name="show_background_in_settings">Show background in settings</string>
-    <string name="show_background_in_settings_toast">It will take effect the next time you open Settings</string>
     <string name="toolbars_settings">Toolbars settings</string>
     <string name="toolbar">Toolbar</string>
     <string name="user_agent_in_desktop_mode">User-agent in desktop mode</string>
-    <string name="user_agent_reduction">User-agent reduction</string>
-    <string name="user_agent_reduction_description">Remove device information and minor version information from User-agent</string>
     <string name="operation_opendownloads">Open downloads</string>
     <string name="closed_tab">Closed %1$s</string>
     <plurals name="tabs_closed">
@@ -1098,6 +1107,7 @@
     <string name="translation_paused">Translation paused after 5 consecutive HTTP request failures. Tasks retained; click \"Translate\" to continue.</string>
     <string name="open_translation_settings">Open translation settings</string>
     <string name="translation_settings">Translation settings</string>
+    <string name="translation_invalid_response">Invalid response from the translation provider</string>
     <string name="translation_provider_test_idle">Test translation provider connectivity</string>
     <string name="translation_provider_test_testing">Testing translation provider connectivity</string>
     <string name="translation_provider_test_success">Translation provider is available; click to test again</string>

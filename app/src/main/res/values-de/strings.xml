@@ -122,7 +122,6 @@
     <string name="action_source">Quellcode anzeigen</string>
     <string name="action_translate">Übersetzen</string>
     <string name="title_edit_folder">Ordner bearbeiten</string>
-    <string name="msg_delete_folder">Diesen Ordner löschen?</string>
     <string name="desc_suggestion">Vorschlag</string>
     <string name="desc_home">Home</string>
     <string name="desc_menu">Menü</string>
@@ -188,7 +187,7 @@
     <string name="sync_prompt">Bestehende lokale Lesezeichen und Einstellungen werden überschrieben. Fortfahren?</string>
     <string name="upload_prompt">Bestehende lokale Lesezeichen und Einstellungen werden hochgeladen. Fortfahren?</string>
     <string name="none">Nichts</string>
-    <string name="check_permission">Erlaubnis verweigert. Jetzt in den Einstellungen die Erlaubnis erteilen?</string>
+    <string name="check_permission">%1$s — Erlaubnis verweigert. Jetzt in den Einstellungen die Erlaubnis erteilen?</string>
     <string name="restore_tabs_hint">Sollen die zuletzt geöffneten Seiten wiederhergestellt werden?</string>
     <string name="restore_tabs">Tabs beim Start wiederherstellen</string>
     <string name="log_page_hint">Sie können die folgende Seite oder Domain kopieren und in %1$s einfügen, um das Laden zu verhindern (angepasste Blockierung).</string>
@@ -235,8 +234,6 @@
     <string name="action_downloads">Download</string>
     <string name="empty_username_info">Bitte Benutzername eingeben</string>
     <string name="empty_password_info">Bitte Passwort eingeben</string>
-    <string name="offline_page_hint">Dies sind gespeicherte Seiten. Sie können sie unabhängig vom Netzwerk lesen.</string>
-    <string name="history_page_hint_when_incognito">Sie sind jetzt inkognito. Es wird kein neuer Verlauf angelegt.</string>
     <string name="action_preview">Vorschau</string>
     <string name="action_page_info">Seiten-Info</string>
     <string name="page_info_title">Titel:</string>
@@ -281,7 +278,7 @@
     <string name="chinese_server">Chinesisch</string>
     <string name="global_server">Global</string>
     <string name="server_message">Die Daten dieser Server sind nicht synchronisiert. Es ist erforderlich, sich erneut anzumelden.</string>
-    <string name="delete_bookmark_folder_message">Lesezeichen im Ordner %1$s werden auch gelöscht. Sind Sie sicher?</string>
+    <string name="delete_bookmark_folder_message">Dadurch werden der Ordner %1$s und die darin enthaltenen Lesezeichen gelöscht.</string>
     <string name="action_new">Neu</string>
     <string name="block_hint">Blockiert: %1$s\nAktualisieren zum Aktivieren.</string>
     <string name="unblock_hint">Entblockt: %1$s\nAktualisieren zum Aktivieren.</string>
@@ -364,7 +361,7 @@
     <string name="move">Bewegen</string>
     <string name="done">Abgeschlossen</string>
     <string name="root_folder">Stammverzeichnis</string>
-    <string name="delete_item_message">Sind Sie sicher, dass Sie %1$s löschen wollen?</string>
+    <string name="delete_item_message">Dadurch wird %1$s gelöscht.</string>
     <string name="item_has_been_deleted">\"%1$s\" wurde gelöscht</string>
     <string name="undo">Rückgängig machen</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Kann die Liste nicht sortieren, wenn alphabetisch sortiert wird</string>

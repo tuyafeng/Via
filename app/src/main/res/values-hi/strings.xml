@@ -121,7 +121,6 @@
     <string name="action_source">स्रोत देखें</string>
     <string name="action_translate">अनुवाद करना</string>
     <string name="title_edit_folder">फ़ोल्डर संपादित करें</string>
-    <string name="msg_delete_folder">इस फ़ोल्डर को हटा दें?</string>
     <string name="desc_suggestion">सुझाव</string>
     <string name="desc_home">होम</string>
     <string name="desc_menu">मेन्यू</string>
@@ -187,7 +186,7 @@
     <string name="sync_prompt">यह आपके वर्तमान स्थानीय बुकमार्क और सेटिंग्स को अधिलेखित कर देगा। जारी रहना?</string>
     <string name="upload_prompt">यह आपके वर्तमान स्थानीय बुकमार्क और सेटिंग्स को अपलोड करेगा। जारी रहना?</string>
     <string name="none">कोई नहीं</string>
-    <string name="check_permission">अनुमति नहीं मिली। इसे अब सेटिंग में सेट करें?</string>
+    <string name="check_permission">%1$s — अनुमति नहीं मिली। इसे अब सेटिंग में सेट करें?</string>
     <string name="restore_tabs_hint">पिछली बार से अशुद्ध टैब पुनर्स्थापित करें?</string>
     <string name="restore_tabs">स्टार्टअप पर टैब बहाल करें</string>
     <string name="log_page_hint">अवरुद्ध सूची %1$s में है \nआप इसे सूची बदलने के लिए संपादित कर सकते हैं, या ब्लॉक या चयन करने के लिए निम्न आइटम को लंबे समय तक दबा सकते हैं।</string>
@@ -234,8 +233,6 @@
     <string name="action_downloads">डाउनलोड</string>
     <string name="empty_username_info">कृपया अपना उपयोगकर्ता नाम इनपुट करें</string>
     <string name="empty_password_info">कृपया अपना पासवर्ड डालें</string>
-    <string name="offline_page_hint">ये सहेजे गए पृष्ठ हैं। आप ऑफ़लाइन होने पर भी उन्हें खोल सकते हैं।</string>
-    <string name="history_page_hint_when_incognito">आप गुप्त हो गए हैं। नया इतिहास दर्ज नहीं किया जाएगा।</string>
     <string name="action_preview">पूर्वावलोकन</string>
     <string name="action_page_info">पृष्ठ सूचना</string>
     <string name="page_info_title">शीर्षक:</string>
@@ -282,5 +279,5 @@
     <string name="chinese_server">चीनी</string>
     <string name="global_server">वैश्विक</string>
     <string name="server_message">इन सर्वरों का डेटा सिंक्रनाइज़ नहीं है। आपको फिर से लॉग इन करना होगा।</string>
-    <string name="delete_bookmark_folder_message">फ़ोल्डरों में बुकमार्क भी हटा दिए जाएंगे। क्या आपको यकीन है?</string>
+    <string name="delete_bookmark_folder_message">इससे %1$s फ़ोल्डर और उसके बुकमार्क मिट जाएंगे।</string>
 </resources>

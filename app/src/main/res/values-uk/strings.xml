@@ -121,7 +121,6 @@
   <string name="action_source">Вихідний код</string>
   <string name="action_translate">Переклад</string>
   <string name="title_edit_folder">Редагування теки</string>
-  <string name="msg_delete_folder">Видалити теку?</string>
   <string name="desc_suggestion">Пропозиція</string>
   <string name="desc_home">Додому</string>
     <string name="desc_menu">Меню</string>
@@ -176,7 +175,7 @@
   <string name="sync_prompt">Будуть перезаписані поточні локальні закладки та налаштування. Продовжити?</string>
   <string name="upload_prompt">Будуть надіслані поточні локальні закладки та налаштування. Продовжити?</string>
   <string name="none">Немає</string>
-  <string name="check_permission">Дозвіл відсутній. Надати його в налаштуваннях зараз?</string>
+  <string name="check_permission">%1$s — Дозвіл відсутній. Надати його в налаштуваннях зараз?</string>
     <string name="restore_tabs_hint">Відновити не закриті минулого разу вкладки?</string>
   <string name="restore_tabs">Відновлення вкладок при запуску</string>
     <string name="log_page_hint">Користувацький список блокування знаходиться в %1$s.\nВи можете редагувати цей список напряму чи довгим натиском на наступні елементи вмикати/вимикати їх блокування.</string>
@@ -223,8 +222,6 @@
   <string name="action_downloads">Менеджер завантажень</string>
   <string name="empty_username_info">Введіть ім\'я користувача</string>
   <string name="empty_password_info">Введіть пароль</string>
-  <string name="offline_page_hint">Автономно збережені сторінки. Ви можете переглядати їх незалежно від наявності підключення до мережі.</string>
-  <string name="history_page_hint_when_incognito">Ви перешли в режим \"інкогніто\", історія не буде зберігатися</string>
   <string name="action_preview">Попередній перегляд</string>
   <string name="action_page_info">Про сторінку</string>
   <string name="page_info_title">Заголовок:</string>
@@ -243,8 +240,6 @@
   <string name="appearance">Вигляд</string>
   <string name="assistant">Помічник</string>
   <string name="available_variables">Доступні змінні</string>
-  <string name="blur_effect">Ефект розмиття</string>
-  <string name="blur_effect_description">Вмикає ефект розмиття для програми. Деякі пристрої можуть не підтримувати його.</string>
   <string name="camera_add_site_exception_allow">Дозволити певному сайту використовувати вашу камеру.</string>
   <string name="camera_add_site_exception_block">Заборонити певному сайту використовувати вашу камеру.</string>
   <string name="cannot_read_this_page_aloud">Не можу прочитати цю сторінку вголос</string>
@@ -267,7 +262,6 @@
   <string name="customize_context_menu">Налаштувати контекстне меню</string>
   <string name="customize_menu">Налаштувати меню</string>
   <string name="custom_reader_css">Власний CSS для читання</string>
-  <string name="delete_items_message">Ви впевнені, що хочете видалити %1$d об’єктів?</string>
   <string name="desktop_mode_add_site_exception_off">Вимкнути режим ПК для певного сайту.</string>
   <string name="desktop_mode_add_site_exception_on">Увімкнути режим ПК для певного сайту.</string>
   <string name="disable_webrtc">Вимкнути WebRTC</string>
@@ -345,7 +339,6 @@
   <string name="passwords">Паролі</string>
   <string name="read_aloud">Читати вголос</string>
   <string name="read_aloud_panel">Панель голосового читання</string>
-  <string name="recently_closed_tabs">Нещодавно закриті вкладки</string>
   <string name="remember_my_choice">Запам\'ятати мій вибір</string>
   <string name="request_item_update">Ви впевнені що хочете оновити %1$s?</string>
   <string name="require_confirmation_to_enable_reader_mode">Вимагати підтвердження для показу читача</string>
@@ -369,8 +362,6 @@
   <string name="search_toolbar">Панель пошуку</string>
   <string name="select_model">Вибрати модель</string>
   <string name="send">Надіслати</string>
-  <string name="show_background_in_settings">Показувати фон у налаштуваннях</string>
-  <string name="show_background_in_settings_toast">Це набуде чинності наступного разу, коли ви відкриєте Налаштування</string>
   <string name="show_details">Показувати деталі</string>
   <string name="start_reading_aloud">Почати читати в голос</string>
   <string name="stop_reading_aloud">Зупинити читання в голос</string>
@@ -394,14 +385,10 @@
   <string name="update_pending">Оновлення розпочато\u2026</string>
   <string name="update_scripts_completed">Оновлення скриптів завершено.</string>
   <string name="user_agent_in_desktop_mode">Агент користувача у режимі ПК</string>
-  <string name="user_agent_reduction">Зменшення даних агента користувача</string>
-  <string name="user_agent_reduction_description">Видалення інформації про пристрій та другорядні версії з заголовка Агенту користувача</string>
   <string name="validate">Перевірка</string>
   <string name="validate_success">Перевірка успішна</string>
   <string name="validate_failed">Не вдалося перевірити</string>
   <string name="verify_fingerprint">Будь ласка, підтвердьте ваш відбиток пальця</string>
-  <string name="vibrate">Вібрація</string>
-  <string name="vibrate_allowed_description">Дозволити сайтам вібрацію</string>
   <string name="view_password">Переглянути пароль</string>
   <string name="view_scripts">Переглянути скрипт</string>
   <string name="title_edit_favorite">Редагування</string>
@@ -438,7 +425,7 @@
   <string name="chinese_server">Китайський</string>
   <string name="global_server">Глобальний</string>
   <string name="server_message">Дані цих серверів не синхронізовано. Вам потрібно знову увійти в систему.</string>
-  <string name="delete_bookmark_folder_message">Всі закладки в теці \"%1$s\" також будуть видалені. Ви упевнені?</string>
+  <string name="delete_bookmark_folder_message">Папку %1$s і закладки в ній буде видалено.</string>
   <string name="action_new">Нове</string>
   <string name="block_hint">Заблоковано: %1$s\nОновіть для застосування.</string>
   <string name="unblock_hint">Розблоковано: %1$s\nОновіть для застосування.</string>
@@ -521,7 +508,7 @@
   <string name="move">Перемістити</string>
   <string name="done">Готово</string>
   <string name="root_folder">Коренева тека</string>
-  <string name="delete_item_message">Видалити %1$s?</string>
+  <string name="delete_item_message">Буде видалено %1$s.</string>
   <string name="item_has_been_deleted">Видалено: \"%1$s\"</string>
   <string name="undo">Скасувати</string>
   <string name="can_not_sort_list_when_sorting_alphabetically">Цей список неможливо відсортувати за алфавітом</string>
@@ -545,8 +532,6 @@
   <string name="desc_favorite_icon">Значок обраного</string>
   <string name="action_save">Зберегти</string>
   <string name="reset_to_default_settings">Скидання налаштувань</string>
-  <string name="save_data">Економія трафіку</string>
-  <string name="save_data_description">Використовувати режим економії трафіку на сумісних сайтах</string>
   <string name="action_manage_favorites">Керування обраним</string>
   <string name="check_for_updates">Перевірити оновлення</string>
   <string name="checking_for_updates">Перевірка оновлень</string>
@@ -604,7 +589,6 @@
   <string name="today_and_yesterday">сьогодні та вчора</string>
   <string name="last_seven_days">останні 7 днів</string>
   <string name="all_time">весь час</string>
-  <string name="delete_history_from">Видалити історію за…</string>
   <string name="save_as_pdf">Зберегти як PDF</string>
   <string name="export">Експорт</string>
   <string name="export_successfully">Успішно експортовано</string>
@@ -780,7 +764,6 @@
     <string name="toast_parsing_script">Розбір скрипту…</string>
 	<string name="title_add_metadata_block">Додати блок метаданих</string>
     <string name="message_add_metadata_block">Цей скрипт не має блоку метаданих, тому його неможливо зберегти. Бажаєте додати до нього стандартний блок метаданих?</string>
-    <string name="title_disable_safe_browsing">Вимкнути безпечний перегляд</string>
     <string name="title_close_all_tabs">Закрити всі вкладки</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Бажаєте закрити всі вкладки, перш ніж вимкнути режим інкогніто?</string>
     <string name="action_close">Закрити</string>
@@ -813,13 +796,11 @@
 	<string name="message_delete_following_items">Видалити наступні елементи?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Скидання</string>
-    <string name="title_reset_site_conf">Скидання конфігурацій сайту</string>
-    <string name="message_reset_site_conf">Скинути конфігурації сайту для %1$s?</string>
+    <string name="message_reset_site_conf">Буде скинуто налаштування сайту %1$s.</string>
     <string name="title_ignore_ssl_warnings">Ігнорувати попередження SSL сертифікатів</string>
     <string name="title_ignore_ssl_warnings_description">Будьте обережні, ігнорування попереджень SSL сертифікатів може зробити підключення до веб-сайту небезпечним</string>
     <string name="message_ignore_ssl_warnings">SSL сертифікати використовуються для перевірки ідентичності веб-сайтів і шифрування з\'єднання. Це як покласти лист у конверт і надіслати його, тобто лише ви та веб-сайт зможете відкрити конверт і прочитати листа.\n\nЯкщо ви проігноруєте попередження SSL, з\'єднання з веб-сайтом може бути небезпечним, а це означає, що дані, які передаються з веб-сайту, можуть бути викрадені. Це все одно, що покласти лист у розірваний конверт і надіслати його, щоб хтось, хто підробив сертифікат, міг прочитати листа.</string>
     <string name="title_ignore_ssl_warnings_confirmation">Я розумію, що це може зробити з\'єднання небезпечним</string>
-    <string name="title_disable_safe_browsing_description">Безпечний перегляд дозволяє WebView захищатися від шкідливих програм і фішингових атак, перевіряючи посилання</string>
     <string name="action_close_all_tabs">Закрити всі вкладки</string>
     <string name="action_close_other_tabs">Закрити інші вкладки</string>
     <string name="action_close_tabs_to_the_bottom">Закрити вкладки нижче</string>

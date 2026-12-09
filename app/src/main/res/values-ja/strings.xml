@@ -133,8 +133,6 @@
     <string name="agent_symbian">Symbian</string>
     <string name="agent_custom">カスタム設定</string>
     <string name="user_agent_in_desktop_mode">デスクトップモードでのユーザーエージェント</string>
-    <string name="user_agent_reduction">ユーザーエージェントの簡略化</string>
-    <string name="user_agent_reduction_description">ユーザーエージェントからデバイス情報およびマイナーバージョン情報を削除します</string>
     
     <!-- 設定｜一般｜プライベートデータの消去 -->
     <string name="clear_data">プライベートデータの消去</string>
@@ -246,8 +244,6 @@
     <string name="page_redirection_add_site_exception_ask_first">特定のサイトで別のドメインへのリダイレクト前に確認します</string>
     <string name="allow_page_redirection_to_msg">%1$s へのリダイレクトを許可しますか？</string>
     <string name="allow_page_redirection_msg">リダイレクトを許可しますか？</string>
-    <string name="vibrate">バイブレーション</string>
-    <string name="vibrate_allowed_description">サイトによるバイブレーションを許可する</string>
     <string name="enable_site_conf">\"%1$s\"のサイト別設定を有効にする</string>
     <!-- 設定｜一般｜サイト別設定｜高度な設定 -->
     <string name="quick_back">戻る時に再読み込みをしない</string>
@@ -539,8 +535,6 @@
     
     <!-- 設定｜高度な設定 -->
     <string name="settings_advanced">高度な設定</string>
-    <string name="save_data">データセーブ</string>
-    <string name="save_data_description">対応するウェブサイトでデータセーブモードを有効にする</string>
     <string name="show_sniffer_btn_automatically">スニファーボタンを自動的に表示する</string>
     <string name="block_popup">ポップアップ表示をブロック</string>
     <string name="java">JavaScript を有効</string>
@@ -548,8 +542,6 @@
     <string name="web_page_debug_info">開発者オプションにてUSBデバッグを有効にした状態でPCに接続し、PCのChromeで\"chrome://inspect\"を開いてください。</string>
     <string name="disable_custom_tabs">カスタムタブを無効にする</string>
     <string name="disable_custom_tabs_description">他のアプリからカスタムタブを開いた時、リダイレクトページをスキップします</string>
-    <string name="title_disable_safe_browsing">セーフブラウジングを無効にします</string>
-    <string name="title_disable_safe_browsing_description">セーフブラウジングにより、リンク先のマルウェアやフィッシング攻撃から保護できます。</string>
     <string name="title_ignore_ssl_warnings">SSL証明書の警告を無視します</string>
     <string name="title_ignore_ssl_warnings_description">SSL証明書の警告を無視すると、ウェブサイトへの接続が安全でなくなる可能性があるので注意してください。</string>
     <string name="message_ignore_ssl_warnings">SSL証明書は、ブラウザとウェブサーバ間の通信を暗号化するために使用される電子証明書です。警告を無視するとパスワードなどを盗まれる可能性があるほか、詐欺サイトやなりすましなどの被害にあう可能性があります。</string>
@@ -594,7 +586,7 @@
     <string name="done">完了</string>
     <string name="more">その他</string>
     <string name="action_manage_favorites">スピードダイヤル マネージャー</string>
-    <string name="delete_item_message">%1$s を削除してもよろしいですか？</string>
+    <string name="delete_item_message">%1$s を削除します。</string>
     <string name="item_has_been_deleted">\"%1$s\" は削除されました</string>
     <string name="undo">元に戻す</string>
     <string name="added_favorite_hint">スピードダイヤルに追加しました。</string>
@@ -608,7 +600,6 @@
     <!--  日付の書き方は右のサイトを参照してください: https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html  -->
     <string name="same_year_date_format">MM月 dd日 EEE曜日</string>
     <string name="default_date_format">yyyy年 MM月 dd日 EEE曜日</string>
-    <string name="delete_history_from">いつからの履歴を削除しますか？</string>
     <string name="last_hour">過去一時間</string>
     <string name="today_and_yesterday">今日及び昨日</string>
     <string name="last_seven_days">過去7日間</string>
@@ -705,7 +696,6 @@
 
     <!-- 設定｜タブ設定 -->
     <string name="tabs">タブ</string>
-    <string name="recently_closed_tabs">最近閉じたタブ</string>
     <string name="tab_settings">タブ設定</string>
     <string name="show_toast_to_undo_closing_tab">タブを閉じたときに取り消すポップアップを表示する</string>
     <string name="show_toast_to_undo_closing_tab_description">シークレットモード時には表示されません</string>
@@ -762,7 +752,6 @@
     <string name="desc_home">ホーム</string>
     <string name="desc_menu">メニュー</string>
     <string name="title_edit_folder">フォルダーを編集</string>
-    <string name="msg_delete_folder">削除しますか？</string>
     <string name="msg_intent">外部アプリの起動をしますか？</string>
     <string name="action_mark">広告をマーク</string>
     <string name="dialog_confirm_mark">要素をブロックしますか？</string>
@@ -798,7 +787,7 @@
     <string name="upload_prompt">ブックマークと設定をアップロードしますか？</string>
     <string name="sougou_url">sougou</string>
     <string name="restore_tabs_hint">前回閉じたタブを開きますか？</string>
-    <string name="check_permission">権限へのアクセス許可が必要です。</string>
+    <string name="check_permission">%1$s — 権限へのアクセス許可が必要です。</string>
     <string name="set_it_as_homepage">ホームページに設定しますか？</string>
     <string name="stay">とどまる</string>
     <string name="leave">離れる</string>
@@ -820,8 +809,6 @@
     <string name="action_downloads">ダウンロード</string>
     <string name="empty_username_info">ユーザー名を入力してください。</string>
     <string name="empty_password_info">パスワードを入力してください。</string>
-    <string name="offline_page_hint">以下は保存済みページです。インターネット接続が無くても閲覧可能です。</string>
-    <string name="history_page_hint_when_incognito">シークレットモード中です。シークレットモードでは履歴は保存されません。</string>
     <string name="file_size">ファイルサイズ: %1$s</string>
     <string name="action_preview">プレビュー</string>
     <string name="action_page_info">ページ情報</string>

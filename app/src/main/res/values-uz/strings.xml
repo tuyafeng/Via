@@ -121,7 +121,6 @@
     <string name="action_source">Manbani ko‘rish</string>
     <string name="action_translate">Tarjima qilish</string>
     <string name="title_edit_folder">Jildni tahrirlash</string>
-    <string name="msg_delete_folder">Jild o‘chirilsinmi?</string>
     <string name="desc_suggestion">Taklif</string>
     <string name="desc_home">Uy</string>
     <string name="desc_menu">Menyu</string>
@@ -187,7 +186,7 @@
     <string name="sync_prompt">Joriy mahalliy bukmarklar va sozlamalar ustiga yoziladi. Davom etasizmi?</string>
     <string name="upload_prompt">Joriy mahalliy bukmarklar va sozlamalar yuklanadi. Davom etasizmi?</string>
     <string name="none">Yo‘q</string>
-    <string name="check_permission">Ruxsat berilmadi. Hoziroq sozlamalarda o‘rnatilsinmi?</string>
+    <string name="check_permission">%1$s — Ruxsat berilmadi. Hoziroq sozlamalarda o‘rnatilsinmi?</string>
     <string name="restore_tabs_hint">Oxirgi marta yopilmagan varaqlar tiklansinmi?</string>
     <string name="restore_tabs">Ishga tushganda varaqlarni tiklash</string>
     <string name="log_page_hint">Bloklangan ro‘yxat %1$s.\nRo‘yxatni tahrirlashingiz yoki blokni yoqish/o‘chirish uchun quyidagi elementni uzoq bosib turishingiz mumkin.</string>
@@ -234,8 +233,6 @@
     <string name="action_downloads">Yuklanmalar</string>
     <string name="empty_username_info">Iltimos, ism kiriting</string>
     <string name="empty_password_info">Iltimos, parol kiriting</string>
-    <string name="offline_page_hint">Bu saqlangan sahifalar. Siz ularni oflayn bo‘lganingizda ham ochishingiz mumkin.</string>
-    <string name="history_page_hint_when_incognito">\"Inkognito rejimi\" bilan kirsangiz tarix saqlanmaydi.</string>
     <string name="action_preview">Ko‘rib chiqish</string>
     <string name="action_page_info">Sahifa haqida</string>
     <string name="page_info_title">Sarlavha:</string>
@@ -280,7 +277,7 @@
     <string name="chinese_server">Xitoy</string>
     <string name="global_server">Global</string>
     <string name="server_message">Serverdagi ma’lumotlar sinxronlashtirilmagan. Buning uchun tizimga kirishingiz kerak.</string>
-    <string name="delete_bookmark_folder_message">%1$s jildidagi bukmarklar ham o‘chirib tashlanadi. Ishonchingiz komilmi?</string>
+    <string name="delete_bookmark_folder_message">%1$s jildi va undagi xatchoʻplar oʻchiriladi.</string>
     <string name="action_new">Yangi</string>
     <string name="block_hint">Bloklangan: %1$s\nKuchga kirishi uchun yangilang.</string>
     <string name="unblock_hint">Blokdan chiqarilgan: %1$s\nKuchga kirishi uchun yangilang.</string>
@@ -363,7 +360,7 @@
     <string name="move">Ko‘chirish</string>
     <string name="done">Tayyor</string>
     <string name="root_folder">Root jildi</string>
-    <string name="delete_item_message">Haqiqatan ham %1$s o‘chirilsinmi?</string>
+    <string name="delete_item_message">%1$s oʻchiriladi.</string>
     <string name="item_has_been_deleted">\"%1$s\" o‘chirildi</string>
     <string name="undo">Bekor qilish</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Ro‘yxatni alifbo tartibida saralab bo‘lmaydi</string>
@@ -387,8 +384,6 @@
     <string name="desc_favorite_icon">Belgi</string>
     <string name="action_save">Saqlash</string>
     <string name="reset_to_default_settings">Asliga qaytarish</string>
-    <string name="save_data">Trafik tejash</string>
-    <string name="save_data_description">Mos keluvchi saytlarda trafik tejash</string>
     <string name="action_manage_favorites">Boshqaruv</string>
     <string name="check_for_updates">Yangilanishlarni tekshirish</string>
     <string name="checking_for_updates">Yangilanishlar tekshirilmoqda</string>
@@ -446,7 +441,6 @@
     <string name="today_and_yesterday">Bugun va kecha</string>
     <string name="last_seven_days">Oxirgi 7 kun</string>
     <string name="all_time">Shu kungacha</string>
-    <string name="delete_history_from">Tozalash</string>
     <string name="save_as_pdf">PDF sifatida saqlash</string>
     <string name="export">Eksport</string>
     <string name="export_successfully">Eksport qilindi</string>
@@ -623,7 +617,6 @@
     <string name="toast_parsing_script">Skript tahlil qilinmoqda…</string>
     <string name="title_add_metadata_block">Meta ma’lumotlar blokini qo‘shish</string>
     <string name="message_add_metadata_block">Bu skriptda meta ma’lumotlar bloki yo‘q, shuning uchun uni saqlab bo‘lmaydi. Unga birlamchi meta ma’lumotlar bloki qo‘shilsinmi?</string>
-    <string name="title_disable_safe_browsing">Xavfsiz ko‘rishni o‘chirish</string>
     <string name="title_close_all_tabs">Barcha varaqlarni yopish</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Inkognito rejimini o‘chirishdan oldin barcha varaqlar yopilsinmi?</string>
     <string name="action_close">Yopish</string>

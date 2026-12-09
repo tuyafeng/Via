@@ -121,7 +121,6 @@
     <string name="action_source">ดูซอร์สโค้ด</string>
     <string name="action_translate">แปลภาษา</string>
     <string name="title_edit_folder">แก้ไขโฟลเดอร์</string>
-    <string name="msg_delete_folder">ต้องการลบโฟลเดอร์นี้หรือไม่?</string>
     <string name="desc_suggestion">คำแนะนำ</string>
     <string name="desc_home">หน้าแรก</string>
     <string name="desc_menu">เมนู</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">ที่คั่นหน้าและการตั้งค่าท้องถิ่นปัจจุบันของคุณจะถูกเขียนทับ ดำเนินการต่อหรือไม่?</string>
     <string name="upload_prompt">ที่คั่นหน้าและการตั้งค่าท้องถิ่นปัจจุบันของคุณจะถูกอัปโหลด ดำเนินการต่อหรือไม่?</string>
     <string name="none">ไม่มี</string>
-    <string name="check_permission">ปฏิเสธสิทธิ์ ต้องการตั้งค่าในการตั้งค่าตอนนี้หรือไม่?</string>
+    <string name="check_permission">%1$s — ปฏิเสธสิทธิ์ ต้องการตั้งค่าในการตั้งค่าตอนนี้หรือไม่?</string>
     <string name="restore_tabs_hint">ต้องการกู้คืนแท็บที่ยังไม่ได้ปิดจากเซสชันล่าสุดหรือไม่?</string>
     <string name="restore_tabs">กู้คืนแท็บเมื่อเริ่มต้น</string>
     <string name="log_page_hint">รายการที่ถูกบล็อกอยู่ใน %1$s\nคุณสามารถแก้ไขรายการ หรือกดค้างรายการต่อไปนี้เพื่อเปิด/ปิดการบล็อก</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">ดาวน์โหลด</string>
     <string name="empty_username_info">กรุณาป้อนชื่อผู้ใช้ของคุณ</string>
     <string name="empty_password_info">กรุณาป้อนรหัสผ่านของคุณ</string>
-    <string name="offline_page_hint">นี่คือหน้าเว็บที่บันทึกไว้ คุณสามารถเปิดได้แม้เมื่อออฟไลน์</string>
-    <string name="history_page_hint_when_incognito">ประวัติจะไม่ถูกบันทึกเมื่อคุณอยู่ใน \"โหมดไม่ระบุตัวตน\"</string>
     <string name="action_preview">ตัวอย่าง</string>
     <string name="action_page_info">ข้อมูลหน้า</string>
     <string name="page_info_title">ชื่อเรื่อง:</string>
@@ -269,7 +266,7 @@
     <string name="chinese_server">จีน</string>
     <string name="global_server">ทั่วโลก</string>
     <string name="server_message">ข้อมูลของเซิร์ฟเวอร์เหล่านี้ไม่ได้ซิงค์กัน คุณจะต้องเข้าสู่ระบบอีกครั้ง</string>
-    <string name="delete_bookmark_folder_message">ที่คั่นหน้าในโฟลเดอร์ %1$s จะถูกลบด้วย คุณแน่ใจหรือไม่?</string>
+    <string name="delete_bookmark_folder_message">การดำเนินการนี้จะลบโฟลเดอร์ %1$s และบุ๊กมาร์กในนั้น</string>
     <string name="action_new">ใหม่</string>
     <string name="block_hint">ถูกบล็อก: %1$s\nรีเฟรชเพื่อให้มีผล</string>
     <string name="unblock_hint">ยกเลิกการบล็อก: %1$s\nรีเฟรชเพื่อให้มีผล</string>
@@ -352,7 +349,7 @@
     <string name="move">ย้าย</string>
     <string name="done">เสร็จสิ้น</string>
     <string name="root_folder">โฟลเดอร์หลัก</string>
-    <string name="delete_item_message">คุณแน่ใจว่าต้องการลบ %1$s หรือไม่?</string>
+    <string name="delete_item_message">การดำเนินการนี้จะลบ %1$s</string>
     <string name="item_has_been_deleted">\"%1$s\" ถูกลบแล้ว</string>
     <string name="undo">ยกเลิก</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">ไม่สามารถเรียงรายการเมื่อเรียงตามลำดับตัวอักษร</string>
@@ -376,8 +373,6 @@
     <string name="desc_favorite_icon">ไอคอนของรายการโปรด</string>
     <string name="action_save">บันทึก</string>
     <string name="reset_to_default_settings">รีเซ็ตเป็นการตั้งค่าเริ่มต้น</string>
-    <string name="save_data">ประหยัดข้อมูล</string>
-    <string name="save_data_description">เปิดใช้งานโหมดประหยัดข้อมูลบนเว็บไซต์ที่รองรับ</string>
     <string name="action_manage_favorites">ตัวจัดการรายการโปรด</string>
     <string name="check_for_updates">ตรวจสอบอัปเดต</string>
     <string name="checking_for_updates">กำลังตรวจสอบอัปเดต</string>
@@ -435,7 +430,6 @@
     <string name="today_and_yesterday">วันนี้และเมื่อวาน</string>
     <string name="last_seven_days">7 วันที่ผ่านมา</string>
     <string name="all_time">ตลอดเวลา</string>
-    <string name="delete_history_from">ลบประวัติจาก</string>
     <string name="save_as_pdf">บันทึกเป็น PDF</string>
     <string name="export">ส่งออก</string>
     <string name="export_successfully">ส่งออกสำเร็จ</string>
@@ -612,7 +606,6 @@
     <string name="toast_parsing_script">กำลังแยกวิเคราะห์สคริปต์…</string>
     <string name="title_add_metadata_block">เพิ่มบล็อก metadata</string>
     <string name="message_add_metadata_block">สคริปต์นี้ไม่มีบล็อก metadata ดังนั้นจึงไม่สามารถบันทึกได้ คุณต้องการเพิ่มบล็อก metadata เริ่มต้นให้หรือไม่?</string>
-    <string name="title_disable_safe_browsing">ปิดการเรียกดูที่ปลอดภัย</string>
     <string name="title_close_all_tabs">ปิดแท็บทั้งหมด</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">คุณต้องการปิดแท็บทั้งหมดก่อนปิดโหมดไม่ระบุตัวตนหรือไม่?</string>
     <string name="action_close">ปิด</string>
@@ -650,13 +643,11 @@
     <string name="message_delete_following_items">คุณแน่ใจว่าต้องการลบรายการต่อไปนี้หรือไม่?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">รีเซ็ต</string>
-    <string name="title_reset_site_conf">รีเซ็ตการตั้งค่าเว็บไซต์</string>
-    <string name="message_reset_site_conf">คุณแน่ใจว่าต้องการรีเซ็ตการตั้งค่าเว็บไซต์สำหรับ %1$s หรือไม่?</string>
+    <string name="message_reset_site_conf">การดำเนินการนี้จะรีเซ็ตการตั้งค่าเว็บไซต์สำหรับ %1$s</string>
     <string name="title_ignore_ssl_warnings">ไม่สนใจคำเตือนใบรับรอง SSL</string>
     <string name="title_ignore_ssl_warnings_description">ระวัง การไม่สนใจคำเตือนใบรับรอง SSL อาจทำให้การเชื่อมต่อไปยังเว็บไซต์ไม่ปลอดภัย</string>
     <string name="message_ignore_ssl_warnings">ใบรับรอง SSL ใช้เพื่อยืนยันตัวตนเว็บไซต์และเข้ารหัสการเชื่อมต่อ มันเหมือนกับการใส่จดหมายลงในซองจดหมายและส่งไป มีเพียงคุณและเว็บไซต์เท่านั้นที่สามารถเปิดซองและอ่านจดหมายได้\n\nเมื่อคุณไม่สนใจคำเตือน SSL การเชื่อมต่อไปยังเว็บไซต์อาจไม่ปลอดภัย ซึ่งหมายความว่าข้อมูลที่ส่งกับเว็บไซต์อาจถูกขโมยได้ มันเหมือนกับการใส่จดหมายในซองที่แตกและส่งไป ใครบางคนที่ปลอมใบรับรองสามารถเปิดได้</string>
     <string name="title_ignore_ssl_warnings_confirmation">ฉันทราบว่าสิ่งนี้อาจทำให้การเชื่อมต่อไม่ปลอดภัย</string>
-    <string name="title_disable_safe_browsing_description">การเรียกดูที่ปลอดภัยช่วยให้ WebView ป้องกันมัลแวร์และการโจมตีแบบฟิชชิ่งโดยการตรวจสอบลิงก์</string>
     <string name="action_close_all_tabs">ปิดแท็บทั้งหมด</string>
     <string name="action_close_other_tabs">ปิดแท็บอื่นๆ</string>
     <string name="action_close_tabs_to_the_bottom">ปิดแท็บไปจนถึงด้านล่าง</string>
@@ -804,7 +795,6 @@
     <string name="camera_add_site_exception_allow">อนุญาตให้เว็บไซต์เฉพาะใช้กล้องของคุณ</string>
     <string name="camera_add_site_exception_block">บล็อกเว็บไซต์เฉพาะไม่ให้ใช้กล้องของคุณ</string>
     <string name="tab_is_closed">แท็บถูกปิดแล้ว</string>
-    <string name="recently_closed_tabs">แท็บที่ปิดแล้ว</string>
     <string name="tabs">แท็บ</string>
     <string name="tab_settings">การตั้งค่าแท็บ</string>
     <string name="show_toast_to_undo_closing_tab">แสดงข้อความแจ้งเตือนเพื่อยกเลิกการปิดแท็บ</string>
@@ -888,7 +878,6 @@
     <string name="disable_webrtc">ปิดใช้งาน WebRTC</string>
     <string name="lock">ล็อก</string>
     <string name="unlock">ปลดล็อก</string>
-    <string name="delete_items_message">คุณแน่ใจว่าต้องการลบ %1$d รายการหรือไม่?</string>
     <string name="pip">รูปภาพในรูปภาพ</string>
     <string name="game_mode">โหมดเกม</string>
     <string name="game_mode_is_on">โหมดเกมเปิดอยู่ กดปุ่มกลับสองครั้งเพื่อออก</string>
@@ -906,8 +895,6 @@
     <string name="update_item_failed">อัปเดต %1$s ล้มเหลว</string>
     <string name="update_scripts_completed">อัปเดตสคริปต์เสร็จสมบูรณ์</string>
     <string name="request_item_update">คุณแน่ใจว่าต้องการอัปเดต %1$s หรือไม่?</string>
-    <string name="vibrate">สั่น</string>
-    <string name="vibrate_allowed_description">อนุญาตให้เว็บไซต์สั่น</string>
     <string name="requires">ต้องการ</string>
     <string name="resources">ทรัพยากร</string>
     <string name="info_name">ชื่อ</string>
@@ -930,14 +917,8 @@
     <string name="no_camera">ไม่มีกล้อง</string>
     <string name="two_row_toolbar">แถบเครื่องมือสองแถว</string>
     <string name="experimental">ทดลอง</string>
-    <string name="blur_effect">เอฟเฟกต์เบลอ</string>
-    <string name="blur_effect_description">เปิดใช้งานเอฟเฟกต์เบลอสำหรับแอป อุปกรณ์บางเครื่องอาจไม่รองรับ</string>
-    <string name="show_background_in_settings">แสดงพื้นหลังในการตั้งค่า</string>
-    <string name="show_background_in_settings_toast">จะมีผลในครั้งถัดไปที่คุณเปิดการตั้งค่า</string>
     <string name="toolbars_settings">การตั้งค่าแถบเครื่องมือ</string>
     <string name="user_agent_in_desktop_mode">User-agent ในโหมดเดสก์ท็อป</string>
-    <string name="user_agent_reduction">การลด User-agent</string>
-    <string name="user_agent_reduction_description">ลบข้อมูลอุปกรณ์และข้อมูลเวอร์ชันย่อยออกจาก User-agent</string>
     <string name="operation_opendownloads">เปิดดาวน์โหลด</string>
     <string name="closed_tab">ปิด %1$s แล้ว</string>
     <plurals name="tabs_closed">

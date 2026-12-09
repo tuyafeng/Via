@@ -121,7 +121,6 @@
     <string name="action_source">Puslapio kodas</string>
     <string name="action_translate">Išversti</string>
     <string name="title_edit_folder">Redaguoti</string>
-    <string name="msg_delete_folder">Panaikinti?</string>
     <string name="desc_suggestion">Pasiūlymas</string>
     <string name="desc_home">Pagrindinis puslapis</string>
     <string name="desc_menu">Meniu</string>
@@ -187,7 +186,7 @@
     <string name="sync_prompt">Tai perrašys dabartines žymes ir nustatymus. Tęsti?</string>
     <string name="upload_prompt">Tai išsiųs dabartines žymes ir nustatymus. Tęsti?</string>
     <string name="none">Tuščia</string>
-    <string name="check_permission">Leidimas negautas. Nustatyti nustatymuose?</string>
+    <string name="check_permission">%1$s — Leidimas negautas. Nustatyti nustatymuose?</string>
     <string name="restore_tabs_hint">Grąžinti neuždarytus skirtukus iš praėjusios naršymo sesijos?</string>
     <string name="restore_tabs">Automatiškai grąžinti neuždarytus skirtukus iš praėjusios naršymo sesijos</string>
     <string name="log_page_hint">Užblokuotų sąrašą galite surasti %1$s\nJūs galite redaguoti sąrašą, arba paspausti ir palaikyti tą daiktą kurį norite (at)blokuoti.</string>
@@ -234,8 +233,6 @@
     <string name="action_downloads">Atsisiuntimai</string>
     <string name="empty_username_info">Prašome įvesti savo vartotojo vardą</string>
     <string name="empty_password_info">Prašome įvesti savo slaptažodį</string>
-    <string name="offline_page_hint">Čia yra išsaugoti puslapiai. Juos juos galite naudoti be inteneto.</string>
-    <string name="history_page_hint_when_incognito">Jūs įjungėte Inkognito. Kol Inkognito įjungtas, istorija nebebus įrašoma.</string>
     <string name="action_preview">Peržiūra</string>
     <string name="action_page_info">Puslapio informacija</string>
     <string name="page_info_title">Pavadinimas:</string>
@@ -280,7 +277,7 @@
     <string name="chinese_server">Kinijos</string>
     <string name="global_server">Pasaulio</string>
     <string name="server_message">Šių serverių duomenys nesinchronizuoti. Jums gali prireikti prisijungti iš naujo.</string>
-    <string name="delete_bookmark_folder_message">Žymės esančios %1$s aplanke bus ištrinti. Ar tikrai?</string>
+    <string name="delete_bookmark_folder_message">Bus pašalintas aplankas %1$s ir jame esančios žymės.</string>
     <string name="block_hint">Blokuota: %1$s\perkraukite puslapį.</string>
     <string name="unblock_hint">Atblokuota: %1$s\perkraukite puslapį.</string>
     </resources>

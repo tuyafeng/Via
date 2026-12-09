@@ -121,7 +121,6 @@
     <string name="action_source">Ver código fuente</string>
     <string name="action_translate">Traducir</string>
     <string name="title_edit_folder">Editar carpeta</string>
-    <string name="msg_delete_folder">¿Quieres eliminar esta carpeta?</string>
     <string name="desc_suggestion">Sugerencia</string>
     <string name="desc_home">Inicio</string>
     <string name="desc_menu">Menú</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">Se sobrescribirán los marcadores y los ajustes locales actuales. ¿Continuar?</string>
     <string name="upload_prompt">Se cargarán los marcadores y los ajustes locales actuales. ¿Continuar?</string>
     <string name="none">Ninguno</string>
-    <string name="check_permission">Permiso denegado. ¿Quieres configurarlo en los ajustes ahora?</string>
+    <string name="check_permission">%1$s — Permiso denegado. ¿Quieres configurarlo en los ajustes ahora?</string>
     <string name="restore_tabs_hint">¿Quieres restaurar las pestañas abiertas de la última sesión?</string>
     <string name="restore_tabs">Restaurar pestañas en el inicio</string>
     <string name="log_page_hint">La lista de bloqueados está en %1$s.\nPuedes editar la lista o mantener presionado el siguiente elemento para activar/desactivar su bloqueo.</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">Descargas</string>
     <string name="empty_username_info">Ingresa tu nombre de usuario</string>
     <string name="empty_password_info">Ingresa tu contraseña</string>
-    <string name="offline_page_hint">Estas son páginas web guardadas. Puedes abrirlas incluso cuando no estés conectado.</string>
-    <string name="history_page_hint_when_incognito">El historial no se registrará cuando estés en \"Modo incógnito\".</string>
     <string name="action_preview">Vista previa</string>
     <string name="action_page_info">Información de la página</string>
     <string name="page_info_title">Título:</string>
@@ -269,7 +266,7 @@
     <string name="chinese_server">Chino</string>
     <string name="global_server">Global</string>
     <string name="server_message">Los datos de estos servidores no están sincronizados. Se le pedirá que inicie sesión nuevamente.</string>
-    <string name="delete_bookmark_folder_message">Los marcadores de la carpeta %1$s también se eliminarán. ¿Continuar?</string>
+    <string name="delete_bookmark_folder_message">Se eliminarán la carpeta %1$s y sus marcadores.</string>
     <string name="action_new">Nuevo</string>
     <string name="block_hint">Bloqueado: %1$s\nActualiza para que tenga efecto.</string>
     <string name="unblock_hint">Desbloqueado: %1$s\nActualiza para que tenga efecto.</string>
@@ -352,7 +349,7 @@
     <string name="move">Mover</string>
     <string name="done">Hecho</string>
     <string name="root_folder">Carpeta raíz</string>
-    <string name="delete_item_message">¿Realmente quieres eliminar %1$s?</string>
+    <string name="delete_item_message">Se eliminará %1$s.</string>
     <string name="item_has_been_deleted">\"%1$s\" ha sido eliminado</string>
     <string name="undo">Deshacer</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">No se puede ordenar la lista al ordenar alfabéticamente</string>
@@ -376,8 +373,6 @@
     <string name="desc_favorite_icon">Icono de un favorito</string>
     <string name="action_save">Guardar</string>
     <string name="reset_to_default_settings">Restablecer la configuración predeterminada</string>
-    <string name="save_data">Ahorrar datos</string>
-    <string name="save_data_description">Activa el modo de ahorro de datos en sitios web compatibles</string>
     <string name="action_manage_favorites">Administrador de favoritos</string>
     <string name="check_for_updates">Buscar actualizaciones</string>
     <string name="checking_for_updates">Buscando actualizaciones</string>
@@ -435,7 +430,6 @@
     <string name="today_and_yesterday">Hoy y ayer</string>
     <string name="last_seven_days">Últimos 7 días</string>
     <string name="all_time">Todo el tiempo</string>
-    <string name="delete_history_from">Eliminar historial de</string>
     <string name="save_as_pdf">Guardar como PDF</string>
     <string name="export">Exportar</string>
     <string name="export_successfully">Exportado correctamente</string>
@@ -612,7 +606,6 @@
     <string name="toast_parsing_script">Analizando script…</string>
     <string name="title_add_metadata_block">Añadir bloque de metadatos</string>
     <string name="message_add_metadata_block">Este script no tiene bloque de metadatos, por lo que no se puede guardar. ¿Quieres añadirle un bloque de metadatos predeterminado?</string>
-    <string name="title_disable_safe_browsing">Desactivar navegación segura</string>
     <string name="title_close_all_tabs">Cerrar todas las pestañas</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">¿Quieres cerrar todas las pestañas antes de desactivar el modo incógnito?</string>
     <string name="action_close">Cerrar</string>
@@ -650,13 +643,11 @@
     <string name="message_delete_following_items">¿Realmente quieres eliminar los siguientes elementos?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Restablecer</string>
-    <string name="title_reset_site_conf">Restablecer la configuración del sitio</string>
-    <string name="message_reset_site_conf">¿Realmente quieres restablecer la configuración del sitio para %1$s?</string>
+    <string name="message_reset_site_conf">Se restablecerá la configuración del sitio %1$s.</string>
     <string name="title_ignore_ssl_warnings">Ignorar advertencias de certificados SSL</string>
     <string name="title_ignore_ssl_warnings_description">Ten cuidado, ignorar las advertencias del certificado SSL puede hacer que la conexión al sitio web sea insegura.</string>
     <string name="message_ignore_ssl_warnings">Los certificados SSL se utilizan para verificar la identidad de los sitios web y cifrar la conexión. Es como meter una carta en un sobre y publicarla, solo tú y el sitio web pueden abrir el sobre y leer la carta.\n\nUna vez que ignores las advertencias SSL, la conexión con el sitio web puede ser insegura, lo que significa que los datos transmitidos con el sitio web pueden ser robados. Es como meter la carta en un sobre roto y enviarla por correo, alguien que falsifique el certificado podría abrirla.</string>
     <string name="title_ignore_ssl_warnings_confirmation">Sé que esto puede hacer insegura la conexión</string>
-    <string name="title_disable_safe_browsing_description">La navegación segura permite a WebView protegerse contra el malware y los ataques de phishing verificando los enlaces</string>
     <string name="action_close_all_tabs">Cerrar todas las pestañas</string>
     <string name="action_close_other_tabs">Cerrar otras pestañas</string>
     <string name="action_close_tabs_to_the_bottom">Cerrar pestañas hasta abajo</string>
@@ -804,7 +795,6 @@
     <string name="camera_add_site_exception_allow">Permitir que un sitio específico utilice tu cámara.</string>
     <string name="camera_add_site_exception_block">Bloquear un sitio específico que utilice tu cámara.</string>
     <string name="tab_is_closed">La pestaña está cerrada</string>
-    <string name="recently_closed_tabs">Pestañas cerradas recientemente</string>
     <string name="tabs">Pestañas</string>
     <string name="tab_settings">Ajustes de pestaña</string>
     <string name="show_toast_to_undo_closing_tab">Mostrar mensaje para deshacer el cierre de la pestaña</string>
@@ -888,7 +878,6 @@
     <string name="disable_webrtc">Desactivar WebRTC</string>
     <string name="lock">Bloquear</string>
     <string name="unlock">Desbloquear</string>
-    <string name="delete_items_message">¿Realmente quieres eliminar %1$d elementos?</string>
     <string name="pip">Imagen en imagen</string>
     <string name="game_mode">Modo juego</string>
     <string name="game_mode_is_on">El modo juego está activado, presiona la tecla de retroceso dos veces para salir</string>
@@ -906,8 +895,6 @@
     <string name="update_item_failed">Error en la actualización %1$s</string>
     <string name="update_scripts_completed">Actualización de scripts completada.</string>
     <string name="request_item_update">¿Realmente quieres actualizar %1$s?</string>
-    <string name="vibrate">Vibrar</string>
-    <string name="vibrate_allowed_description">Permite que los sitios vibren</string>
     <string name="requires">Requiere</string>
     <string name="resources">Recursos</string>
     <string name="info_name">Nombre</string>
@@ -930,14 +917,8 @@
     <string name="no_camera">Sin cámara</string>
     <string name="two_row_toolbar">Barra de herramientas de dos filas</string>
     <string name="experimental">Experimental</string>
-    <string name="blur_effect">Efecto difuminado</string>
-    <string name="blur_effect_description">Activa el efecto de desenfoque para la aplicación. Es posible que algunos dispositivos no lo admitan.</string>
-    <string name="show_background_in_settings">Mostrar fondo en ajustes</string>
-    <string name="show_background_in_settings_toast">Entrará en vigor la próxima vez que abras los ajustes</string>
     <string name="toolbars_settings">Ajustes de barras de herramientas</string>
     <string name="user_agent_in_desktop_mode">Agente de usuario en modo escritorio</string>
-    <string name="user_agent_reduction">Reducción del agente de usuario</string>
-    <string name="user_agent_reduction_description">Elimina del agente de usuario la información sobre el dispositivo y la versión menor</string>
     <string name="operation_opendownloads">Abrir descargas</string>
     <string name="closed_tab">Cerrada %1$s</string>
     <plurals name="tabs_closed">

@@ -121,7 +121,6 @@
     <string name="action_source">Afficher la source</string>
     <string name="action_translate">Traduction</string>
     <string name="title_edit_folder">Modifier le dossier</string>
-    <string name="msg_delete_folder">Supprimer le dossier ?</string>
     <string name="desc_suggestion">suggestion</string>
     <string name="desc_home">accueil</string>
     <string name="desc_menu">menu</string>
@@ -187,7 +186,7 @@
     <string name="sync_prompt">Cette action remplacera vos favoris et vos paramètres locaux actuels par ceux du serveur. Continuer ?</string>
     <string name="upload_prompt">Cette action enverra vos favoris et paramètres locaux actuels vers le serveur. Continuer ?</string>
     <string name="none">Aucun</string>
-    <string name="check_permission">Permission refusée. Autoriser dans les paramètres maintenant ?</string>
+    <string name="check_permission">%1$s — Permission refusée. Autoriser dans les paramètres maintenant ?</string>
     <string name="restore_tabs_hint">Restaurer les onglets non fermés de la dernière session ?</string>
     <string name="restore_tabs">Restaurer les onglets au démarrage</string>
     <string name="log_page_hint">Vous pouvez copier le lien ou le domaine suivant et le coller dans le fichier %1$s des filtres personnalisées.</string>
@@ -234,8 +233,6 @@
     <string name="action_downloads">Téléchargements</string>
     <string name="empty_username_info">Entrez votre nom d\'utilisateur.</string>
     <string name="empty_password_info">Entrez votre mot de passe.</string>
-    <string name="offline_page_hint">Ce sont les pages sauvegardées. Vous pouvez les consulter sans connexion réseau.</string>
-    <string name="history_page_hint_when_incognito">Vous êtes en mode incognito. Le nouvel historique ne sera pas enregistré.</string>
     <string name="action_preview">Prévisualiser</string>
     <string name="action_page_info">Informations sur la page</string>
     <string name="page_info_title">Titre :</string>

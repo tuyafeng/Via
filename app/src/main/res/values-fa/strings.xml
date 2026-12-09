@@ -122,7 +122,6 @@
     <string name="action_source">نمایش منبع</string>
     <string name="action_translate">ترجمه</string>
     <string name="title_edit_folder">ویرایش پوشه</string>
-    <string name="msg_delete_folder">آیا میخواهید این پوشه را حذف کنید؟</string>
     <string name="desc_suggestion">پیشنهادات</string>
     <string name="desc_home">خانه</string>
     <string name="desc_menu">فهرست</string>
@@ -177,7 +176,7 @@
     <string name="sync_prompt">تنظیمات و نشانک های فعلی شما جایگزین میشوند. ادامه میدهید؟</string>
     <string name="upload_prompt">تنظیمات و نشانک های فعلی شما ارسال میشود. ادامه میدهید؟</string>
     <string name="none">هیچ‌کدام</string>
-    <string name="check_permission">دسترسی رد شد. آیا میخواهید از تنظیمات فعال کنید؟</string>
+    <string name="check_permission">%1$s — دسترسی رد شد. آیا میخواهید از تنظیمات فعال کنید؟</string>
     <string name="restore_tabs_hint">آیا می خواهید برگه های بسته نشده را از جلسه گذشته بازیابی کنید؟</string>
     <string name="restore_tabs">برگه ها را هنگام راه اندازی مجدد بازیابی کنید</string>
     <string name="log_page_hint">لیست مسدود شده ها در %1$s است.\nمیتوانید لیست را ویرایش کنید, یا آیتم زیر را برای مدت طولانی لمس کنید تا مسدوده شده ها را فعال یا غیرفعال کنید.</string>
@@ -224,8 +223,6 @@
     <string name="action_downloads">بارگیری‌ها</string>
     <string name="empty_username_info">لطفا نام کاربری خود را وارد کنید</string>
     <string name="empty_password_info">لطفا رمزعبور خود را وارد کنید</string>
-    <string name="offline_page_hint">این ها صفحات وب ذخیره شده هستند. میتونید اون ها رو حتی زمانی که آفلاین هستید باز کنید.</string>
-    <string name="history_page_hint_when_incognito">شما ناشناس شدید. تاریخچه مرور ثبت نمیشود.</string>
     <string name="action_preview">پیش‌نمایش</string>
     <string name="action_page_info">اطلاعات صفحه</string>
     <string name="page_info_title">عنوان:</string>
@@ -270,7 +267,7 @@
     <string name="chinese_server">چینی</string>
     <string name="global_server">جهانی</string>
     <string name="server_message">داده های این سرورها هماهنگ نیستند. شما نیاز دارید که دوباره وارد سیستم شوید.</string>
-    <string name="delete_bookmark_folder_message">نشانک های پوشه %1$s ها حذف میشوند. آیا مطمئن هستید؟</string>
+    <string name="delete_bookmark_folder_message">پوشهٔ %1$s و نشانک‌های درون آن حذف خواهند شد.</string>
     <string name="action_new">جدید</string>
     <string name="block_hint">مسدود شده: %1$s\nبرای تاثیر گذاری دوباره بارگذاری کنید.</string>
     <string name="unblock_hint">رفع انسداد شده: %1$s\nبرای تاثیر گذاری دوباره بارگذاری کنید.</string>
@@ -352,7 +349,7 @@
     <string name="move">انتقال</string>
     <string name="done">انجام شد</string>
     <string name="root_folder">پوشه اصلی</string>
-    <string name="delete_item_message">مطمئنی می خوای %1$s رو پاک کنی ؟</string>
+    <string name="delete_item_message">%1$s حذف خواهد شد.</string>
     <string name="item_has_been_deleted">\"%1$s\" حذف شد</string>
     <string name="undo">واگرد</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">قادر به مرتب‌سازی لیست به ترتیب حروف الفبا نیست</string>
@@ -376,8 +373,6 @@
     <string name="desc_favorite_icon">نماد یک علاقه‌مندی</string>
     <string name="action_save">ذخیره</string>
     <string name="reset_to_default_settings">بازگشت به تنظیمات پیش‌فرض</string>
-    <string name="save_data">ذخیره داده‌ها</string>
-    <string name="save_data_description">فعال کردن حالت صرفه‌جویی در داده‌ها در وب‌سایت‌های سازگار</string>
     <string name="action_manage_favorites">مدیر علاقه‌مندی‌ها</string>
     <string name="check_for_updates">بررسی به‌روزرسانی ها</string>
     <string name="checking_for_updates">در حال بررسی برای به‌روزرسانی‌ها</string>
@@ -434,7 +429,6 @@
     <string name="today_and_yesterday">امروز و دیروز</string>
     <string name="last_seven_days">7 روز گذشته</string>
     <string name="all_time">همه زمانها</string>
-    <string name="delete_history_from">حذف تاریخچه از</string>
     <string name="save_as_pdf">‏ذخیره به‌عنوان PDF</string>
     <string name="export">صدور</string>
     <string name="export_successfully">با موفقیت صادر شد</string>
@@ -606,7 +600,6 @@
     <string name="toast_parsing_script">در حال تجزیه اسکریپت…</string>
     <string name="title_add_metadata_block">افزودن بلوک فراداده</string>
     <string name="message_add_metadata_block">این اسکریپت هیچ بلوک فراداده ای ندارد، بنابراین نمی‌تواند ذخیره شود. آیا می‌خواهید یک بلوک فراداده پیش‌فرض به آن اضافه کنید؟</string>
-    <string name="title_disable_safe_browsing">غیرفعال کردن مرور ایمن</string>
     <string name="title_close_all_tabs">بستن همه زبانه‌ها</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">آیا می‌خواهید تمام تب‌ها را قبل از غیرفعال کردن حالت ناشناس ببندید؟</string>
     <string name="action_close">بستن</string>
@@ -644,13 +637,11 @@
     <string name="message_delete_following_items">آیا مطمئن هستید که می‌خواهید موارد زیر را حذف کنید؟</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">بازنشانی</string>
-    <string name="title_reset_site_conf">بازنشانی تنظیمات سایت</string>
-    <string name="message_reset_site_conf">آیا مطمئن هستید که می‌خواهید تنظیمات سایت برای %1$s را بازنشانی کنید؟</string>
+    <string name="message_reset_site_conf">تنظیمات سایت %1$s بازنشانی خواهد شد.</string>
     <string name="title_ignore_ssl_warnings">نادیده گرفتن هشدارهای گواهی SSL</string>
     <string name="title_ignore_ssl_warnings_description">مراقب باشید، نادیده گرفتن هشدارهای گواهی SSL ممکن است ارتباط با وب‌سایت را ناامن کند.</string>
     <string name="message_ignore_ssl_warnings">گواهی‌های SSL برای تأیید هویت وب‌سایت‌ها و رمزگذاری ارتباطات استفاده می‌شوند. این مثل این است که نامه‌ای را در یک پاکت قرار دهید و آن را ارسال کنید، فقط شما و وب‌سایت می‌توانید پاکت را باز کنید و نامه را بخوانید.\n\nوقتی هشدارهای SSL را نادیده می‌گیرید، ارتباط با وب‌سایت ممکن است ناامن شود، به این معنی که داده‌های انتقال یافته با وب‌سایت ممکن است دزدیده شوند. این مثل این است که نامه را در یک پاکت خراب قرار دهید و آن را ارسال کنید، کسی که گواهی را جعل کرده است، می‌تواند آن را باز کند.</string>
     <string name="title_ignore_ssl_warnings_confirmation">می‌دانم که این ممکن است ارتباط را ناامن کند</string>
-    <string name="title_disable_safe_browsing_description">مرور ایمن به WebView اجازه می دهد تا با تأیید پیوندها در برابر بدافزارها و حملات فیشینگ محافظت کند.</string>
     <string name="action_close_all_tabs">بستن همه زبانه‌ها</string>
     <string name="action_close_other_tabs">بستن سایر زبانه‌ها</string>
     <string name="action_close_tabs_to_the_bottom">بستن زبانه‌ها در پایین</string>
@@ -798,7 +789,6 @@
     <string name="camera_add_site_exception_allow">اجازه دادن به یک سایت خاص برای استفاده از دوربین شما.</string>
     <string name="camera_add_site_exception_block">مسدود کردن یک سایت خاص از استفاده از دوربین شما.</string>
     <string name="tab_is_closed">زبانه بسته شد.</string>
-    <string name="recently_closed_tabs">زبانه‌های بسته شده اخیر</string>
     <string name="tabs">زبانه‌ها</string>
     <string name="tab_settings">تنظیمات زبانه</string>
     <string name="show_toast_to_undo_closing_tab">نمایش پیام برای لغو بستن زبانه</string>
@@ -881,7 +871,6 @@
     <string name="disable_webrtc">غیرفعال کردن WebRTC</string>
     <string name="lock">قفل</string>
     <string name="unlock">بازکردن قفل</string>
-    <string name="delete_items_message">آیا مطمئن هستید که می‌خواهید %1$d مورد را حذف کنید؟</string>
     <string name="pip">عکس در عکس</string>
     <string name="game_mode">حالت بازی</string>
     <string name="game_mode_is_on">حالت بازی فعال است، برای خروج دو بار کلید بازگشت را فشار دهید.</string>
@@ -898,8 +887,6 @@
     <string name="update_item_failed">به‌روزرسانی %1$s شکست خورد</string>
     <string name="update_scripts_completed">به‌روزرسانی اسکریپت‌ها کامل شد.</string>
     <string name="request_item_update">آیا مطمئن هستید که می‌خواهید %1$s را به‌روزرسانی کنید؟</string>
-    <string name="vibrate">لرزش</string>
-    <string name="vibrate_allowed_description">اجازه دادن به سایت‌ها برای لرزش</string>
     <string name="requires">نیاز</string>
     <string name="resources">منابع</string>
     <string name="info_name">نام</string>
@@ -922,14 +909,8 @@
     <string name="no_camera">بدون دوربین</string>
     <string name="two_row_toolbar">نوار ابزار دو‌ردیفه</string>
     <string name="experimental">آزمایشی</string>
-    <string name="blur_effect">جلوه تاری</string>
-    <string name="blur_effect_description">فعال کردن جلوه تاری برای برنامه. برخی دستگاه‌ها ممکن است از آن پشتیبانی نکنند.</string>
-    <string name="show_background_in_settings">نمایش پس‌زمینه در تنظیمات</string>
-    <string name="show_background_in_settings_toast">این تغییرات در دفعه بعدی که تنظیمات را باز کنید، اعمال خواهند شد</string>
     <string name="toolbars_settings">تنظیمات نوار ابزار</string>
     <string name="user_agent_in_desktop_mode">عامل کاربر در حالت دسکتاپ</string>
-    <string name="user_agent_reduction">کاهش عامل کاربر</string>
-    <string name="user_agent_reduction_description">حذف اطلاعات دستگاه و اطلاعات نسخه جزئی عامل کاربر</string>
     <string name="operation_opendownloads">بازکردن دانلود‌ها</string>
     <string name="closed_tab">%1$s بسته شد</string>
     <plurals name="tabs_closed">

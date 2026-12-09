@@ -121,7 +121,6 @@
     <string name="action_source">Visualizza sorgente</string>
     <string name="action_translate">Traduci</string>
     <string name="title_edit_folder">Modifica cartella</string>
-    <string name="msg_delete_folder">Vuoi rimuovere questa cartella?</string>
     <string name="desc_suggestion">Suggerimento</string>
     <string name="desc_home">Home</string>
     <string name="desc_menu">Menù</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">I tuoi segnalibri e le impostazioni attuali verranno sovrascritte. Vuoi procedere?</string>
     <string name="upload_prompt">I tuoi segnalibri e le impostazioni attuali verranno caricate. Vuoi procedere?</string>
     <string name="none">Nessuno</string>
-    <string name="check_permission">Permesso negato. Vuoi impostare i permessi ora?</string>
+    <string name="check_permission">%1$s — Permesso negato. Vuoi impostare i permessi ora?</string>
     <string name="restore_tabs_hint">Vuoi ripristinare le schede aperte l\'ultima volta?</string>
     <string name="restore_tabs">Ripristina le schede all\'avvio</string>
     <string name="log_page_hint">La lista degli elementi bloccati si trova nel file %1$s.\nPuoi modificare il file oppure premere a lungo sui seguenti elementi per bloccarne il caricamento.</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">Download</string>
     <string name="empty_username_info">Inserisci il tuo nome utente</string>
     <string name="empty_password_info">Inserisci la tua password</string>
-    <string name="offline_page_hint">Queste sono le pagine salvate. Puoi aprirle anche quando sei offline.</string>
-    <string name="history_page_hint_when_incognito">La cronologia non verrà salvata quando sei in modalità Incognito.</string>
     <string name="action_preview">Anteprima</string>
     <string name="action_page_info">Informazioni sulla pagina</string>
     <string name="page_info_title">Titolo:</string>
@@ -269,7 +266,7 @@
     <string name="chinese_server">Cinese</string>
     <string name="global_server">Globale</string>
     <string name="server_message">I dati di questi server non sono sincronizzati. Ti verrà richiesto di accedere di nuovo.</string>
-    <string name="delete_bookmark_folder_message">I segnalibri nella cartella %1$s verranno eliminati. Sei sicuro?</string>
+    <string name="delete_bookmark_folder_message">Verranno eliminati la cartella %1$s e i segnalibri al suo interno.</string>
     <string name="action_new">Nuovo</string>
     <string name="block_hint">Bloccato: %1$s\nRicarica la pagina affinché il blocco abbia effetto.</string>
     <string name="unblock_hint">Sbloccato: %1$s\nRicarica la pagina affinché lo sblocco abbia effetto.</string>
@@ -343,7 +340,7 @@
     <string name="move">Sposta</string>
     <string name="done">Fatto</string>
     <string name="root_folder">Cartella principale</string>
-    <string name="delete_item_message">Sei sicuro di voler eliminare %1$s?</string>
+    <string name="delete_item_message">Verrà eliminato %1$s.</string>
     <string name="item_has_been_deleted">\"%1$s\" è stato eliminato</string>
     <string name="undo">Annulla</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Non è possibile riordinare la lista quando è in ordine alfabetico</string>
@@ -367,8 +364,6 @@
     <string name="desc_favorite_icon">Icona di un preferito</string>
     <string name="action_save">Salva</string>
     <string name="reset_to_default_settings">Ripristina le impostazioni predefinite</string>
-    <string name="save_data">Risparmia dati</string>
-    <string name="save_data_description">Abilita la modalità di risparmio dati per i siti compatibili</string>
     <string name="action_manage_favorites">Gestisci preferiti</string>
     <string name="check_for_updates">Controlla aggiornamenti</string>
     <string name="checking_for_updates">Controllo degli aggiornamenti in corso</string>
@@ -427,7 +422,6 @@
     <string name="today_and_yesterday">Ieri e oggi</string>
     <string name="last_seven_days">Gli ultimi 7 giorni</string>
     <string name="all_time">Tutti i periodi</string>
-    <string name="delete_history_from">Rimuovi la cronologia per</string>
     <string name="save_as_pdf">Salva in PDF</string>
     <string name="export">Esporta</string>
     <string name="export_successfully">Esportazione riuscita</string>

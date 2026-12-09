@@ -123,7 +123,6 @@
     <string name="action_source">Kod źródłowy strony</string>
     <string name="action_translate">Przetłumacz stronę</string>
     <string name="title_edit_folder">Edytuj folder</string>
-    <string name="msg_delete_folder">Usunąć folder?</string>
     <string name="desc_suggestion">sugestie</string>
     <string name="desc_home">Strona domowa</string>
     <string name="desc_menu">menu</string>
@@ -184,7 +183,7 @@
     <string name="sync_prompt">Lokalne zakładki i ustawienia zostaną nadpisane. Kontynuować?</string>
     <string name="upload_prompt">Obecne zakładki i ustawienia zostaną wysłane. Kontynuować?</string>
     <string name="none">Nic</string>
-   <string name="check_permission">Nie przyznano (niektórych) uprawnień. Ustawić je w ustawieniach systemowych?</string><![CDATA[
+   <string name="check_permission">%1$s — Nie przyznano (niektórych) uprawnień. Ustawić je w ustawieniach systemowych?</string><![CDATA[
 
 
 
@@ -243,8 +242,6 @@
     <string name="action_downloads">Pobrane pliki</string>
     <string name="empty_username_info">Wprowadź nazwę użytkownika</string>
     <string name="empty_password_info">Wprowadź hasło</string>
-    <string name="offline_page_hint">Oto Twoje zapisane strony. Możesz je przeglądać, gdy nie masz połączenia z internetem.</string>
-    <string name="history_page_hint_when_incognito">Jesteś w trybie prywatnym. Historia przeglądania nie jest teraz zapisywana.</string>
     <string name="action_preview">Podgląd</string>
     <string name="action_page_info">Informacje o stronie</string>
     <string name="page_info_title">Tytuł:</string>
@@ -290,7 +287,7 @@
     <string name="chinese_server">Chiński</string>
     <string name="global_server">Globalny</string>
     <string name="server_message">Dane serwerów nie są zsynchronizowane. Konieczne będzie ponowne zalogowanie się.</string>
-    <string name="delete_bookmark_folder_message">Zakładki w folderze \"%1$s\" również zostaną usunięte. Kontynuować?</string>
+    <string name="delete_bookmark_folder_message">Spowoduje to usunięcie folderu %1$s i znajdujących się w nim zakładek.</string>
     <string name="action_new">Stwórz</string>
     <string name="block_hint">Zablokowano: %1$s\nOdśwież, aby zastosować zmiany.</string>
     <string name="unblock_hint">Odblokowano: %1$s\nOdśwież, aby zastosować zmiany.</string>
@@ -373,7 +370,7 @@
     <string name="move">Przenieś</string>
     <string name="done">Zrobione</string>
     <string name="root_folder">Folder główny</string>
-    <string name="delete_item_message">Usunąć \"%1$s\"?</string>
+    <string name="delete_item_message">Spowoduje to usunięcie %1$s.</string>
     <string name="item_has_been_deleted">Usunięto \"%1$s\".</string>
     <string name="undo">Cofnij</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Nie można posortować listy, gdy jest sortowana alfabetycznie</string>
@@ -397,8 +394,6 @@
     <string name="desc_favorite_icon">Ikona ulubionej strony</string>
     <string name="action_save">Zapisz</string>
     <string name="reset_to_default_settings">Zresetuj do ust. domyślnych</string>
-    <string name="save_data">Oszczędzanie danych</string>
-    <string name="save_data_description">Włącz tryb oszczędzania danych na kompatybilnych stronach.</string>
     <string name="action_manage_favorites">Menedżer ulubionych</string>
     <string name="check_for_updates">Sprawdź aktualizacje</string>
     <string name="checking_for_updates">Sprawdzam aktualizacje</string>
@@ -454,7 +449,6 @@
     <string name="today_and_yesterday">Ost. 2 dni</string>
     <string name="last_seven_days">Ost. tydzień</string>
     <string name="all_time">Wszystko</string>
-    <string name="delete_history_from">Usuń historię</string>
     <string name="save_as_pdf">Zapisz jako PDF</string>
     <string name="export">Eksportuj</string>
     <string name="export_successfully">Wyeksportowano.</string>
@@ -649,7 +643,6 @@
     <string name="toast_parsing_script">Przetwarzanie skryptu…</string>
     <string name="title_add_metadata_block">Dodawanie bloku metadanych</string>
     <string name="message_add_metadata_block">Ten skrypt nie zawiera bloku metadanych, więc nie może zostać zapisany. Dodać domyślny blok metadanych?</string>
-    <string name="title_disable_safe_browsing">Wyłącz bezpieczne przeglądanie</string>
     <string name="title_close_all_tabs">Zamknij wszystkie karty</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Zamknąć wszystkie karty przed wyłączeniem trybu prywatnego?</string>
     <string name="action_close">Zamknij</string>
@@ -687,13 +680,11 @@
     <string name="message_delete_following_items">Usunąć te elementy?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Zresetuj</string>
-    <string name="title_reset_site_conf">Zresetuj konfigurację strony</string>
-    <string name="message_reset_site_conf">Zresetować konfigurację dla strony %1$s?</string>
+    <string name="message_reset_site_conf">Ustawienia witryny %1$s zostaną zresetowane.</string>
     <string name="title_ignore_ssl_warnings">Ignoruj ostrzeżenia o cert. SSL</string>
     <string name="title_ignore_ssl_warnings_description">Uwaga - połączenie ze stroną może być wtedy niebezpieczne</string>
     <string name="message_ignore_ssl_warnings">Certyfikaty SSL używane są do weryfikacji tożsamości stron i szyfrowania połączenia z nimi.\n\nIgnorowanie certyfikatów SSL sprawia, że połączenie ze stronami może być niebezpieczne, a dane przez nie przesyłane mogą zostać skradzione.</string>
     <string name="title_ignore_ssl_warnings_confirmation">Znam ryzyko</string>
-    <string name="title_disable_safe_browsing_description">Bezpieczne przeglądanie pozwala modułowi WebView chronić Cię przed złośliwym oprogramowaniem i atakami phishingowymi poprzez weryfikację linków.</string>
     <string name="action_close_all_tabs">Zamknij wszystkie karty</string>
     <string name="action_close_other_tabs">Zamknij inne karty</string>
     <string name="action_close_tabs_to_the_bottom">Zamknij karty poniżej</string>
@@ -843,7 +834,6 @@
     <string name="camera_add_site_exception_allow">Tu będzie można korzystać z kamery</string>
     <string name="camera_add_site_exception_block">Tu nie będzie można korzystać z kamery</string>
     <string name="tab_is_closed">Karta została zamknięta</string>
-    <string name="recently_closed_tabs">Ostatnio zamknięte karty</string>
     <string name="tabs">Karty</string>
     <string name="tab_settings">Ustawienia kart</string>
     <string name="show_toast_to_undo_closing_tab">Powiadomienie z opcją cofnięcia</string>
@@ -927,7 +917,6 @@
     <string name="disable_webrtc">Wyłącz WebRTC</string>
     <string name="lock">Zablokuj</string>
     <string name="unlock">Odblokuj</string>
-    <string name="delete_items_message">Na pewno usuąć %1$d elementów?</string>
     <string name="pip">Obraz w obrazie</string>
     <string name="game_mode">Tryb gry</string>
     <string name="game_mode_is_on">Tryb gry jest włączony. Naciśnij dwukrotnie przycisk wstecz, aby z niego wyjść.</string>
@@ -946,8 +935,6 @@
     <string name="update_item_failed">Aktualizacja %1$s nie powiodła się</string>
     <string name="update_scripts_completed">Aktualizacja skryptów zakończona.</string>
     <string name="request_item_update">Na pewno mam zaktualizować %1$s?</string>
-    <string name="vibrate">Wibracje</string>
-    <string name="vibrate_allowed_description">Zezwalaj stronom na korzystanie z wibracji</string>
     <string name="requires">Wymaga</string>
     <string name="resources">Zasoby</string>
     <string name="info_name">Nazwa</string>
@@ -970,15 +957,9 @@
     <string name="no_camera">Brak kamery</string>
     <string name="two_row_toolbar">Dwurzędowy pasek narzędzi</string>
     <string name="experimental">Eksperyment</string>
-    <string name="blur_effect">Efekt rozmycia</string>
-    <string name="blur_effect_description">Włącz efekt rozmycia w aplikacji. Niektóre urządzenia mogą go nie wspierać.</string>
-    <string name="show_background_in_settings">Pokazuj tło w ustawieniach</string>
-    <string name="show_background_in_settings_toast">Zmiany zajdą przy następnym otwarciu ustawień.</string>
     <string name="toolbars_settings">Ustawienia pasków narzędzi</string>
     <string name="toolbar">Pasek narzędzi</string>
     <string name="user_agent_in_desktop_mode">Agent użytkownika w pełnej wersji stron</string>
-    <string name="user_agent_reduction">Ograniczenie agenta użytkownika</string>
-    <string name="user_agent_reduction_description">Usuń informacje o urządzeniu i pomniejszy numer wersji z agenta użytkownika.</string>
     <string name="operation_opendownloads">Otwórz listę pobranych plików</string>
     <string name="closed_tab">Zamknięto kartę %1$s</string>
     <plurals name="tabs_closed">

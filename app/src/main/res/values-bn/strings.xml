@@ -120,7 +120,6 @@
     <string name="action_source">উৎস দেখুন</string>
     <string name="action_translate">অনুবাদ</string>
     <string name="title_edit_folder">ফোল্ডার সম্পাদনা করুন</string>
-    <string name="msg_delete_folder">এই ফোল্ডারটি মুছবেন?</string>
     <string name="desc_suggestion">পরামর্শ </string>
     <string name="desc_home">হোম</string>
     <string name="desc_menu">মেনু</string>
@@ -186,7 +185,7 @@
     <string name="sync_prompt">এটি আপনার বর্তমান স্থানীয় বুকমার্ক এবং সেটিংস ওভাররাইট করে। চালিয়ে যেতে চান?</string>
     <string name="upload_prompt">এটি আপনার বর্তমান স্থানীয় বুকমার্ক এবং সেটিংস আপলোড করবে। চালিয়ে যেতে চান?</string>
     <string name="none">কিছুই নয়</string>
-    <string name="check_permission">অনুমতি অস্বীকার করা হয়েছে, এখনই সেটিংসে সেট করবেন?</string>
+    <string name="check_permission">%1$s — অনুমতি অস্বীকার করা হয়েছে, এখনই সেটিংসে সেট করবেন?</string>
     <string name="restore_tabs_hint">শেষ বার থেকে অনাবৃত ট্যাবগুলি পুনরুদ্ধার করবেন?</string>
     <string name="restore_tabs">অ্যাপ চালুর সময় ট্যাবগুলি পুনরুদ্ধার করুন</string>
     <string name="log_page_hint">অবরুদ্ধ তালিকাটি %1$s এর মধ্যে রয়েছে \n আপনি এটি তালিকা পরিবর্তন করতে সম্পাদনা করতে পারেন, বা ব্লকটি নির্বাচন করতে নীচের আইটেমটি দীর্ঘক্ষণ টিপতে পারেন </string>
@@ -233,8 +232,6 @@
     <string name="action_downloads">ডাউনলোডগুলি</string>
     <string name="empty_username_info">দয়া করে আপনার ব্যবহারকারীর নাম</string>
     <string name="empty_password_info">দয়া করে আপনার পাসওয়ার্ড ইনপুট করুন</string>
-    <string name="offline_page_hint">এগুলি সংরক্ষিত পৃষ্ঠা। আপনি অফলাইনে থাকা অবস্থায়ও এগুলি খুলতে পারেন</string>
-    <string name="history_page_hint_when_incognito">আপনি ছদ্মবেশী হয়ে গেছেন। নতুন ইতিহাস রেকর্ড করা হবে না।</string>
     <string name="action_preview">পূর্বরূপ</string>
     <string name="action_page_info">পৃষ্ঠা তথ্য</string>
     <string name="page_info_title">শিরোনাম:</string>
@@ -279,7 +276,7 @@
     <string name="chinese_server">চাইনিজ </string>
     <string name="global_server">গ্লোবাল </string>
     <string name="server_message">এই সার্ভারগুলির ডেটা সিঙ্ক্রোনাইজ করা হয় না। আপনাকে আবার লগ ইন করতে হবে।</string>
-    <string name="delete_bookmark_folder_message">%1$s  ফোল্ডারে থাকা বুকমার্কগুলিও মুছে ফেলা হবে। আপনি কি নিশ্চিত?</string>
+    <string name="delete_bookmark_folder_message">এতে %1$s ফোল্ডার ও এর বুকমার্কগুলো মুছে যাবে।</string>
     <string name="action_new">নতুন</string>
     <string name="block_hint">অবরুদ্ধ: কার্যকর করতে %1$s\n নতুন করে নেওয়া হয়েছে</string>
     <string name="unblock_hint">অবরুদ্ধ করা হয়েছে: কার্যকর করতে %1$s\n রিফ্রেশ</string>

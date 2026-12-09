@@ -36,7 +36,7 @@
     <string name="search">Vyhledávač</string>
     <string name="search_hint">Hledat nebo zadat adresu</string>
     <string name="action_delete">Smazat</string>
-    <string name="action_delete_all">Smazat vše</string>
+    <string name="action_delete_all">Vymazat</string>
     <string name="action_blank">Prázdná stránka</string>
     <string name="agent_chrome">Chrome (PC)</string>
     <string name="agent_ie">Windows (IE 11)</string>
@@ -123,7 +123,6 @@
     <string name="action_source">Zobrazit zdrojový kód</string>
     <string name="action_translate">Přeložit</string>
     <string name="title_edit_folder">Upravit složku</string>
-    <string name="msg_delete_folder">Chcete tuto složku smazat?</string>
     <string name="desc_suggestion">Návrh</string>
     <string name="desc_home">Domů</string>
     <string name="desc_menu">Menu</string>
@@ -178,7 +177,7 @@
     <string name="sync_prompt">Vaše aktuální místní záložky a nastavení budou přepsány. Pokračovat?</string>
     <string name="upload_prompt">Vaše aktuální místní záložky a nastavení budou nahrány na server. Pokračovat?</string>
     <string name="none">Žádné</string>
-    <string name="check_permission">Přístup byl odepřen. Chcete jej nyní povolit v nastavení?</string>
+    <string name="check_permission">%1$s — Přístup byl odepřen. Chcete jej nyní povolit v nastavení?</string>
     <string name="restore_tabs_hint">Chcete obnovit neuzavřené karty z minulé relace?</string>
     <string name="restore_tabs">Obnovit karty při spuštění</string>
     <string name="log_page_hint">Seznam blokovaných položek je v %1$s.\nMůžete seznam upravit, nebo dlouhým stisknutím následující položky zapnout/vypnout její blokování.</string>
@@ -225,8 +224,6 @@
     <string name="action_downloads">Stahování</string>
     <string name="empty_username_info">Zadejte prosím uživatelské jméno</string>
     <string name="empty_password_info">Zadejte prosím heslo</string>
-    <string name="offline_page_hint">Toto jsou uložené stránky. Můžete je otevřít i v režimu offline.</string>
-    <string name="history_page_hint_when_incognito">V anonymním režimu se historie prohlížení nezaznamenává.</string>
     <string name="action_preview">Náhled</string>
     <string name="action_page_info">Informace o stránce</string>
     <string name="page_info_title">Název:</string>
@@ -272,7 +269,7 @@
     <string name="chinese_server">Čínský</string>
     <string name="global_server">Globální</string>
     <string name="server_message">Data na těchto serverech nejsou synchronizována. Bude vyžadováno opětovné přihlášení.</string>
-    <string name="delete_bookmark_folder_message">Záložky ve složce %1$s budou také smazány. Opravdu pokračovat?</string>
+    <string name="delete_bookmark_folder_message">Tím se odstraní složka %1$s a záložky v ní.</string>
     <string name="action_new">Nová</string>
     <string name="block_hint">Zablokováno: %1$s\nZměny se projeví po obnovení stránky.</string>
     <string name="unblock_hint">Odblokováno: %1$s\nZměny se projeví po obnovení stránky.</string>
@@ -347,7 +344,7 @@
     <string name="move">Přesunout</string>
     <string name="done">Hotovo</string>
     <string name="root_folder">Výchozí složka</string>
-    <string name="delete_item_message">Opravdu chcete smazat %1$s?</string>
+    <string name="delete_item_message">Tím se odstraní %1$s.</string>
     <string name="item_has_been_deleted">Položka "%1$s" byla smazána</string>
     <string name="undo">Vrátit zpět</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Při abecedním řazení nelze seznam ručně uspořádat</string>
@@ -371,8 +368,6 @@
     <string name="desc_favorite_icon">Ikona oblíbené položky</string>
     <string name="action_save">Uložit</string>
     <string name="reset_to_default_settings">Obnovit výchozí nastavení</string>
-    <string name="save_data">Úspora dat</string>
-    <string name="save_data_description">Povolit režim úspory dat na kompatibilních webech</string>
     <string name="action_manage_favorites">Správce oblíbených</string>
     <string name="check_for_updates">Zkontrolovat aktualizace</string>
     <string name="checking_for_updates">Kontrola aktualizací…</string>
@@ -428,7 +423,6 @@
     <string name="today_and_yesterday">Dnes a včera</string>
     <string name="last_seven_days">Posledních 7 dní</string>
     <string name="all_time">Celá historie</string>
-    <string name="delete_history_from">Smazat historii za období</string>
     <string name="save_as_pdf">Uložit jako PDF</string>
     <string name="export">Exportovat</string>
     <string name="export_successfully">Export byl úspěšný</string>
@@ -492,7 +486,7 @@
     <string name="message_delete_selected_download_tasks">Smazat tyto úlohy stahování (celkem %1$d)?</string>
     <string name="file_name">Název souboru</string>
     <string name="rename">Přejmenovat</string>
-    <string name="message_re_download">Opravdu chcete smazat stažený soubor a stáhnout %1$s znovu?</string>
+    <string name="message_re_download">Tím se odstraní stávající soubor a znovu se stáhne %1$s.</string>
     <string name="share_image">Sdílet obrázek</string>
     <string name="action_copy_image">Kopírovat obrázek</string>
     <string name="ssl_warning_insecure_connection_message">Připojení k %1$s není zabezpečené:\n%2$s\nPřejete si přesto pokračovat?</string>
@@ -619,7 +613,6 @@
     <string name="toast_parsing_script">Zpracování skriptu…</string>
     <string name="title_add_metadata_block">Přidat blok metadat</string>
     <string name="message_add_metadata_block">Tento skript neobsahuje blok metadat, proto jej nelze uložit. Chcete k němu přidat výchozí blok metadat?</string>
-    <string name="title_disable_safe_browsing">Vypnout bezpečné prohlížení</string>
     <string name="title_close_all_tabs">Zavřít všechny karty</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Chcete před vypnutím anonymního režimu zavřít všechny karty?</string>
     <string name="action_close">Zavřít</string>
@@ -657,13 +650,11 @@
     <string name="message_delete_following_items">Opravdu chcete smazat následující položky?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Obnovit</string>
-    <string name="title_reset_site_conf">Obnovit nastavení webu</string>
-    <string name="message_reset_site_conf">Opravdu chcete obnovit nastavení pro web %1$s?</string>
+    <string name="message_reset_site_conf">Tím se obnoví výchozí nastavení webu %1$s.</string>
     <string name="title_ignore_ssl_warnings">Ignorovat varování SSL certifikátů</string>
     <string name="title_ignore_ssl_warnings_description">Upozornění: ignorování chyb SSL certifikátů může způsobit nebezpečné připojení k webu</string>
     <string name="message_ignore_ssl_warnings">Certifikáty SSL slouží k ověření totožnosti webu a šifrování spojení. Funguje to jako vložení dopisu do zalepené obálky – pouze vy a daný web můžete obálku otevřít a text přečíst.\n\nPokud budete varování SSL ignorovat, připojení k webu nemusí být zabezpečené a přenášená data mohou být zachycena či zcizena. Je to jako poslat dopis v poškozené obálce, kterou kdokoli s falešným certifikátem může otevřít.</string>
     <string name="title_ignore_ssl_warnings_confirmation">Rozumím rizikům nezabezpečeného připojení</string>
-    <string name="title_disable_safe_browsing_description">Bezpečné prohlížení umožňuje komponentě WebView chránit před malwarem a phishingovými útoky ověřováním odkazů</string>
     <string name="action_close_all_tabs">Zavřít všechny karty</string>
     <string name="action_close_other_tabs">Zavřít ostatní karty</string>
     <string name="action_close_tabs_to_the_bottom">Zavřít karty níže</string>
@@ -813,7 +804,6 @@
     <string name="camera_add_site_exception_allow">Povolit konkrétnímu webu přístup k fotoaparátu.</string>
     <string name="camera_add_site_exception_block">Blokovat konkrétnímu webu přístup k fotoaparátu.</string>
     <string name="tab_is_closed">Karta byla zavřena</string>
-    <string name="recently_closed_tabs">Zavřené karty</string>
     <string name="tabs">Karty</string>
     <string name="tab_settings">Nastavení karet</string>
     <string name="show_toast_to_undo_closing_tab">Zobrazit možnost vrátit zavření karty</string>
@@ -897,7 +887,6 @@
     <string name="disable_webrtc">Vypnout WebRTC</string>
     <string name="lock">Zamknout</string>
     <string name="unlock">Odemknout</string>
-    <string name="delete_items_message">Opravdu chcete smazat %1$d položek?</string>
     <string name="pip">Obraz v obraze</string>
     <string name="game_mode">Herní režim</string>
     <string name="game_mode_is_on">Herní režim je aktivní. Pro ukončení stiskněte tlačítko Zpět dvakrát</string>
@@ -915,8 +904,6 @@
     <string name="update_item_failed">Aktualizace %1$s se nezdařila</string>
     <string name="update_scripts_completed">Aktualizace skriptů byla dokončena.</string>
     <string name="request_item_update">Opravdu chcete aktualizovat %1$s?</string>
-    <string name="vibrate">Vibrace</string>
-    <string name="vibrate_allowed_description">Povolit webům používat vibrace</string>
     <string name="requires">Závislosti</string>
     <string name="resources">Zdroje</string>
     <string name="info_name">Název</string>
@@ -939,15 +926,9 @@
     <string name="no_camera">Žádný fotoaparát</string>
     <string name="two_row_toolbar">Dvouřádková lišta</string>
     <string name="experimental">Experimentální</string>
-    <string name="blur_effect">Efekt rozostření</string>
-    <string name="blur_effect_description">Povolit v aplikaci efekt rozostření. Některá zařízení jej nemusí podporovat.</string>
-    <string name="show_background_in_settings">Zobrazovat pozadí v nastavení</string>
-    <string name="show_background_in_settings_toast">Změna se projeví při příštím otevření nastavení</string>
     <string name="toolbars_settings">Nastavení lišt</string>
     <string name="toolbar">Lišta nástrojů</string>
     <string name="user_agent_in_desktop_mode">User-agent v počítačovém režimu</string>
-    <string name="user_agent_reduction">Redukce User-agent</string>
-    <string name="user_agent_reduction_description">Odstraní informace o zařízení a podrobné verzi z řetězce User-agent</string>
     <string name="operation_opendownloads">Otevřít stahování</string>
     <string name="closed_tab">Zavřeno %1$s</string>
     <plurals name="tabs_closed">

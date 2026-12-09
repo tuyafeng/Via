@@ -121,7 +121,6 @@
     <string name="action_source">Se kilde</string>
     <string name="action_translate">Oversæt</string>
     <string name="title_edit_folder">Rediger mappe</string>
-    <string name="msg_delete_folder">Vil du slette denne mappe?</string>
     <string name="desc_suggestion">Forslag</string>
     <string name="desc_home">Hjem</string>
     <string name="desc_menu">Menu</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">Dine nuværende lokale bogmærker og indstillinger vil blive overskrevet. Vil du fortsætte?</string>
     <string name="upload_prompt">Dine nuværende lokale bogmærker og indstillinger vil blive uploadet. Vil du fortsætte?</string>
     <string name="none">Ingen</string>
-    <string name="check_permission">Tilladelse nægtet. Vil du indstille det i indstillingerne nu?</string>
+    <string name="check_permission">%1$s — Tilladelse nægtet. Vil du indstille det i indstillingerne nu?</string>
     <string name="restore_tabs_hint">Vil du gendanne ulukkede faner fra den sidste session?</string>
     <string name="restore_tabs">Gendan faner ved opstart</string>
     <string name="log_page_hint">Blokeret liste er i %1$s.\nDu kan redigere listen eller trykke længe på følgende element for at aktivere/deaktivere dens blokade.</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">Downloads</string>
     <string name="empty_username_info">Indtast venligst dit brugernavn</string>
     <string name="empty_password_info">Indtast venligst din adgangskode</string>
-    <string name="offline_page_hint">Dette er gemte websider. Du kan åbne dem, selv når du er offline.</string>
-    <string name="history_page_hint_when_incognito">Historien vil ikke blive optaget, når du er i \"inkognitotilstand\".</string>
     <string name="action_preview">Forhåndsvisning</string>
     <string name="action_page_info">Sideoplysninger</string>
     <string name="page_info_title">Titel:</string>
@@ -269,7 +266,7 @@
     <string name="chinese_server">kinesisk</string>
     <string name="global_server">Global</string>
     <string name="server_message">Dataene på disse servere er ikke synkroniseret. Du bliver bedt om at logge ind igen.</string>
-    <string name="delete_bookmark_folder_message">Bogmærker i mappen %1$s vil også blive slettet. Er du sikker?</string>
+    <string name="delete_bookmark_folder_message">Dette sletter mappen %1$s og bogmærkerne i den.</string>
     <string name="action_new">Ny</string>
     <string name="block_hint">Blokeret: %1$s\nOpdater for at træde i kraft.</string>
     <string name="unblock_hint">Ophævet: %1$s\nOpdater for at træde i kraft.</string>
@@ -352,7 +349,7 @@
     <string name="move">Flyt</string>
     <string name="done">Udført</string>
     <string name="root_folder">Rodmappe</string>
-    <string name="delete_item_message">Er du sikker på, at du vil slette %1$s?</string>
+    <string name="delete_item_message">Dette sletter %1$s.</string>
     <string name="item_has_been_deleted">\"%1$s\" er blevet slettet</string>
     <string name="undo">Fortryd</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Kan ikke sortere listen ved alfabetisk sortering</string>
@@ -376,8 +373,6 @@
     <string name="desc_favorite_icon">Ikon for en favorit</string>
     <string name="action_save">Gem</string>
     <string name="reset_to_default_settings">Nulstil til standardindstillinger</string>
-    <string name="save_data">Gem data</string>
-    <string name="save_data_description">Aktiver databesparelsestilstand på kompatible websteder</string>
     <string name="action_manage_favorites">Favoritadministrator</string>
     <string name="check_for_updates">Søg efter opdateringer</string>
     <string name="checking_for_updates">Søger efter opdateringer</string>
@@ -435,7 +430,6 @@
     <string name="today_and_yesterday">I dag og i går</string>
     <string name="last_seven_days">Sidste 7 dage</string>
     <string name="all_time">Hele tiden</string>
-    <string name="delete_history_from">Slet historik fra</string>
     <string name="save_as_pdf">Gem som PDF</string>
     <string name="export">Eksporter</string>
     <string name="export_successfully">Eksporteret med succes</string>
@@ -612,7 +606,6 @@
     <string name="toast_parsing_script">Analyser script...</string>
     <string name="title_add_metadata_block">Tilføj metadatablok</string>
     <string name="message_add_metadata_block">Dette script har ingen metadatablok, så det kan ikke gemmes. Vil du tilføje en standard metadatablok til den?</string>
-    <string name="title_disable_safe_browsing">Deaktiver sikker browsing</string>
     <string name="title_close_all_tabs">Luk alle faner</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Vil du lukke alle faner, før du deaktiverer inkognitotilstand?</string>
     <string name="action_close">Luk</string>
@@ -650,13 +643,11 @@
     <string name="message_delete_following_items">Er du sikker på, at du vil slette følgende elementer?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Nulstil</string>
-    <string name="title_reset_site_conf">Nulstil webstedskonfiguration</string>
-    <string name="message_reset_site_conf">Er du sikker på, at du vil nulstille webstedskonfigurationen for %1$s?</string>
+    <string name="message_reset_site_conf">Dette nulstiller webstedsindstillingerne for %1$s.</string>
     <string name="title_ignore_ssl_warnings">Ignorer advarsler om SSL-certifikat</string>
     <string name="title_ignore_ssl_warnings_description">Vær forsigtig, ignorering af ssl-certifikatadvarsler kan gøre forbindelsen til webstedet usikker</string>
     <string name="message_ignore_ssl_warnings">SSL-certifikater bruges til at bekræfte webstedets identiteter og kryptere forbindelsen. Det er ligesom at lægge et brev i en konvolut og poste det, kun du og hjemmesiden kan åbne konvolutten og læse brevet.\n\nNår du ignorerer SSL-advarslerne, kan forbindelsen til hjemmesiden være usikker, hvilket betyder at de data, der overføres med hjemmesiden, kan blive stjålet. Det er som at lægge brevet i en ødelagt konvolut og poste det, en person, der forfalskede certifikatet, kunne åbne det.</string>
     <string name="title_ignore_ssl_warnings_confirmation">Jeg ved, at dette kan gøre forbindelsen usikker</string>
-    <string name="title_disable_safe_browsing_description">Sikker browsing giver WebView mulighed for at beskytte mod malware og phishing-angreb ved at bekræfte linkene</string>
     <string name="action_close_all_tabs">Luk alle faner</string>
     <string name="action_close_other_tabs">Luk andre faner</string>
     <string name="action_close_tabs_to_the_bottom">Luk faner til bunden</string>
@@ -804,7 +795,6 @@
     <string name="camera_add_site_exception_allow">Tillad et bestemt websted at bruge dit kamera.</string>
     <string name="camera_add_site_exception_block">Bloker et bestemt websted for at bruge dit kamera.</string>
     <string name="tab_is_closed">Fanen er lukket</string>
-    <string name="recently_closed_tabs">Nyligt lukkede faner</string>
     <string name="tabs">Faner</string>
     <string name="tab_settings">Faneindstillinger</string>
     <string name="show_toast_to_undo_closing_tab">Vis toast for at fortryde lukkefane</string>

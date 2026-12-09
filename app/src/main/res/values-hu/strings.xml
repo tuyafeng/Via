@@ -117,7 +117,6 @@
     <string name="action_source">Lap Forráskódja</string>
     <string name="action_translate">Fordítás</string>
     <string name="title_edit_folder">Mappa Szerkesztése</string>
-    <string name="msg_delete_folder">Törlöd ezt a mappát?</string>
     <string name="desc_suggestion">javaslat</string>
     <string name="desc_home">kezdőlap</string>
     <string name="desc_menu">menü</string>
@@ -183,7 +182,7 @@
     <string name="sync_prompt">Ez felül fogja írni az aktuális helyi könyvjelzőidet és beállításaidat. Folytatod?</string>
     <string name="upload_prompt">Ez fel fogja tölteni az aktuális helyi könyvjelzőidet és beállításaidat. Folytatod?</string>
     <string name="none">Semmi</string>
-    <string name="check_permission">Hozzáférés megtagadva. Beállítod most a beállításoknál?</string>
+    <string name="check_permission">%1$s — Hozzáférés megtagadva. Beállítod most a beállításoknál?</string>
     <string name="restore_tabs_hint">Visszaállítod a legutóbbi böngészés nem bezárt lapjait?</string>
     <string name="restore_tabs">Lapok helyreállítása induláskor</string>
     <string name="log_page_hint">Kimásolhatod a következő linket vagy domaint  és beillesztheted ide %1$s, hogy blokkold a betöltését az Egyéni Blokkolás funkcióval.</string>
@@ -230,8 +229,6 @@
     <string name="action_downloads">Letöltés</string>
     <string name="empty_username_info">Kérlek add meg a felhasználóneved.</string>
     <string name="empty_password_info">Kérlek add meg a jelszavad.</string>
-    <string name="offline_page_hint">Itt láthatók a Mentett Oldalak. Bármikor olvashatóak, hálózati kapcsolattól függetlenül.</string>
-    <string name="history_page_hint_when_incognito">Inkognitó módba léptél. Nem kerülnek mentésre új böngészési előzmények.</string>
     <string name="action_preview">Előnézet</string>
     <string name="action_page_info">Oldal Infó</string>
     <string name="page_info_title">Cím:</string>

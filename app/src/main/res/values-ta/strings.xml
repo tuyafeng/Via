@@ -122,7 +122,6 @@
     <string name="action_source">மூலத்தை பார்</string>
     <string name="action_translate">மொழிபெயர்</string>
     <string name="title_edit_folder">கோப்புறையைத் திருத்து</string>
-    <string name="msg_delete_folder">இந்த கோப்புறையை நீக்க விரும்புகிறீர்களா?</string>
     <string name="desc_suggestion">பரிந்துரை</string>
     <string name="desc_home">வீடு</string>
     <string name="desc_menu">பட்டியல்</string>
@@ -188,7 +187,7 @@
     <string name="sync_prompt">உங்கள் தற்போதைய உள்ளூர் புக்மார்க்குகள் மற்றும் அமைப்புகள் மேலெழுதப்படும். தொடரவா?</string>
     <string name="upload_prompt">உங்கள் தற்போதைய உள்ளூர் புக்மார்க்குகள் மற்றும் அமைப்புகள் பதிவேற்றப்படும். தொடரவா?</string>
     <string name="none">எதுவுமில்லை</string>
-    <string name="check_permission">அனுமதி மறுக்கப்பட்டது. இப்போது அதை அமைப்புகளில் அமைக்க விரும்புகிறீர்களா?</string>
+    <string name="check_permission">%1$s — அனுமதி மறுக்கப்பட்டது. இப்போது அதை அமைப்புகளில் அமைக்க விரும்புகிறீர்களா?</string>
     <string name="restore_tabs_hint">கடைசி அமர்விலிருந்து திறக்கப்படாத தாவல்களை மீட்டமைக்க விரும்புகிறீர்களா?</string>
     <string name="restore_tabs">தொடக்கத்தில் தாவல்களை மீட்டமைக்கவும்</string>
     <string name="log_page_hint">தடுக்கப்பட்ட பட்டியல் %1$s இல் உள்ளது.\nநீங்கள் பட்டியலைத் திருத்தலாம் அல்லது பின்வரும் உருப்படியை அதன் முற்றுகையை இயக்க / முடக்க நீண்ட நேரம் அழுத்தவும்.</string>
@@ -235,8 +234,6 @@
     <string name="action_downloads">பதிவிறக்கங்கள்</string>
     <string name="empty_username_info">உங்கள் பயனர்பெயரை உள்ளிடவும்</string>
     <string name="empty_password_info">உங்கள் கடவுச்சொல்லை உள்ளிடவும்</string>
-    <string name="offline_page_hint">இவை சேமிக்கப்பட்ட வலைப்பக்கங்கள். நீங்கள் ஆஃப்லைனில் இருக்கும்போது கூட அவற்றைத் திறக்கலாம்.</string>
-    <string name="history_page_hint_when_incognito">நீங்கள் மறைநிலை போயிருக்கிறீர்கள். வரலாறு பதிவு செய்யப்படாது.</string>
     <string name="action_preview">முன்னோட்டம்</string>
     <string name="action_page_info">பக்கத் தகவல்</string>
     <string name="page_info_title">தலைப்பு:</string>
@@ -281,7 +278,7 @@
     <string name="chinese_server">சீன</string>
     <string name="global_server">உலகளாவிய</string>
     <string name="server_message">இந்த சேவையகங்களின் தரவு ஒத்திசைக்கப்படவில்லை. நீங்கள் மீண்டும் உள்நுழைய வேண்டும்.</string>
-    <string name="delete_bookmark_folder_message">%1$s கோப்புறையில் உள்ள புக்மார்க்குகளும் நீக்கப்படும். நீ சொல்வது உறுதியா?</string>
+    <string name="delete_bookmark_folder_message">இதனால் %1$s கோப்புறையும் அதில் உள்ள புக்மார்க்குகளும் நீக்கப்படும்.</string>
     <string name="action_new">புதியது</string>
     <string name="block_hint">Blocked: %1$s\nநடைமுறைக்கு வர புதுப்பிக்கவும்.</string>
     <string name="unblock_hint">Unblocked: %1$s\nநடைமுறைக்கு வர புதுப்பிக்கவும்.</string>

@@ -121,7 +121,6 @@
 <string name="action_source">सोर्स पहा</string>
 <string name="action_translate">भाषांतर करा</string>
 <string name="title_edit_folder">फोल्डर संपादित करा</string>
-<string name="msg_delete_folder">तुम्हाला हा फोल्डर हटवायचा आहे का?</string>
 <string name="desc_suggestion">सूचना</string>
 <string name="desc_home">मुख्यपृष्ठ</string>
 <string name="desc_menu">मेनू</string>
@@ -176,7 +175,7 @@
 <string name="sync_prompt">तुमचे सद्य स्थानिक बुकमार्क आणि सेटिंग्ज अधिलिखित केली जातील. पुढे जायचे आहे का?</string>
 <string name="upload_prompt">तुमचे सद्य स्थानिक बुकमार्क आणि सेटिंग्ज अपलोड केली जातील. पुढे जायचे आहे का?</string>
 <string name="none">काहीही नाही</string>
-<string name="check_permission">परवानगी नाकारली. तुम्हाला आता सेटिंग्जमध्ये सेट करायचे आहे का?</string>
+<string name="check_permission">%1$s — परवानगी नाकारली. तुम्हाला आता सेटिंग्जमध्ये सेट करायचे आहे का?</string>
 <string name="restore_tabs_hint">तुम्हाला मागील सत्रातील न बंद केलेले टॅब पुनर्संचयित करायचे आहेत का?</string>
 <string name="restore_tabs">स्टार्टअपवर टॅब पुनर्संचयित करा</string>
 <string name="log_page_hint">ब्लॉक केलेली यादी %1$s मध्ये आहे.\nतुम्ही यादी संपादित करू शकता किंवा खालील आयटमला लांब दाबून त्याचे ब्लॉक सक्षम/अक्षम करू शकता.</string>
@@ -223,8 +222,6 @@
 <string name="action_downloads">डाउनलोड</string>
 <string name="empty_username_info">कृपया तुमचे वापरकर्तानाव प्रविष्ट करा</string>
 <string name="empty_password_info">कृपया तुमचा पासवर्ड प्रविष्ट करा</string>
-<string name="offline_page_hint">हे जतन केलेले वेबपृष्ठ आहेत. तुम्ही ऑफलाइन असतानाही तुम्ही ते उघडू शकता.</string>
-<string name="history_page_hint_when_incognito">\"गुप्त मोड\"मध्ये असताना इतिहास नोंदवला जाणार नाही.</string>
 <string name="action_preview">पूर्वावलोकन</string>
 <string name="action_page_info">पृष्ठ माहिती</string>
 <string name="page_info_title">शीर्षक:</string>
@@ -269,7 +266,7 @@
 <string name="chinese_server">चीनी</string>
 <string name="global_server">ग्लोबल</string>
 <string name="server_message">या सर्व्हरचा डेटा सिंक्रनाइझ केलेला नाही. तुम्हाला पुन्हा लॉग इन करावे लागेल.</string>
-<string name="delete_bookmark_folder_message">फोल्डर %1$s मधील बुकमार्क देखील हटवली जातील. तुम्हाला खात्री आहे का?</string>
+<string name="delete_bookmark_folder_message">यामुळे %1$s फोल्डर आणि त्यातील बुकमार्क हटवले जातील.</string>
 <string name="action_new">नवीन</string>
 <string name="block_hint">ब्लॉक केले: %1$s\nप्रभावी होण्यासाठी रिफ्रेश करा.</string>
 <string name="unblock_hint">अनब्लॉक केले: %1$s\nप्रभावी होण्यासाठी रिफ्रेश करा.</string>
@@ -352,7 +349,7 @@
 <string name="move">हलवा</string>
 <string name="done">झाले</string>
 <string name="root_folder">रूट फोल्डर</string>
-<string name="delete_item_message">तुम्हाला %1$s हटवायचे आहे याची खात्री आहे का?</string>
+<string name="delete_item_message">यामुळे %1$s हटवले जाईल.</string>
 <string name="item_has_been_deleted">\"%1$s\" हटवले गेले आहे</string>
 <string name="undo">पूर्ववत करा</string>
 <string name="can_not_sort_list_when_sorting_alphabetically">अक्षरक्रमानुसार क्रमवारी लावताना यादी क्रमवारी लावता येत नाही</string>
@@ -376,8 +373,6 @@
 <string name="desc_favorite_icon">आवडत्याचे चिन्ह</string>
 <string name="action_save">जतन करा</string>
 <string name="reset_to_default_settings">डीफॉल्ट सेटिंग्जवर पुनर्स्थापित करा</string>
-<string name="save_data">डेटा जतन करा</string>
-<string name="save_data_description">सुसंगत वेबसाइटवर डेटा-बचत मोड सक्षम करा</string>
 <string name="action_manage_favorites">आवडते व्यवस्थापक</string>
 <string name="check_for_updates">अद्यतनांसाठी तपासा</string>
 <string name="checking_for_updates">अद्यतनांसाठी तपासत आहे</string>
@@ -433,7 +428,6 @@
 <string name="today_and_yesterday">आज आणि काल</string>
 <string name="last_seven_days">शेवटचे 7 दिवस</string>
 <string name="all_time">सर्व काळ</string>
-<string name="delete_history_from">इतिहास हटवा</string>
 <string name="save_as_pdf">PDF म्हणून जतन करा</string>
 <string name="export">निर्यात करा</string>
 <string name="export_successfully">यशस्वीरित्या निर्यात केले</string>
@@ -610,7 +604,6 @@
 <string name="toast_parsing_script">स्क्रिप्ट पार्सिंग चालू आहे…</string>
 <string name="title_add_metadata_block">मेटाडेटा ब्लॉक जोडा</string>
 <string name="message_add_metadata_block">या स्क्रिप्टमध्ये मेटाडेटा ब्लॉक नाही, त्यामुळे हे जतन करता येणार नाही. तुम्हाला त्यात एक डिफॉल्ट मेटाडेटा ब्लॉक जोडायचा आहे का?</string>
-<string name="title_disable_safe_browsing">सुरक्षित ब्राउझिंग अक्षम करा</string>
 <string name="title_close_all_tabs">सर्व टॅब बंद करा</string>
 <string name="message_close_all_tabs_before_disabling_incognito_mode">गुप्त मोड अक्षम करण्यापूर्वी तुम्हाला सर्व टॅब बंद करायचे आहेत का?</string>
 <string name="action_close">बंद करा</string>
@@ -648,13 +641,11 @@
 <string name="message_delete_following_items">तुम्हाला खालील घटक हटवायचे आहेत का?</string>
 <string name="list_item">• %1$s</string>
 <string name="action_reset">रीसेट करा</string>
-<string name="title_reset_site_conf">साइट कॉन्फिगरेशन रीसेट करा</string>
-<string name="message_reset_site_conf">%1$s साठी साइट कॉन्फिगरेशन रीसेट करायचे आहे का?</string>
+<string name="message_reset_site_conf">यामुळे %1$s साठी साइट सेटिंग्ज रीसेट होतील.</string>
 <string name="title_ignore_ssl_warnings">SSL प्रमाणपत्र चेतावण्या दुर्लक्षित करा</string>
 <string name="title_ignore_ssl_warnings_description">कृपया काळजी घ्या, SSL प्रमाणपत्र चेतावण्या दुर्लक्षित केल्याने वेबसाइटशी कनेक्शन असुरक्षित होऊ शकते</string>
 <string name="message_ignore_ssl_warnings">SSL प्रमाणपत्र वेबसाइटची ओळख सत्यापित करण्यासाठी आणि कनेक्शन एन्क्रिप्ट करण्यासाठी वापरले जाते. हे पत्र लिफाफ्यात ठेवून पोस्ट करण्यासारखे आहे, फक्त तुम्ही आणि वेबसाइट लिफाफा उघडू शकता आणि पत्र वाचू शकता.\n\nएकदा तुम्ही SSL चेतावण्या दुर्लक्षित केल्या की, वेबसाइटशी कनेक्शन असुरक्षित असू शकते, म्हणजे वेबसाइटशी प्रसारित डेटा चोरी होऊ शकतो. हे तुटलेल्या लिफाफ्यात पत्र ठेवून पोस्ट करण्यासारखे आहे, प्रमाणपत्र बनावट करणारा कोणीही ते उघडू शकतो.</string>
 <string name="title_ignore_ssl_warnings_confirmation">मला माहित आहे की हे कनेक्शन असुरक्षित करू शकते</string>
-<string name="title_disable_safe_browsing_description">सुरक्षित ब्राउझिंग WebView ला मालवेअर आणि फिशिंग हल्ल्यांपासून संरक्षण करते</string>
 <string name="action_close_all_tabs">सर्व टॅब बंद करा</string>
 <string name="action_close_other_tabs">इतर टॅब बंद करा</string>
 <string name="action_close_tabs_to_the_bottom">खालील टॅब बंद करा</string>
@@ -802,7 +793,6 @@
 <string name="camera_add_site_exception_allow">विशिष्ट साइटला तुमचा कॅमेरा वापरण्याची परवानगी द्या.</string>
 <string name="camera_add_site_exception_block">विशिष्ट साइटला तुमचा कॅमेरा वापरण्यापासून अवरोधित करा.</string>
 <string name="tab_is_closed">टॅब बंद आहे</string>
-<string name="recently_closed_tabs">अलीकडे बंद केलेले टॅब</string>
 <string name="tabs">टॅब</string>
 <string name="tab_settings">टॅब सेटिंग्ज</string>
 <string name="show_toast_to_undo_closing_tab">टॅब बंद करणे पूर्ववत करण्यासाठी टॉस्ट दाखवा</string>
@@ -886,7 +876,6 @@
 <string name="disable_webrtc">WebRTC अकार्यक्षम करा</string>
 <string name="lock">लॉक</string>
 <string name="unlock">अनलॉक</string>
-<string name="delete_items_message">तुम्हाला नक्की %1$d वस्तू हटवायच्या आहेत का?</string>
 <string name="pip">चित्रात चित्र (Picture in Picture)</string>
 <string name="game_mode">गेम मोड</string>
 <string name="game_mode_is_on">गेम मोड सक्रिय आहे, बाहेर पडण्यासाठी मागे बटण दोन वेळा दाबा</string>
@@ -904,8 +893,6 @@
 <string name="update_item_failed">%1$s अपडेट अयशस्वी</string>
 <string name="update_scripts_completed">स्क्रिप्ट अपडेट पूर्ण झाले.</string>
 <string name="request_item_update">तुम्हाला नक्की %1$s अपडेट करायचे आहे का?</string>
-<string name="vibrate">कंपन</string>
-<string name="vibrate_allowed_description">साइट्सना कंपन करण्याची परवानगी द्या</string>
 <string name="requires">आवश्यक</string>
 <string name="resources">संसाधने</string>
 <string name="info_name">नाव</string>
@@ -928,14 +915,8 @@
 <string name="no_camera">कॅमेरा नाही</string>
 <string name="two_row_toolbar">दोन ओळींची साधनपट्टी</string>
 <string name="experimental">प्रायोगिक</string>
-<string name="blur_effect">अस्पष्ट प्रभाव</string>
-<string name="blur_effect_description">अ‍ॅपसाठी अस्पष्ट प्रभाव सक्षम करा. काही उपकरणांवर हे समर्थित नसू शकते.</string>
-<string name="show_background_in_settings">सेटिंग्जमध्ये पार्श्वभूमी दाखवा</string>
-<string name="show_background_in_settings_toast">हे पुढील वेळी सेटिंग्ज उघडल्यावर प्रभावी होईल</string>
 <string name="toolbars_settings">साधनपट्टी सेटिंग्ज</string>
 <string name="user_agent_in_desktop_mode">डेस्कटॉप मोडमध्ये वापरकर्ता-एजंट</string>
-<string name="user_agent_reduction">वापरकर्ता-एजंट कमी करणे</string>
-<string name="user_agent_reduction_description">वापरकर्ता-एजंटमधून डिव्हाइस माहिती आणि लहान आवृत्ती माहिती काढा</string>
 <string name="operation_opendownloads">डाउनलोड उघडा</string>
 <string name="closed_tab">%1$s बंद केले</string>
 <plurals name="tabs_closed">

@@ -36,7 +36,7 @@
     <string name="search">Công cụ tìm kiếm</string>
     <string name="search_hint">Tìm kiếm</string>
     <string name="action_delete">Xóa</string>
-    <string name="action_delete_all">Xóa tất cả</string>
+    <string name="action_delete_all">Xóa</string>
     <string name="action_blank">Trang trống</string>
     <string name="agent_chrome">Chrome (PC)</string>
     <string name="agent_ie">Windows (IE 11)</string>
@@ -123,7 +123,6 @@
     <string name="action_source">Xem mã nguồn</string>
     <string name="action_translate">Dịch</string>
     <string name="title_edit_folder">Chỉnh sửa thư mục</string>
-    <string name="msg_delete_folder">Bạn có muốn xóa thư mục này không?</string>
     <string name="desc_suggestion">Gợi ý</string>
     <string name="desc_home">Trang chủ</string>
     <string name="desc_menu">Menu</string>
@@ -178,7 +177,7 @@
     <string name="sync_prompt">Dấu trang và cài đặt cục bộ hiện tại của bạn sẽ bị ghi đè. Tiếp tục?</string>
     <string name="upload_prompt">Dấu trang và cài đặt cục bộ hiện tại của bạn sẽ được tải lên. Tiếp tục?</string>
     <string name="none">Không có</string>
-    <string name="check_permission">Quyền bị từ chối. Bạn có muốn thiết lập trong cài đặt ngay bây giờ không?</string>
+    <string name="check_permission">%1$s — Quyền bị từ chối. Bạn có muốn mở Cài đặt để cấp quyền không?</string>
     <string name="restore_tabs_hint">Bạn có muốn khôi phục các tab chưa đóng từ phiên trước không?</string>
     <string name="restore_tabs">Khôi phục tab khi khởi động</string>
     <string name="log_page_hint">Danh sách chặn nằm ở %1$s.\nBạn có thể chỉnh sửa danh sách hoặc nhấn giữ mục bên dưới để bật/tắt chặn.</string>
@@ -225,8 +224,6 @@
     <string name="action_downloads">Tải xuống</string>
     <string name="empty_username_info">Vui lòng nhập tên người dùng</string>
     <string name="empty_password_info">Vui lòng nhập mật khẩu</string>
-    <string name="offline_page_hint">Đây là các trang web đã lưu. Bạn có thể mở chúng ngay cả khi ngoại tuyến.</string>
-    <string name="history_page_hint_when_incognito">Lịch sử sẽ không được ghi lại khi bạn đang ở \"Chế độ ẩn danh\".</string>
     <string name="action_preview">Xem trước</string>
     <string name="action_page_info">Thông tin trang</string>
     <string name="page_info_title">Tiêu đề:</string>
@@ -272,7 +269,7 @@
     <string name="chinese_server">Trung Quốc</string>
     <string name="global_server">Quốc tế</string>
     <string name="server_message">Dữ liệu của các máy chủ này không được đồng bộ hóa. Bạn sẽ cần đăng nhập lại.</string>
-    <string name="delete_bookmark_folder_message">Các dấu trang trong thư mục %1$s cũng sẽ bị xóa. Bạn có chắc chắn không?</string>
+    <string name="delete_bookmark_folder_message">Thao tác này sẽ xóa thư mục %1$s và các dấu trang bên trong.</string>
     <string name="action_new">Mới</string>
     <string name="block_hint">Đã chặn: %1$s\nLàm mới trang để có hiệu lực.</string>
     <string name="unblock_hint">Đã bỏ chặn: %1$s\nLàm mới trang để có hiệu lực.</string>
@@ -355,7 +352,7 @@
     <string name="move">Di chuyển</string>
     <string name="done">Xong</string>
     <string name="root_folder">Thư mục gốc</string>
-    <string name="delete_item_message">Bạn có chắc chắn muốn xóa %1$s không?</string>
+    <string name="delete_item_message">Thao tác này sẽ xóa %1$s.</string>
     <string name="item_has_been_deleted">Đã xóa \"%1$s\"</string>
     <string name="undo">Khôi phục</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Không thể sắp xếp danh sách khi đang sắp xếp theo bảng chữ cái</string>
@@ -379,8 +376,6 @@
     <string name="desc_favorite_icon">Biểu tượng mục yêu thích</string>
     <string name="action_save">Lưu</string>
     <string name="reset_to_default_settings">Khôi phục cài đặt mặc định</string>
-    <string name="save_data">Tiết kiệm dữ liệu</string>
-    <string name="save_data_description">Bật chế độ tiết kiệm dữ liệu trên các trang web tương thích</string>
     <string name="action_manage_favorites">Quản lý mục yêu thích</string>
     <string name="check_for_updates">Kiểm tra cập nhật</string>
     <string name="checking_for_updates">Đang kiểm tra cập nhật</string>
@@ -438,7 +433,6 @@
     <string name="today_and_yesterday">Hôm nay và hôm qua</string>
     <string name="last_seven_days">7 ngày qua</string>
     <string name="all_time">Mọi lúc</string>
-    <string name="delete_history_from">Xóa lịch sử từ</string>
     <string name="save_as_pdf">Lưu dưới dạng PDF</string>
     <string name="export">Xuất</string>
     <string name="export_successfully">Xuất thành công</string>
@@ -502,7 +496,7 @@
     <string name="message_delete_selected_download_tasks">Xóa các tác vụ tải xuống này (tổng cộng %1$d)?</string>
     <string name="file_name">Tên tệp</string>
     <string name="rename">Đổi tên</string>
-    <string name="message_re_download">Bạn có chắc chắn muốn xóa tệp đã tải xuống và tải lại %1$s không?</string>
+    <string name="message_re_download">Thao tác này sẽ xóa tệp hiện có và tải lại %1$s.</string>
     <string name="share_image">Chia sẻ hình ảnh</string>
     <string name="action_copy_image">Sao chép hình ảnh</string>
     <string name="ssl_warning_insecure_connection_message">Kết nối tới %1$s không an toàn:\n%2$s\nVẫn tiếp tục?</string>
@@ -629,7 +623,6 @@
     <string name="toast_parsing_script">Đang phân tích script…</string>
     <string name="title_add_metadata_block">Thêm khối siêu dữ liệu</string>
     <string name="message_add_metadata_block">Script này không có khối siêu dữ liệu nên không thể lưu. Bạn có muốn thêm khối siêu dữ liệu mặc định cho nó không?</string>
-    <string name="title_disable_safe_browsing">Tắt duyệt web an toàn</string>
     <string name="title_close_all_tabs">Đóng tất cả tab</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Bạn có muốn đóng tất cả tab trước khi tắt chế độ ẩn danh không?</string>
     <string name="action_close">Đóng</string>
@@ -667,13 +660,11 @@
     <string name="message_delete_following_items">Bạn có chắc chắn muốn xóa các mục sau không?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Đặt lại</string>
-    <string name="title_reset_site_conf">Đặt lại cấu hình trang web</string>
-    <string name="message_reset_site_conf">Bạn có chắc chắn muốn đặt lại cấu hình trang web cho %1$s không?</string>
+    <string name="message_reset_site_conf">Thao tác này sẽ đặt lại cài đặt của trang %1$s.</string>
     <string name="title_ignore_ssl_warnings">Bỏ qua cảnh báo chứng chỉ SSL</string>
     <string name="title_ignore_ssl_warnings_description">Hãy cẩn thận, bỏ qua cảnh báo chứng chỉ SSL có thể làm kết nối tới trang web không an toàn</string>
     <string name="message_ignore_ssl_warnings">Chứng chỉ SSL được dùng để xác minh danh tính trang web và mã hóa kết nối. Điều này giống như bỏ thư vào phong bì và gửi đi, chỉ bạn và trang web mới mở phong bì và đọc thư được.\n\nMột khi bạn bỏ qua cảnh báo SSL, kết nối tới trang web có thể không an toàn, nghĩa là dữ liệu truyền với trang web có thể bị đánh cắp. Điều này giống như bỏ thư vào một phong bì rách rồi gửi đi, kẻ giả mạo chứng chỉ có thể mở ra đọc.</string>
     <string name="title_ignore_ssl_warnings_confirmation">Tôi hiểu điều này có thể khiến kết nối không an toàn</string>
-    <string name="title_disable_safe_browsing_description">Duyệt web an toàn cho phép WebView bảo vệ chống lại phần mềm độc hại và tấn công lừa đảo bằng cách xác minh các liên kết</string>
     <string name="action_close_all_tabs">Đóng tất cả tab</string>
     <string name="action_close_other_tabs">Đóng các tab khác</string>
     <string name="action_close_tabs_to_the_bottom">Đóng các tab bên dưới</string>
@@ -823,7 +814,6 @@
     <string name="camera_add_site_exception_allow">Cho phép một trang web cụ thể dùng máy ảnh của bạn.</string>
     <string name="camera_add_site_exception_block">Chặn một trang web cụ thể dùng máy ảnh của bạn.</string>
     <string name="tab_is_closed">Tab đã đóng</string>
-    <string name="recently_closed_tabs">Các tab đã đóng</string>
     <string name="tabs">Tab</string>
     <string name="tab_settings">Cài đặt tab</string>
     <string name="show_toast_to_undo_closing_tab">Hiện thông báo để khôi phục đóng tab</string>
@@ -907,7 +897,6 @@
     <string name="disable_webrtc">Tắt WebRTC</string>
     <string name="lock">Khóa</string>
     <string name="unlock">Mở khóa</string>
-    <string name="delete_items_message">Bạn có chắc chắn muốn xóa %1$d mục không?</string>
     <string name="pip">Hình trong hình (PiP)</string>
     <string name="game_mode">Chế độ trò chơi</string>
     <string name="game_mode_is_on">Chế độ trò chơi đang bật, nhấn phím quay lại hai lần để thoát</string>
@@ -925,8 +914,6 @@
     <string name="update_item_failed">Cập nhật %1$s thất bại</string>
     <string name="update_scripts_completed">Cập nhật script hoàn tất.</string>
     <string name="request_item_update">Bạn có chắc chắn muốn cập nhật %1$s không?</string>
-    <string name="vibrate">Rung</string>
-    <string name="vibrate_allowed_description">Cho phép các trang rung</string>
     <string name="requires">Yêu cầu</string>
     <string name="resources">Tài nguyên</string>
     <string name="info_name">Tên</string>
@@ -949,15 +936,9 @@
     <string name="no_camera">Không có máy ảnh</string>
     <string name="two_row_toolbar">Thanh công cụ hai hàng</string>
     <string name="experimental">Thử nghiệm</string>
-    <string name="blur_effect">Hiệu ứng làm mờ</string>
-    <string name="blur_effect_description">Bật hiệu ứng làm mờ cho ứng dụng. Một số thiết bị có thể không hỗ trợ.</string>
-    <string name="show_background_in_settings">Hiện hình nền trong cài đặt</string>
-    <string name="show_background_in_settings_toast">Sẽ có hiệu lực vào lần tiếp theo bạn mở Cài đặt</string>
     <string name="toolbars_settings">Cài đặt thanh công cụ</string>
     <string name="toolbar">Thanh công cụ</string>
     <string name="user_agent_in_desktop_mode">User-agent ở chế độ máy tính</string>
-    <string name="user_agent_reduction">Rút gọn User-agent</string>
-    <string name="user_agent_reduction_description">Xóa thông tin thiết bị và thông tin phiên bản phụ khỏi User-agent</string>
     <string name="operation_opendownloads">Mở mục tải xuống</string>
     <string name="closed_tab">Đã đóng %1$s</string>
     <plurals name="tabs_closed">

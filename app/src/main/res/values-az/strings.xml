@@ -121,7 +121,6 @@
     <string name="action_source">Mənbəyə bax</string>
     <string name="action_translate">Tərcümə et</string>
     <string name="title_edit_folder">Qovluğu redaktə et</string>
-    <string name="msg_delete_folder">Bu qovluğu silmək istəyirsinizmi?</string>
     <string name="desc_suggestion">Təklif</string>
     <string name="desc_home">Ev</string>
     <string name="desc_menu">Siyahı</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">Cari yerli əlfəcinləriniz və tənzimləmələriniz üzərinə yazılacaq. Davam edilsin?</string>
     <string name="upload_prompt">Cari yerli əlfəcinləriniz və tənzimləmələriniz yüklənəcək. Davam edilsin?</string>
     <string name="none">Heç biri</string>
-    <string name="check_permission">İcazə rədd edildi. Bunu indi tənzimləmələrdə təyin etmək istəyirsiniz?</string>
+    <string name="check_permission">%1$s — İcazə rədd edildi. Bunu indi tənzimləmələrdə təyin etmək istəyirsiniz?</string>
     <string name="restore_tabs_hint">Son sessiyadan bağlanmamış səhifələri bərpa etmək istəyirsiniz?</string>
     <string name="restore_tabs">Başlanğıcda səhifələri bərpa et</string>
     <string name="log_page_hint">Bloklanmış siyahı %1$s-dadır.\nSiyahıya düzəliş edə və ya blokadanı aktivləşdirmək/qeyri-aktiv etmək üçün aşağıdakı elementə uzun basa bilərsiniz.</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">Yükləmələr</string>
     <string name="empty_username_info">Xahiş olunur, istifadəçi adınızı əlavə edin</string>
     <string name="empty_password_info">Xahiş olunur, parolunuzu əlavə edin</string>
-    <string name="offline_page_hint">Bunlar saxlanılan veb-səhifələrdir. Oflayn olduqda belə onları aça bilərsiniz.</string>
-    <string name="history_page_hint_when_incognito">\"Gizli rejimdə\" olanda tarixçə siyahıyaalmanı dayandıracaq.</string>
     <string name="action_preview">Önizləmə</string>
     <string name="action_page_info">Səhifə məlumatı</string>
     <string name="page_info_title">Başlıq:</string>
@@ -269,7 +266,7 @@
     <string name="chinese_server">Çin</string>
     <string name="global_server">Qlobal</string>
     <string name="server_message">The data of these servers are not synchronized. You will be required to log in again.</string>
-    <string name="delete_bookmark_folder_message">Bookmarks in folder %1$s will also be deleted. Are you sure?</string>
+    <string name="delete_bookmark_folder_message">Bu əməl %1$s qovluğunu və içindəki əlfəcinləri siləcək.</string>
     <string name="action_new">New</string>
     <string name="block_hint">Blocked: %1$s\nRefresh to take effect.</string>
     <string name="unblock_hint">Unblocked: %1$s\nRefresh to take effect.</string>
@@ -352,7 +349,7 @@
     <string name="move">Move</string>
     <string name="done">Done</string>
     <string name="root_folder">Root folder</string>
-    <string name="delete_item_message">Are you sure you want to delete %1$s?</string>
+    <string name="delete_item_message">Bu əməl %1$s elementini siləcək.</string>
     <string name="item_has_been_deleted">\"%1$s\" has been deleted</string>
     <string name="undo">Undo</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Can not sort the list when sorting alphabetically</string>
@@ -376,8 +373,6 @@
     <string name="desc_favorite_icon">Icon of a favorite</string>
     <string name="action_save">Save</string>
     <string name="reset_to_default_settings">Reset to default settings</string>
-    <string name="save_data">Save data</string>
-    <string name="save_data_description">Enable data-savings mode on compatible websites</string>
     <string name="action_manage_favorites">Favorite manager</string>
     <string name="check_for_updates">Check for updates</string>
     <string name="checking_for_updates">Checking for updates</string>
@@ -435,7 +430,6 @@
     <string name="today_and_yesterday">Today and yesterday</string>
     <string name="last_seven_days">Last 7 days</string>
     <string name="all_time">All time</string>
-    <string name="delete_history_from">Delete history from</string>
     <string name="save_as_pdf">Save as PDF</string>
     <string name="export">Export</string>
     <string name="export_successfully">Exported successfully</string>
@@ -612,7 +606,6 @@
     <string name="toast_parsing_script">Parsing script…</string>
     <string name="title_add_metadata_block">Add metadata block</string>
     <string name="message_add_metadata_block">This script has no metadata block so it cannot be saved. Do you want to add a default metadata block to it?</string>
-    <string name="title_disable_safe_browsing">Disable safe browsing</string>
     <string name="title_close_all_tabs">Close all tabs</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Do you want to close all tabs before disabling incognito mode?</string>
     <string name="action_close">Close</string>
@@ -650,13 +643,11 @@
     <string name="message_delete_following_items">Are you sure you want to delete the following items?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Reset</string>
-    <string name="title_reset_site_conf">Reset site configuration</string>
-    <string name="message_reset_site_conf">Are you sure you want to reset site configuration for %1$s?</string>
+    <string name="message_reset_site_conf">Bu əməl %1$s üçün sayt parametrlərini sıfırlayacaq.</string>
     <string name="title_ignore_ssl_warnings">Ignore SSL certificate warnings</string>
     <string name="title_ignore_ssl_warnings_description">Be careful, ignoring ssl certificate warnings may make connection to website insecure</string>
     <string name="message_ignore_ssl_warnings">SSL certificates are used to verify website identities and encrypt connection. It\'s like putting a letter in an envelope and posting it, only you and the website can open envelope and read the letter.\n\nOnce you ignore the SSL warnings, the connection to the website may be insecure, which means that the data transmitted with the website may be stolen. It\'s like putting the letter in a broken envelope and posting it, someone who forged the certificate could open it.</string>
     <string name="title_ignore_ssl_warnings_confirmation">I know this may make connection insecure</string>
-    <string name="title_disable_safe_browsing_description">Safe browsing allows WebView to protect against malware and phishing attacks by verifying the links</string>
     <string name="action_close_all_tabs">Close all tabs</string>
     <string name="action_close_other_tabs">Close other tabs</string>
     <string name="action_close_tabs_to_the_bottom">Close tabs to the bottom</string>

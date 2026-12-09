@@ -121,7 +121,6 @@
     <string name="action_source">عرض المصدر</string>
     <string name="action_translate">ترجمة</string>
     <string name="title_edit_folder">تعديل المجلد</string>
-    <string name="msg_delete_folder">هل تود حذف هذا المجلد؟</string>
     <string name="desc_suggestion">اقتراح</string>
     <string name="desc_home">الرئيسية</string>
     <string name="desc_menu">القائمة</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">سيتم استبدال إشاراتك المرجعية وإعداداتك المحلية الحالية. هل تود المتابعة؟</string>
     <string name="upload_prompt">سيتم رفع إشاراتك المرجعية وإعداداتك المحلية الحالية. هل تود المتابعة؟</string>
     <string name="none">لا شيء</string>
-    <string name="check_permission">تم رفض الإذن. هل تود تعيينه في الإعدادات الآن؟</string>
+    <string name="check_permission">%1$s — تم رفض الإذن. هل تود تعيينه في الإعدادات الآن؟</string>
     <string name="restore_tabs_hint">هل تود استعادة علامات التبويب غير المغلقة من الجلسة الأخيرة؟</string>
     <string name="restore_tabs">استعادة علامات التبويب عند بدء التشغيل</string>
     <string name="log_page_hint">قائمة الحظر موجودة في %1$s.\nيمكنك تعديل القائمة، أو الضغط مطولاً على العنصر التالي لتفعيل/تعطيل حظره.</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">التنزيلات</string>
     <string name="empty_username_info">يرجى إدخال اسم المستخدم</string>
     <string name="empty_password_info">يرجى إدخال كلمة المرور</string>
-    <string name="offline_page_hint">هذه صفحات ويب محفوظة. يمكنك فتحها حتى عندما تكون غير متصل بالإنترنت.</string>
-    <string name="history_page_hint_when_incognito">لن يتم تسجيل السجل عندما تكون في "وضع التصفح الخفي".</string>
     <string name="action_preview">معاينة</string>
     <string name="action_page_info">معلومات الصفحة</string>
     <string name="page_info_title">العنوان:</string>
@@ -269,7 +266,7 @@
     <string name="chinese_server">صيني</string>
     <string name="global_server">عالمي</string>
     <string name="server_message">بيانات هذه الخوادم غير متزامنة. سيُطلب منك تسجيل الدخول مرة أخرى.</string>
-    <string name="delete_bookmark_folder_message">سيتم حذف الإشارات المرجعية في المجلد %1$s أيضًا. هل أنت متأكد؟</string>
+    <string name="delete_bookmark_folder_message">سيؤدي هذا إلى حذف المجلد %1$s والإشارات المرجعية الموجودة فيه.</string>
     <string name="action_new">جديد</string>
     <string name="block_hint">محظور: %1$s\nأعد التحميل لتفعيل التأثير.</string>
     <string name="unblock_hint">تم إلغاء الحظر: %1$s\nأعد التحميل لتفعيل التأثير.</string>
@@ -355,7 +352,7 @@
     <string name="move">نقل</string>
     <string name="done">تم</string>
     <string name="root_folder">المجلد الرئيسي</string>
-    <string name="delete_item_message">هل أنت متأكد من حذف %1$s؟</string>
+    <string name="delete_item_message">سيؤدي هذا إلى حذف %1$s.</string>
     <string name="item_has_been_deleted">تم حذف "%1$s"</string>
     <string name="undo">تراجع</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">لا يمكن فرز القائمة عند الفرز أبجديًا</string>
@@ -379,8 +376,6 @@
     <string name="desc_favorite_icon">أيقونة المفضلة</string>
     <string name="action_save">حفظ</string>
     <string name="reset_to_default_settings">إعادة التعيين إلى الإعدادات الافتراضية</string>
-    <string name="save_data">توفير البيانات</string>
-    <string name="save_data_description">تفعيل وضع توفير البيانات على المواقع المتوافقة</string>
     <string name="action_manage_favorites">مدير المفضلة</string>
     <string name="check_for_updates">التحقق من وجود تحديثات</string>
     <string name="checking_for_updates">جارٍ التحقق من وجود تحديثات</string>
@@ -436,7 +431,6 @@
     <string name="today_and_yesterday">اليوم وأمس</string>
     <string name="last_seven_days">آخر 7 أيام</string>
     <string name="all_time">كل الأوقات</string>
-    <string name="delete_history_from">حذف السجل من</string>
     <string name="save_as_pdf">حفظ بصيغة PDF</string>
     <string name="export">تصدير</string>
     <string name="export_successfully">تم التصدير بنجاح</string>
@@ -625,7 +619,6 @@
     <string name="toast_parsing_script">جارٍ تحليل النص البرمجي…</string>
     <string name="title_add_metadata_block">إضافة كتلة البيانات الوصفية</string>
     <string name="message_add_metadata_block">لا يحتوي هذا النص البرمجي على كتلة بيانات وصفية لذا لا يمكن حفظه. هل تريد إضافة كتلة بيانات وصفية افتراضية إليه؟</string>
-    <string name="title_disable_safe_browsing">تعطيل التصفح الآمن</string>
     <string name="title_close_all_tabs">إغلاق جميع علامات التبويب</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">هل تريد إغلاق جميع علامات التبويب قبل تعطيل وضع التصفح الخفي؟</string>
     <string name="action_close">إغلاق</string>
@@ -663,13 +656,11 @@
     <string name="message_delete_following_items">هل أنت متأكد من أنك تريد حذف العناصر التالية؟</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">إعادة تعيين</string>
-    <string name="title_reset_site_conf">إعادة تعيين إعدادات الموقع</string>
-    <string name="message_reset_site_conf">هل أنت متأكد من أنك تريد إعادة تعيين إعدادات الموقع لـ %1$s؟</string>
+    <string name="message_reset_site_conf">ستتم إعادة تعيين إعدادات الموقع %1$s.</string>
     <string name="title_ignore_ssl_warnings">تجاهل تحذيرات شهادة SSL</string>
     <string name="title_ignore_ssl_warnings_description">كن حذرًا، قد يؤدي تجاهل تحذيرات شهادة SSL إلى جعل الاتصال بالموقع غير آمن</string>
     <string name="message_ignore_ssl_warnings">تستخدم شهادات SSL للتحقق من هويات المواقع وتشفير الاتصال. الأمر أشبه بوضع رسالة في مظروف وإرسالها بالبريد، حيث يمكنك أنت والموقع فقط فتح المظروف وقراءة الرسالة.\n\nبمجرد تجاهل تحذيرات SSL، قد يكون الاتصال بالموقع غير آمن، مما يعني أن البيانات المنقولة مع الموقع قد تتعرض للسرقة. الأمر أشبه بوضع الرسالة في مظروف ممزق وإرسالها، حيث يمكن لشخص قام بتزوير الشهادة فتحها.</string>
     <string name="title_ignore_ssl_warnings_confirmation">أعلم أن هذا قد يجعل الاتصال غير آمن</string>
-    <string name="title_disable_safe_browsing_description">يسمح التصفح الآمن لـ WebView بالحماية من البرامج الضارة وهجمات التصيد الاحتيالي عن طريق التحقق من الروابط</string>
     <string name="action_close_all_tabs">إغلاق جميع علامات التبويب</string>
     <string name="action_close_other_tabs">إغلاق علامات التبويب الأخرى</string>
     <string name="action_close_tabs_to_the_bottom">إغلاق علامات التبويب للأسفل</string>
@@ -817,7 +808,6 @@
     <string name="camera_add_site_exception_allow">السماح لموقع معين باستخدام كاميرتك.</string>
     <string name="camera_add_site_exception_block">حظر موقع معين من استخدام كاميرتك.</string>
     <string name="tab_is_closed">تم إغلاق علامة التبويب</string>
-    <string name="recently_closed_tabs">علامات التبويب المغلقة مؤخراً</string>
     <string name="tabs">علامات التبويب</string>
     <string name="tab_settings">إعدادات علامات التبويب</string>
     <string name="show_toast_to_undo_closing_tab">إظهار إشعار للتراجع عن إغلاق علامة التبويب</string>
@@ -901,7 +891,6 @@
     <string name="disable_webrtc">تعطيل WebRTC</string>
     <string name="lock">قفل</string>
     <string name="unlock">فتح القفل</string>
-    <string name="delete_items_message">هل أنت متأكد من أنك تريد حذف %1$d عناصر؟</string>
     <string name="pip">صورة داخل صورة</string>
     <string name="game_mode">وضع الألعاب</string>
     <string name="game_mode_is_on">وضع الألعاب قيد التشغيل، اضغط على مفتاح الرجوع مرتين للخروج</string>
@@ -922,8 +911,6 @@
     <string name="update_item_failed">فشل تحديث %1$s</string>
     <string name="update_scripts_completed">اكتمل تحديث النصوص البرمجية.</string>
     <string name="request_item_update">هل أنت متأكد من أنك تريد تحديث %1$s؟</string>
-    <string name="vibrate">اهتزاز</string>
-    <string name="vibrate_allowed_description">السماح للمواقع بالاهتزاز</string>
     <string name="requires">يتطلب</string>
     <string name="resources">الموارد</string>
     <string name="info_name">الاسم</string>
@@ -946,14 +933,8 @@
     <string name="no_camera">لا توجد كاميرا</string>
     <string name="two_row_toolbar">شريط أدوات بصفين</string>
     <string name="experimental">تجريبي</string>
-    <string name="blur_effect">تأثير الضبابية</string>
-    <string name="blur_effect_description">تفعيل تأثير الضبابية للتطبيق. قد لا تدعمه بعض الأجهزة.</string>
-    <string name="show_background_in_settings">إظهار الخلفية في الإعدادات</string>
-    <string name="show_background_in_settings_toast">سيسري التأثير في المرة القادمة التي تفتح فيها الإعدادات</string>
     <string name="toolbars_settings">إعدادات أشرطة الأدوات</string>
     <string name="user_agent_in_desktop_mode">وكيل المستخدم في وضع سطح المكتب</string>
-    <string name="user_agent_reduction">تقليل وكيل المستخدم</string>
-    <string name="user_agent_reduction_description">إزالة معلومات الجهاز ومعلومات الإصدار الثانوي من وكيل المستخدم</string>
     <string name="operation_opendownloads">فتح التنزيلات</string>
     <string name="closed_tab">تم إغلاق %1$s</string>
     <plurals name="tabs_closed">

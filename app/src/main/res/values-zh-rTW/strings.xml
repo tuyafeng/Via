@@ -9,6 +9,7 @@
     <string name="action_bookmarks">書籤</string>
     <string name="action_add_bookmark">新增書籤</string>
     <string name="action_night">夜晚模式</string>
+    <string name="action_day">日間模式</string>
     <string name="action_copy">複製連結</string>
     <string name="action_block_domain">封鎖網域</string>
     <string name="action_unblock_domain">解封網域</string>
@@ -53,6 +54,7 @@
     <string name="title_edit_bookmark">編輯書籤</string>
     <string name="action_edit">編輯</string>
     <string name="action_incognito">無痕模式</string>
+    <string name="action_exit_incognito">退出無痕</string>
     <string name="action_find">在網頁內尋找</string>
     <string name="download_pending">正在開始下載…</string>
     <string name="cannot_download">僅支援下載 \"http\" 或 \"https\" 開頭的網址</string>
@@ -69,6 +71,7 @@
     <string name="google_url">Google</string>
     <string name="sougou_url">搜狗</string>
     <string name="block_ads">封鎖廣告</string>
+    <string name="action_disable_adblock">關閉封鎖</string>
     <string name="title_form_resubmission">重新送出表單</string>
     <string name="message_form_resubmission">你確定重新傳送資料嗎？</string>
     <string name="message_location">\n想使用你的位置資訊</string>
@@ -119,10 +122,10 @@
     <string name="url_box">網址欄位內容</string>
     <string name="url_box_domain">網域</string>
     <string name="action_pcview">桌面網站</string>
+    <string name="action_mobile_site">手機模式</string>
     <string name="action_source">檢視原始碼</string>
     <string name="action_translate">翻譯</string>
     <string name="title_edit_folder">編輯資料夾</string>
-    <string name="msg_delete_folder">你想要刪除此資料夾嗎？</string>
     <string name="desc_suggestion">建議</string>
     <string name="desc_home">首頁</string>
     <string name="desc_menu">選單</string>
@@ -177,7 +180,10 @@
     <string name="sync_prompt">這將覆蓋你目前的本機書籤與設定，繼續嗎？</string>
     <string name="upload_prompt">這將上傳你目前的本機書籤與設定，繼續嗎？</string>
     <string name="none">無</string>
-    <string name="check_permission">無權限。立即設定嗎？</string>
+    <string name="check_permission">需要 %1$s 權限。現在前往設定嗎？</string>
+    <string name="permission_storage">儲存空間</string>
+    <string name="permission_local_network">區域網路</string>
+    <string name="permission_camera_and_microphone">相機和麥克風</string>
     <string name="restore_tabs_hint">你想要還原上次工作階段未關閉的分頁嗎？</string>
     <string name="restore_tabs">啟動時還原上次未關閉的分頁</string>
     <string name="log_page_hint">封鎖清單位於 %1$s\n你可以編輯這個清單，或長按下列項目以選擇是否封鎖。</string>
@@ -202,6 +208,7 @@
     <string name="action_open_in_background">背景開啟</string>
     <string name="cannot_work">僅支援 \"http\" 或 \"https\" 開頭的網址</string>
     <string name="action_fullscreen">全螢幕</string>
+    <string name="action_exit_fullscreen">關閉全螢幕</string>
     <string name="settings_general">一般</string>
     <string name="no_bookmark">無書籤~</string>
     <string name="import_or_export_bookmarks">匯入/匯出書籤</string>
@@ -224,8 +231,6 @@
     <string name="action_downloads">下載</string>
     <string name="empty_username_info">請輸入你的使用者名稱</string>
     <string name="empty_password_info">請輸入你的密碼</string>
-    <string name="offline_page_hint">這些是儲存的網頁。網路離線時，你也可以開啟。</string>
-    <string name="history_page_hint_when_incognito">你處於無痕模式時歷史將不會被記錄。</string>
     <string name="action_preview">預覽</string>
     <string name="action_page_info">網頁資訊</string>
     <string name="page_info_title">標題：</string>
@@ -271,7 +276,7 @@
     <string name="chinese_server">中國大陸</string>
     <string name="global_server">全球</string>
     <string name="server_message">伺服器間的資料不同步，切換後將需要重新登入。</string>
-    <string name="delete_bookmark_folder_message">這將同時刪除 %1$s 資料夾裡的書籤，確定要刪除嗎？</string>
+    <string name="delete_bookmark_folder_message">這將刪除資料夾 %1$s 及其中的書籤。</string>
     <string name="action_new">新增</string>
     <string name="block_hint">封鎖了：%1$s\n重新整理網頁生效。</string>
     <string name="unblock_hint">解封了：%1$s\n重新整理網頁生效。</string>
@@ -353,7 +358,10 @@
     <string name="move">移動</string>
     <string name="done">完成</string>
     <string name="root_folder">根路徑</string>
-    <string name="delete_item_message">你確定刪除 %1$s 嗎？</string>
+    <string name="delete_item_message">這將刪除 %1$s。</string>
+    <string name="clear_debug_logs_message">這將清除偵錯記錄。</string>
+    <string name="password_delete_confirmation">這將刪除 %1$s 上 %2$s 的密碼記錄。</string>
+    <string name="no_username">無使用者名稱</string>
     <string name="item_has_been_deleted">\"%1$s\" 已刪除</string>
     <string name="undo">復原</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">名稱順序時無法排序列表</string>
@@ -376,9 +384,9 @@
     <string name="clear_website_icon_cache_message">請注意，這會清除所有首頁最愛的圖示。圖示會在你下次瀏覽該網站時載入。</string>
     <string name="desc_favorite_icon">最愛的圖示</string>
     <string name="action_save">儲存</string>
+    <string name="reset_menu_message">這將重設為預設選單。</string>
+    <string name="reset_context_menu_message">這將重設為預設長按選單。</string>
     <string name="reset_to_default_settings">重設為預設設定</string>
-    <string name="save_data">流量節省</string>
-    <string name="save_data_description">請求網站節省流量</string>
     <string name="action_manage_favorites">管理最愛</string>
     <string name="check_for_updates">檢查更新</string>
     <string name="checking_for_updates">正在檢查更新</string>
@@ -434,7 +442,7 @@
     <string name="today_and_yesterday">今天和昨天</string>
     <string name="last_seven_days">過去 7 天</string>
     <string name="all_time">所有時間</string>
-    <string name="delete_history_from">清除瀏覽歷史</string>
+    <string name="history_delete_confirmation">這將清除%1$s的歷史記錄。</string>
     <string name="save_as_pdf">儲存為 PDF</string>
     <string name="export">匯出</string>
     <string name="export_successfully">匯出成功</string>
@@ -498,7 +506,7 @@
     <string name="message_delete_selected_download_tasks">你確定刪除這些下載任務嗎 (總共 %1$d 個任務)？</string>
     <string name="file_name">檔名</string>
     <string name="rename">重新命名</string>
-    <string name="message_re_download">你確定刪除已下載的檔案並重新下載 %1$s 嗎？</string>
+    <string name="message_re_download">這將刪除現有檔案並重新下載 %1$s。</string>
     <string name="share_image">分享圖片</string>
     <string name="action_copy_image">複製圖片</string>
     <string name="ssl_warning_insecure_connection_message">與 %1$s 的連線不安全：\n%2$s\n是否繼續？</string>
@@ -617,7 +625,6 @@
     <string name="toast_parsing_script">解析指令碼中…</string>
     <string name="title_add_metadata_block">新增 Metadata 塊</string>
     <string name="message_add_metadata_block">此指令碼沒有 Metadata 塊所以無法儲存。您想要為其新增一個預設的 Metadata 塊嗎？</string>
-    <string name="title_disable_safe_browsing">停用安全瀏覽</string>
     <string name="title_close_all_tabs">關閉所有分頁</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">你想要在退出無痕模式前，關閉所有分頁嗎？</string>
     <string name="action_close">關閉</string>
@@ -655,13 +662,11 @@
     <string name="message_delete_following_items">你確定刪除下列項目嗎？</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">重設</string>
-    <string name="title_reset_site_conf">重設網站設定</string>
-    <string name="message_reset_site_conf">你確定重設 %1$s 的網站設定嗎？</string>
+    <string name="message_reset_site_conf">這將重設 %1$s 的網站設定。</string>
     <string name="title_ignore_ssl_warnings">忽略 SSL 證書警告</string>
     <string name="title_ignore_ssl_warnings_description">請小心，忽略 SSL 證書警告可能會使網站的連線不安全</string>
     <string name="message_ignore_ssl_warnings">SSL 證書用於驗證網站身份和加密連線。這就像是把信放在信封中再寄出，只有你和網站可以拆開這封信。\n\n一旦你忽略 SSL 警告，則與網站的連線可能不安全，這意味著與網站傳輸的資料可能被人竊取。這就像把信放在一個破損的信封上然後寄出它，偽造證書的人可以拆開它。</string>
     <string name="title_ignore_ssl_warnings_confirmation">我瞭解這可能導致連線不安全</string>
-    <string name="title_disable_safe_browsing_description">安全瀏覽允許 WebView 透過驗證連結來防止惡意軟體和網路釣魚攻擊</string>
     <string name="action_close_all_tabs">關閉所有分頁</string>
     <string name="action_close_other_tabs">關閉其它分頁</string>
     <string name="action_close_tabs_to_the_bottom">關閉下方分頁</string>
@@ -719,6 +724,9 @@
     <string name="load_skin">載入面板</string>
     <string name="load_skin_failed">載入面板失敗</string>
     <string name="skin_changed">面板已變更</string>
+    <string name="skin_icons">面板圖示</string>
+    <string name="skin_icon_ui">介面圖示</string>
+    <string name="skin_icon_menu">選單圖示</string>
     <string name="import_script_from_url">下載指令碼</string>
     <string name="import_script_from_file">匯入指令碼</string>
     <string name="script_invalid">無效指令碼</string>
@@ -765,6 +773,13 @@
     <string name="sync_push_description">使用雲端資料覆蓋本機</string>
     <string name="sync_push_confirm">你確認使用雲端資料來覆蓋本機資料嗎？</string>
     <string name="sync_pull_description">上傳本機資料覆蓋雲端</string>
+    <string name="bookmark_conflict_title">書籤衝突</string>
+    <string name="bookmark_conflict_message">請選擇一個資料版本，雲端上次更新時間為 %1$s。</string>
+    <string name="unknown">未知</string>
+    <string name="bookmark_conflict_changed">偵測到衝突後，書籤又有變更。請重新同步。</string>
+    <string name="bookmark_use_cloud">雲端</string>
+    <string name="bookmark_use_local">本機</string>
+    <string name="bookmarks_updated">書籤已更新</string>
     <string name="sync_pull_confirm">你確認上傳本機資料來覆蓋雲端資料嗎？</string>
     <string name="sync_merge_description">合併雲端和本機的資料</string>
     <string name="mark_as_ad_expand">擴大</string>
@@ -810,7 +825,6 @@
     <string name="camera_add_site_exception_allow">允許特定網站使用攝影機。</string>
     <string name="camera_add_site_exception_block">禁止特定網站使用攝影機。</string>
     <string name="tab_is_closed">分頁已關閉</string>
-    <string name="recently_closed_tabs">最近關閉的分頁</string>
     <string name="tabs">分頁</string>
     <string name="tab_settings">分頁設定</string>
     <string name="show_toast_to_undo_closing_tab">顯示移除關閉分頁的訊息</string>
@@ -894,7 +908,9 @@
     <string name="disable_webrtc">停用 WebRTC</string>
     <string name="lock">鎖定</string>
     <string name="unlock">解鎖</string>
-    <string name="delete_items_message">你確定刪除 %1$d 個條目嗎？</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="other">選取的 %1$d 個項目將被刪除。</item>
+    </plurals>
     <string name="pip">畫中畫</string>
     <string name="game_mode">遊戲模式</string>
     <string name="game_mode_is_on">遊戲模式已開啟，按兩次返回鍵可退出</string>
@@ -910,8 +926,6 @@
     <string name="update_item_failed">更新 %1$s 失敗</string>
     <string name="update_scripts_completed">指令碼更新完成。</string>
     <string name="request_item_update">你確認更新 %1$s 嗎？</string>
-    <string name="vibrate">振動</string>
-    <string name="vibrate_allowed_description">允許網頁振動</string>
     <string name="requires">依賴</string>
     <string name="resources">資源</string>
     <string name="info_name">名稱</string>
@@ -934,15 +948,9 @@
     <string name="no_camera">無相機</string>
     <string name="two_row_toolbar">雙行工具列</string>
     <string name="experimental">實驗</string>
-    <string name="blur_effect">模糊效果</string>
-    <string name="blur_effect_description">為應用啟用模糊效果，部分裝置可能不支援</string>
-    <string name="show_background_in_settings">在設定中顯示背景</string>
-    <string name="show_background_in_settings_toast">將在下次開啟設定時生效</string>
     <string name="toolbars_settings">工具列設定</string>
     <string name="toolbar">工具列</string>
     <string name="user_agent_in_desktop_mode">電腦模式下的使用者代理</string>
-    <string name="user_agent_reduction">簡化使用者代理</string>
-    <string name="user_agent_reduction_description">從使用者代理中移除裝置資訊及次要版本資訊</string>
     <string name="operation_opendownloads">開啟下載</string>
     <string name="closed_tab">已關閉 %1$s</string>
     <plurals name="tabs_closed">
@@ -1057,6 +1065,7 @@
     <string name="translation_paused">連續 5 次 HTTP 請求失敗，翻譯已暫停。工作已保留，點擊「翻譯」繼續。</string>
     <string name="open_translation_settings">開啟翻譯設定</string>
     <string name="translation_settings">翻譯設定</string>
+    <string name="translation_invalid_response">翻譯來源傳回的資料無效</string>
     <string name="translation_provider_test_idle">測試翻譯來源連線</string>
     <string name="translation_provider_test_testing">正在測試翻譯來源連線</string>
     <string name="translation_provider_test_success">翻譯來源可用，點擊重新測試</string>

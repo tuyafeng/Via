@@ -10,6 +10,7 @@
     <string name="action_bookmarks">书签</string>
     <string name="action_add_bookmark">添加书签</string>
     <string name="action_night">夜间模式</string>
+    <string name="action_day">日间模式</string>
     <string name="action_copy">复制链接</string>
     <string name="action_block_domain">拦截域名</string>
     <string name="action_unblock_domain">放行域名</string>
@@ -54,6 +55,7 @@
     <string name="title_edit_bookmark">编辑书签</string>
     <string name="action_edit">编辑</string>
     <string name="action_incognito">隐身</string>
+    <string name="action_exit_incognito">退出隐身</string>
     <string name="action_find">页内查找</string>
     <string name="download_pending">正在开始下载…</string>
     <string name="cannot_download">仅可下载以 \"http\" 或 \"https\" 开头的网址</string>
@@ -70,6 +72,7 @@
     <string name="google_url">谷歌</string>
     <string name="sougou_url">搜狗</string>
     <string name="block_ads">广告拦截</string>
+    <string name="action_disable_adblock">关闭拦截</string>
     <string name="title_form_resubmission">表单提交</string>
     <string name="message_form_resubmission">你确定发送数据吗？</string>
     <string name="message_location">\n想使用你的位置信息</string>
@@ -121,10 +124,10 @@
     <string name="url_box">地址栏内容</string>
     <string name="url_box_domain">域名</string>
     <string name="action_pcview">电脑模式</string>
+    <string name="action_mobile_site">手机模式</string>
     <string name="action_source">源码</string>
     <string name="action_translate">翻译</string>
     <string name="title_edit_folder">编辑文件夹</string>
-    <string name="msg_delete_folder">你想要删除此文件夹吗？</string>
     <string name="desc_suggestion">建议</string>
     <string name="desc_home">主页</string>
     <string name="desc_menu">菜单</string>
@@ -179,14 +182,17 @@
     <string name="sync_prompt">这将覆盖掉你当前的书签和设置，是否继续？</string>
     <string name="upload_prompt">将你当前的书签和设置上传到云端，是否继续？</string>
     <string name="none">无</string>
-    <string name="check_permission">没有权限。现在去设置它们吗？</string>
+    <string name="check_permission">需要 %1$s 权限。现在去设置吗？</string>
+    <string name="permission_storage">存储</string>
+    <string name="permission_local_network">本地网络</string>
+    <string name="permission_camera_and_microphone">摄像头和麦克风</string>
     <string name="restore_tabs_hint">你想要恢复上次会话未关闭的标签页吗？</string>
     <string name="restore_tabs">启动时恢复未关闭标签</string>
     <string name="log_page_hint">所有拦截规则存储在 %1$s\n你可以手动编辑它来修改规则，或长按下列任一条目来选择是否拦截。</string>
     <string name="fullscreen_1">滑动来显示/隐藏</string>
     <string name="fullscreen_2">点击来显示/隐藏</string>
     <string name="settings_script">脚本</string>
-    <string name="add_script">添加脚本</string>
+    <string name="add_script">新建脚本</string>
     <string name="script_code">代码 (JavaScript)</string>
     <string name="help_us_translate">协助翻译</string>
     <string name="confirm_to_leave">确定离开</string>
@@ -204,6 +210,7 @@
     <string name="action_open_in_background">后台打开</string>
     <string name="cannot_work">仅支持 \"http\" 或 \"https\" 开头的网址</string>
     <string name="action_fullscreen">全屏</string>
+    <string name="action_exit_fullscreen">关闭全屏</string>
     <string name="settings_general">通用</string>
     <string name="no_bookmark">没有书签~</string>
     <string name="import_or_export_bookmarks">导入/备份书签</string>
@@ -226,8 +233,6 @@
     <string name="action_downloads">下载</string>
     <string name="empty_username_info">请填写你的用户名。</string>
     <string name="empty_password_info">请填写你的密码。</string>
-    <string name="offline_page_hint">下列为保存的网页，无论手机是否联网你都可以浏览它们。</string>
-    <string name="history_page_hint_when_incognito">你处于隐身模式时浏览将不会被记录。</string>
     <string name="action_preview">预览</string>
     <string name="action_page_info">页面信息</string>
     <string name="page_info_title">标题：</string>
@@ -273,7 +278,7 @@
     <string name="chinese_server">国内</string>
     <string name="global_server">全球</string>
     <string name="server_message">服务器间的数据不同步，切换后将需要重新登录。</string>
-    <string name="delete_bookmark_folder_message">这会同时删除 %1$s 文件夹内的书签，确定要删除吗？</string>
+    <string name="delete_bookmark_folder_message">这将删除文件夹 %1$s 及其中的书签。</string>
     <string name="action_new">新建</string>
     <string name="block_hint">拦截了：%1$s\n刷新网页生效。</string>
     <string name="unblock_hint">放行了：%1$s\n刷新网页生效。</string>
@@ -355,7 +360,10 @@
     <string name="move">移动</string>
     <string name="done">完成</string>
     <string name="root_folder">根目录</string>
-    <string name="delete_item_message">你确定删除 %1$s 吗？</string>
+    <string name="delete_item_message">这将删除 %1$s。</string>
+    <string name="clear_debug_logs_message">这将清空调试日志。</string>
+    <string name="password_delete_confirmation">这将删除 %1$s 上 %2$s 的密码记录。</string>
+    <string name="no_username">无用户名</string>
     <string name="item_has_been_deleted">\"%1$s\" 已删除</string>
     <string name="undo">撤销</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">名称顺序时无法排序列表</string>
@@ -378,9 +386,9 @@
     <string name="clear_website_icon_cache_message">请注意，这会清除所有主页收藏的图标。图标会在你下次访问该网站时下载。</string>
     <string name="desc_favorite_icon">收藏的图标</string>
     <string name="action_save">保存</string>
+    <string name="reset_menu_message">这将重置为默认菜单。</string>
+    <string name="reset_context_menu_message">这将重置为默认长按菜单。</string>
     <string name="reset_to_default_settings">重置为默认设置</string>
-    <string name="save_data">流量节省</string>
-    <string name="save_data_description">请求网站节省流量</string>
     <string name="action_manage_favorites">管理收藏</string>
     <string name="check_for_updates">检查更新</string>
     <string name="checking_for_updates">正在检查更新</string>
@@ -436,7 +444,7 @@
     <string name="today_and_yesterday">今天和昨天</string>
     <string name="last_seven_days">过去 7 天</string>
     <string name="all_time">所有时间</string>
-    <string name="delete_history_from">清除浏览历史</string>
+    <string name="history_delete_confirmation">这将清空%1$s的历史记录。</string>
     <string name="save_as_pdf">保存为 PDF</string>
     <string name="export">导出</string>
     <string name="export_successfully">导出成功</string>
@@ -500,7 +508,7 @@
     <string name="message_delete_selected_download_tasks">你确定删除这些下载任务吗 (总共 %1$d 个任务)？</string>
     <string name="file_name">文件名</string>
     <string name="rename">重命名</string>
-    <string name="message_re_download">你确定删除已下载的文件并重新下载 %1$s 吗？</string>
+    <string name="message_re_download">这将删除已有文件并重新下载 %1$s。</string>
     <string name="share_image">分享图片</string>
     <string name="action_copy_image">复制图片</string>
     <string name="ssl_warning_insecure_connection_message">与 %1$s 的连接不安全：\n%2$s\n是否继续？</string>
@@ -619,7 +627,6 @@
     <string name="toast_parsing_script">解析脚本中…</string>
     <string name="title_add_metadata_block">添加 Metadata 块</string>
     <string name="message_add_metadata_block">此脚本没有 Metadata 块所以无法保存。您想要为其添加一个默认的 Metadata 块吗？</string>
-    <string name="title_disable_safe_browsing">禁用安全浏览</string>
     <string name="title_close_all_tabs">关闭所有标签</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">你想要在退出隐身模式前，关闭所有标签吗？</string>
     <string name="action_close">关闭</string>
@@ -657,13 +664,11 @@
     <string name="message_delete_following_items">你确定删除下列条目吗？</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">重置</string>
-    <string name="title_reset_site_conf">重置网站设定</string>
-    <string name="message_reset_site_conf">你确定重置 %1$s 的网站设定吗？</string>
+    <string name="message_reset_site_conf">这将重置 %1$s 的站点设定。</string>
     <string name="title_ignore_ssl_warnings">忽略 SSL 证书警告</string>
     <string name="title_ignore_ssl_warnings_description">请小心，忽略 SSL 证书警告可能会使网站的连接不安全</string>
     <string name="message_ignore_ssl_warnings">SSL 证书用于验证网站身份和加密连接。这就像是把信放在信封中再寄出，只有你和网站可以拆开这封信。\n\n一旦你忽略 SSL 警告，则与网站的连接可能不安全，这意味着与网站传输的数据可能被人窃取。这就像把信放在一个破损的信封上然后寄出它，伪造证书的人可以拆开它。</string>
     <string name="title_ignore_ssl_warnings_confirmation">我了解这可能导致连接不安全</string>
-    <string name="title_disable_safe_browsing_description">安全浏览允许 WebView 通过验证链接来防止恶意软件和网络钓鱼攻击</string>
     <string name="action_close_all_tabs">关闭所有标签页</string>
     <string name="action_close_other_tabs">关闭其它标签页</string>
     <string name="action_close_tabs_to_the_bottom">关闭下方标签页</string>
@@ -721,6 +726,9 @@
     <string name="load_skin">加载皮肤</string>
     <string name="load_skin_failed">加载皮肤失败</string>
     <string name="skin_changed">皮肤已变更</string>
+    <string name="skin_icons">皮肤图标</string>
+    <string name="skin_icon_ui">界面图标</string>
+    <string name="skin_icon_menu">菜单图标</string>
     <string name="import_script_from_url">下载脚本</string>
     <string name="import_script_from_file">导入脚本</string>
     <string name="script_invalid">无效脚本</string>
@@ -767,6 +775,13 @@
     <string name="sync_push_description">上传本地数据覆盖云端</string>
     <string name="sync_push_confirm">你确认上传本地数据来覆盖云端数据吗？</string>
     <string name="sync_pull_description">使用云端数据覆盖本地</string>
+    <string name="bookmark_conflict_title">书签冲突</string>
+    <string name="bookmark_conflict_message">请选择一个数据版本，云端上次更新时间为 %1$s。</string>
+    <string name="unknown">未知</string>
+    <string name="bookmark_conflict_changed">检测到冲突后，书签又有更改。请重新同步。</string>
+    <string name="bookmark_use_cloud">云端</string>
+    <string name="bookmark_use_local">本地</string>
+    <string name="bookmarks_updated">书签已更新</string>
     <string name="sync_pull_confirm">你确认使用云端数据来覆盖本地数据吗？</string>
     <string name="sync_merge_description">合并云端和本地的数据</string>
     <string name="mark_as_ad_expand">扩大</string>
@@ -812,7 +827,6 @@
     <string name="camera_add_site_exception_allow">允许特定网站使用摄像头。</string>
     <string name="camera_add_site_exception_block">禁止特定网站使用摄像头。</string>
     <string name="tab_is_closed">标签页已关闭</string>
-    <string name="recently_closed_tabs">关闭的标签页</string>
     <string name="tabs">标签页</string>
     <string name="tab_settings">标签页设置</string>
     <string name="show_toast_to_undo_closing_tab">显示撤销关闭标签的提示</string>
@@ -896,7 +910,9 @@
     <string name="disable_webrtc">禁用 WebRTC</string>
     <string name="lock">锁定</string>
     <string name="unlock">解锁</string>
-    <string name="delete_items_message">你确定删除 %1$d 个条目吗?</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="other">选中的 %1$d 个项目将被删除。</item>
+    </plurals>
     <string name="pip">画中画</string>
     <string name="game_mode">游戏模式</string>
     <string name="game_mode_is_on">游戏模式已开启，按两次返回键可退出</string>
@@ -912,8 +928,6 @@
     <string name="update_item_failed">更新 %1$s 失败</string>
     <string name="update_scripts_completed">脚本更新完成。</string>
     <string name="request_item_update">你确认更新 %1$s 吗？</string>
-    <string name="vibrate">振动</string>
-    <string name="vibrate_allowed_description">允许网页振动</string>
     <string name="requires">依赖</string>
     <string name="resources">资源</string>
     <string name="info_name">名称</string>
@@ -936,15 +950,9 @@
     <string name="no_camera">无相机</string>
     <string name="two_row_toolbar">双行工具栏</string>
     <string name="experimental">实验</string>
-    <string name="blur_effect">模糊效果</string>
-    <string name="blur_effect_description">为应用启用模糊效果，部分设备可能不支持</string>
-    <string name="show_background_in_settings">在设置中显示背景</string>
-    <string name="show_background_in_settings_toast">将在下次打开设置时生效</string>
     <string name="toolbars_settings">工具栏设置</string>
     <string name="toolbar">工具栏</string>
     <string name="user_agent_in_desktop_mode">电脑模式下的浏览器标识</string>
-    <string name="user_agent_reduction">简化浏览器标识</string>
-    <string name="user_agent_reduction_description">从浏览器标识中移除设备信息及次要版本信息</string>
     <string name="operation_opendownloads">打开下载</string>
     <string name="closed_tab">已关闭 %1$s</string>
     <plurals name="tabs_closed">
@@ -1083,6 +1091,7 @@
     <string name="translation_paused">连续 5 次 HTTP 请求失败，翻译已暂停。任务已保留，点击“翻译”继续。</string>
     <string name="open_translation_settings">打开翻译设置</string>
     <string name="translation_settings">翻译设置</string>
+    <string name="translation_invalid_response">翻译源返回的数据无效</string>
     <string name="translation_provider_test_idle">测试翻译源连通性</string>
     <string name="translation_provider_test_testing">正在测试翻译源连通性</string>
     <string name="translation_provider_test_success">翻译源可用，点击重新测试</string>

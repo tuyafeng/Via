@@ -36,7 +36,7 @@
     <string name="search">Arama motoru</string>
     <string name="search_hint">Ara</string>
     <string name="action_delete">Sil</string>
-    <string name="action_delete_all">Tümünü sil</string>
+    <string name="action_delete_all">Temizle</string>
     <string name="action_blank">Boş sayfa</string>
     <string name="agent_chrome">Chrome (PC)</string>
     <string name="agent_ie">Windows (IE 11)</string>
@@ -123,7 +123,6 @@
     <string name="action_source">Kaynağı görüntüle</string>
     <string name="action_translate">Çevir</string>
     <string name="title_edit_folder">Klasörü düzenle</string>
-    <string name="msg_delete_folder">Klasör silinsin mi?</string>
     <string name="desc_suggestion">Öneri</string>
     <string name="desc_home">Ana sayfa</string>
     <string name="desc_menu">Menü</string>
@@ -178,7 +177,7 @@
     <string name="sync_prompt">Mevcut yerel yer işaretleriniz ve ayarlarınız üzerine yazılacak. Devam edilsin mi?</string>
     <string name="upload_prompt">Mevcut yerel yer işaretleriniz ve ayarlarınız yüklenecek. Devam edilsin mi?</string>
     <string name="none">Yok</string>
-    <string name="check_permission">İzin reddedildi. Şimdi ayarlardan ayarlamak ister misiniz?</string>
+    <string name="check_permission">%1$s izni gerekiyor. Ayarlar açılsın mı?</string>
     <string name="restore_tabs_hint">Son oturumdaki kapatılmamış sekmeler geri yüklensin mi?</string>
     <string name="restore_tabs">Başlangıçta sekmeleri geri yükle</string>
     <string name="log_page_hint">Engellenenler listesi %1$s içinde.\nListeyi düzenleyebilir veya engeli açıp kapatmak için aşağıdaki öğeye uzun basabilirsiniz.</string>
@@ -225,8 +224,6 @@
     <string name="action_downloads">İndirilenler</string>
     <string name="empty_username_info">Lütfen kullanıcı adınızı girin</string>
     <string name="empty_password_info">Lütfen şifrenizi girin</string>
-    <string name="offline_page_hint">Kaydedilen web sayfalarıdır. Çevrimdışıyken bile açabilirsiniz.</string>
-    <string name="history_page_hint_when_incognito">\"Gizli mod\"dayken geçmiş kaydedilmez.</string>
     <string name="action_preview">Önizle</string>
     <string name="action_page_info">Sayfa bilgisi</string>
     <string name="page_info_title">Başlık:</string>
@@ -272,7 +269,7 @@
     <string name="chinese_server">Çin</string>
     <string name="global_server">Global</string>
     <string name="server_message">Sunucuların verileri eşitlenmez. Tekrar giriş yapmanız gerekecek.</string>
-    <string name="delete_bookmark_folder_message">%1$s klasöründeki yer işaretleri de silinecek. Emin misiniz?</string>
+    <string name="delete_bookmark_folder_message">%1$s klasörü ve içindeki yer işaretleri silinecek.</string>
     <string name="action_new">Yeni</string>
     <string name="block_hint">Engellendi: %1$s\nEtkili olması için yenileyin.</string>
     <string name="unblock_hint">Engel kaldırıldı: %1$s\nEtkili olması için yenileyin.</string>
@@ -355,7 +352,7 @@
     <string name="move">Taşı</string>
     <string name="done">Tamam</string>
     <string name="root_folder">Kök klasör</string>
-    <string name="delete_item_message">%1$s silinsin mi?</string>
+    <string name="delete_item_message">%1$s silinecek.</string>
     <string name="item_has_been_deleted">\"%1$s\" silindi</string>
     <string name="undo">Geri al</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Alfabetik sıralama seçiliyken liste sıralanamaz</string>
@@ -379,8 +376,6 @@
     <string name="desc_favorite_icon">Favori simgesi</string>
     <string name="action_save">Kaydet</string>
     <string name="reset_to_default_settings">Varsayılan ayarlara sıfırla</string>
-    <string name="save_data">Veri tasarrufu</string>
-    <string name="save_data_description">Uyumlu web sitelerinde veri tasarrufu modunu aç</string>
     <string name="action_manage_favorites">Favori yöneticisi</string>
     <string name="check_for_updates">Güncellemeleri denetle</string>
     <string name="checking_for_updates">Güncellemeler denetleniyor</string>
@@ -438,7 +433,6 @@
     <string name="today_and_yesterday">Bugün ve dün</string>
     <string name="last_seven_days">Son 7 gün</string>
     <string name="all_time">Tüm zamanlar</string>
-    <string name="delete_history_from">Geçmişi şuradan sil:</string>
     <string name="save_as_pdf">PDF olarak kaydet</string>
     <string name="export">Dışa aktar</string>
     <string name="export_successfully">Dışa aktarıldı</string>
@@ -502,7 +496,7 @@
     <string name="message_delete_selected_download_tasks">Seçili indirme görevleri silinsin mi (toplam %1$d)?</string>
     <string name="file_name">Dosya adı</string>
     <string name="rename">Yeniden adlandır</string>
-    <string name="message_re_download">İndirilen dosya silinip %1$s yeniden indirilsin mi?</string>
+    <string name="message_re_download">Mevcut dosya silinecek ve %1$s yeniden indirilecek.</string>
     <string name="share_image">Görseli paylaş</string>
     <string name="action_copy_image">Görseli kopyala</string>
     <string name="ssl_warning_insecure_connection_message">%1$s bağlantısı güvenli değil:\n%2$s\nYine de devam edilsin mi?</string>
@@ -629,7 +623,6 @@
     <string name="toast_parsing_script">Script ayrıştırılıyor…</string>
     <string name="title_add_metadata_block">Meta veri bloğu ekle</string>
     <string name="message_add_metadata_block">Script\'te meta veri bloğu yok, kaydedilemiyor. Varsayılan meta veri bloğu eklensin mi?</string>
-    <string name="title_disable_safe_browsing">Güvenli taramayı kapat</string>
     <string name="title_close_all_tabs">Tüm sekmeleri kapat</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Gizli modu kapatmadan önce tüm sekmeler kapatılsın mı?</string>
     <string name="action_close">Kapat</string>
@@ -667,13 +660,11 @@
     <string name="message_delete_following_items">Aşağıdaki öğeler silinsin mi?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Sıfırla</string>
-    <string name="title_reset_site_conf">Site yapılandırmasını sıfırla</string>
-    <string name="message_reset_site_conf">%1$s için site yapılandırması sıfırlansın mı?</string>
+    <string name="message_reset_site_conf">%1$s için site ayarları sıfırlanacak.</string>
     <string name="title_ignore_ssl_warnings">SSL sertifika uyarılarını yok say</string>
     <string name="title_ignore_ssl_warnings_description">Dikkatli olun; SSL uyarılarını yok saymak bağlantıyı güvensiz hale getirebilir</string>
     <string name="message_ignore_ssl_warnings">SSL sertifikaları site kimliğini doğrulamak ve bağlantıyı şifrelemek için kullanılır. Mektubu zarfa koyup göndermek gibidir; yalnızca siz ve site açıp okuyabilir.\n\nSSL uyarılarını yok saydığınızda bağlantı güvensiz olabilir ve gönderilen veriler çalınabilir. Bozuk zarfla mektup göndermek gibidir; sahte sertifika sahibi açabilir.</string>
     <string name="title_ignore_ssl_warnings_confirmation">Bağlantıyı güvensiz yapabileceğini biliyorum</string>
-    <string name="title_disable_safe_browsing_description">Güvenli tarama, bağlantıları doğrulayarak WebView\'i kötü amaçlı yazılım ve kimlik avına karşı korur</string>
     <string name="action_close_all_tabs">Tüm sekmeleri kapat</string>
     <string name="action_close_other_tabs">Diğer sekmeleri kapat</string>
     <string name="action_close_tabs_to_the_bottom">Alttaki sekmeleri kapat</string>
@@ -823,7 +814,6 @@
     <string name="camera_add_site_exception_allow">Belirli bir sitenin kameranızı kullanmasına izin ver.</string>
     <string name="camera_add_site_exception_block">Belirli bir sitenin kameranızı kullanmasını engelle.</string>
     <string name="tab_is_closed">Sekme kapatıldı</string>
-    <string name="recently_closed_tabs">Kapatılan sekmeler</string>
     <string name="tabs">Sekmeler</string>
     <string name="tab_settings">Sekme ayarları</string>
     <string name="show_toast_to_undo_closing_tab">Sekme kapatmayı geri alma bildirimi göster</string>
@@ -907,7 +897,6 @@
     <string name="disable_webrtc">WebRTC\'yi devre dışı bırak</string>
     <string name="lock">Kilitle</string>
     <string name="unlock">Kilidi aç</string>
-    <string name="delete_items_message">%1$d öğe silinsin mi?</string>
     <string name="pip">Resim içinde resim</string>
     <string name="game_mode">Oyun modu</string>
     <string name="game_mode_is_on">Oyun modu açık; çıkmak için geri tuşuna iki kez basın</string>
@@ -925,8 +914,6 @@
     <string name="update_item_failed">%1$s güncellenemedi</string>
     <string name="update_scripts_completed">Script\'ler güncellendi.</string>
     <string name="request_item_update">%1$s güncellensin mi?</string>
-    <string name="vibrate">Titreşim</string>
-    <string name="vibrate_allowed_description">Sitelerin titremesine izin ver</string>
     <string name="requires">Gereksinimler</string>
     <string name="resources">Kaynaklar</string>
     <string name="info_name">Ad</string>
@@ -949,15 +936,9 @@
     <string name="no_camera">Kamera yok</string>
     <string name="two_row_toolbar">İki satırlı araç çubuğu</string>
     <string name="experimental">Deneysel</string>
-    <string name="blur_effect">Bulanıklık efekti</string>
-    <string name="blur_effect_description">Uygulama için bulanıklık efektini aç. Bazı cihazlar desteklemeyebilir.</string>
-    <string name="show_background_in_settings">Ayarlarda arka planı göster</string>
-    <string name="show_background_in_settings_toast">Ayarları bir sonraki açışınızda geçerli olacak</string>
     <string name="toolbars_settings">Araç çubuğu ayarları</string>
     <string name="toolbar">Araç çubuğu</string>
     <string name="user_agent_in_desktop_mode">Masaüstü modunda kullanıcı aracısı</string>
-    <string name="user_agent_reduction">Kullanıcı aracısı azaltma</string>
-    <string name="user_agent_reduction_description">Kullanıcı aracısından cihaz ve alt sürüm bilgilerini kaldır</string>
     <string name="operation_opendownloads">İndirilenleri aç</string>
     <string name="closed_tab">%1$s kapatıldı</string>
     <plurals name="tabs_closed">

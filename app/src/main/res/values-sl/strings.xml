@@ -121,7 +121,6 @@
     <string name="action_source">Pokaži izvor</string>
     <string name="action_translate">Prevedi</string>
     <string name="title_edit_folder">Uredi mapo</string>
-    <string name="msg_delete_folder">Želite izbrisati to mapo?</string>
     <string name="desc_suggestion">Predlog</string>
     <string name="desc_home">Domov</string>
     <string name="desc_menu">Meni</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">Obstoječi lokalni zaznamki in nastavitve bodo prepisani. Želite nadaljevati?</string>
     <string name="upload_prompt">Obstoječi lokalni zaznamki in nastavitve bodo naloženi. Želite nadaljevati?</string>
     <string name="none">Nič</string>
-    <string name="check_permission">Dovoljenje je zavrnjeno. Ga želite sedaj nastaviti v nastavitvah?</string>
+    <string name="check_permission">%1$s — Dovoljenje je zavrnjeno. Ga želite sedaj nastaviti v nastavitvah?</string>
     <string name="restore_tabs_hint">Želite obnoviti nezaprte zavihke z zadnje seje?</string>
     <string name="restore_tabs">Obnovitev zavihkov ob zagonu</string>
     <string name="log_page_hint">Seznam blokiranih strani in domen se nahaja v %1$s. Seznam lahko urejate ali pa izberete in pridržite tiste elemente, ki jih želite (od)blokirati.</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">Prenosi</string>
     <string name="empty_username_info">Vnesi uporabniško ime</string>
     <string name="empty_password_info">Vnesi geslo</string>
-    <string name="offline_page_hint">To so shranjene spletne strani. Odprete jih lahko tudi, ko ste brez povezave.</string>
-    <string name="history_page_hint_when_incognito">Zgodovina brskanja se ne bo beležila, ko ste v zasebnem načinu.</string>
     <string name="action_preview">Predogled</string>
     <string name="action_page_info">Informacije o strani</string>
     <string name="page_info_title">Naslov:</string>
@@ -269,7 +266,7 @@
     <string name="chinese_server">Kitajski</string>
     <string name="global_server">Globalni</string>
     <string name="server_message">Podatki teh strežnikov niso sinhronizirani. Ponovno se boste morali prijaviti.</string>
-    <string name="delete_bookmark_folder_message">Zaznamki v mapi %1$s bodo prav tako izbrisani. Ste prepričani?</string>
+    <string name="delete_bookmark_folder_message">S tem boste izbrisali mapo %1$s in zaznamke v njej.</string>
     <string name="action_new">Novo</string>
     <string name="block_hint">Blokirano: %1$s\nOsvežite za uveljavitev sprememb.</string>
     <string name="unblock_hint">Odblokirano: %1$s\nOsvežite za uveljavitev sprememb.</string>
@@ -353,7 +350,7 @@
     <string name="move">Premakni</string>
     <string name="done">Končano</string>
     <string name="root_folder">Korenska mapa</string>
-    <string name="delete_item_message">Ste prepričani, da želite izbrisati %1$s?</string>
+    <string name="delete_item_message">S tem boste izbrisali %1$s.</string>
     <string name="item_has_been_deleted">\"%1$s\" je izbrisan</string>
     <string name="undo">Razveljavi</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Seznama ni mogoče razvrstiti pri razvrščanju po abecedi</string>
@@ -377,8 +374,6 @@
     <string name="desc_favorite_icon">Ikona priljubljene strani</string>
     <string name="action_save">Shrani</string>
     <string name="reset_to_default_settings">Ponastavi na privzete nastavitve</string>
-    <string name="save_data">Varčevanje s podatki</string>
-    <string name="save_data_description">Vklopi način varčevanja s podatki na združljivih spletnih straneh</string>
     <string name="action_manage_favorites">Upravitelj priljubljenih</string>
     <string name="check_for_updates">Preveri posodobitve</string>
     <string name="checking_for_updates">Preverjanje posodobitev</string>
@@ -436,7 +431,6 @@
     <string name="today_and_yesterday">Danes in včeraj</string>
     <string name="last_seven_days">Zadnjih 7 dni</string>
     <string name="all_time">Ves čas</string>
-    <string name="delete_history_from">Brisanje zgodovine za</string>
     <string name="save_as_pdf">Shrani kot PDF</string>
     <string name="export">Izvozi</string>
     <string name="export_successfully">Uspešno izvoženo</string>
@@ -613,7 +607,6 @@
     <string name="toast_parsing_script">Razčlenjevanje skripta…</string>
     <string name="title_add_metadata_block">Dodajanje bloka metapodatkov</string>
     <string name="message_add_metadata_block">Ta skript nima bloka metapodatkov, zato ne more biti shranjen. Mu želite dodati privzeti blok metapodatkov?</string>
-    <string name="title_disable_safe_browsing">Izklop varnega brskanja</string>
     <string name="title_close_all_tabs">Zapiranje vseh zavihkov</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Želite zapreti vse zavihke pred izklopom zasebnega načina?</string>
     <string name="action_close">Zapri</string>
@@ -651,13 +644,11 @@
     <string name="message_delete_following_items">Ste prepričani, da želite izbrisati sledeče elemente?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Ponastavi</string>
-    <string name="title_reset_site_conf">Ponastavitev konfiguracije spletnega mesta</string>
-    <string name="message_reset_site_conf">Ste prepričani, da želite ponastaviti konfiguracijo za %1$s?</string>
+    <string name="message_reset_site_conf">S tem boste ponastavili nastavitve spletnega mesta %1$s.</string>
     <string name="title_ignore_ssl_warnings">Ignoriranje opozoril SSL certifikatov</string>
     <string name="title_ignore_ssl_warnings_description">Pozor: ignoriranje opozoril SSL certifikatov lahko povzroči, da povezava s spletnim mestom ne bo varna</string>
     <string name="message_ignore_ssl_warnings">SSL certifikati se uporabljajo za preverjanje identitete spletnih mest in šifriranje povezave. S šifrirano povezavo imata dostop do vsebine komunikacije samo uporabnik z veljavnim certifikatom in šifrirano spletno mesto.\n\nČe se opozorila SSL certifikatov ignorira, je lahko povezava s spletnim mestom nezaščitena. To pomeni, da so lahko izmenjani podatki med uporabnikom in takšnim spletnim mestom ukradeni, v kolikor neka tretja oseba za namen prestrezanja teh podatkov uporabi ponarejeno potrdilo.</string>
     <string name="title_ignore_ssl_warnings_confirmation">Seznanjen sem, da lahko to povzroči povezavo nezaščiteno</string>
-    <string name="title_disable_safe_browsing_description">Varno brskanje WebView-u na osnovi preverjanja povezav omogoča zaščito pred napadi zlonamerne programske opreme in ribarjenja (phishing)</string>
     <string name="action_close_all_tabs">Zapri vse zavihke</string>
     <string name="action_close_other_tabs">Zapri ostale zavihke</string>
     <string name="action_close_tabs_to_the_bottom">Zapri zavihke proti dnu</string>
@@ -805,7 +796,6 @@
     <string name="camera_add_site_exception_allow">Dovoli določeni strani, da uporabi kamero.</string>
     <string name="camera_add_site_exception_block">Prepreči določeni strani, da uporabi kamero.</string>
     <string name="tab_is_closed">Zavihek je zaprt</string>
-    <string name="recently_closed_tabs">Zaprti zavihki</string>
     <string name="tabs">Zavihki</string>
     <string name="tab_settings">Nastavitve zavihkov</string>
     <string name="show_toast_to_undo_closing_tab">Prikaži pojavno sporočilo za ponovni prikaz zaprtega zavihka</string>
@@ -889,7 +879,6 @@
     <string name="disable_webrtc">Izklopi WebRTC</string>
     <string name="lock">Zakleni</string>
     <string name="unlock">Odkleni</string>
-    <string name="delete_items_message">Ste prepričani, da želite izbrisati %1$d elementov?</string>
     <string name="pip">Slika v sliki</string>
     <string name="game_mode">Igralni način</string>
     <string name="game_mode_is_on">Igralni način je vklopljen, za izhod dvakrat pritisnite gumb Nazaj</string>
@@ -909,8 +898,6 @@
     <string name="update_item_failed">Posodobitev %1$s ni uspela</string>
     <string name="update_scripts_completed">Posodobitev skript je uspela.</string>
     <string name="request_item_update">Ste prepričani, da želite posodobiti %1$s?</string>
-    <string name="vibrate">Vibriranje</string>
-    <string name="vibrate_allowed_description">Dovoli stranem, da vibrirajo</string>
     <string name="requires">Zahteve</string>
     <string name="resources">Viri</string>
     <string name="info_name">Ime</string>
@@ -933,14 +920,8 @@
     <string name="no_camera">Ni kamere</string>
     <string name="two_row_toolbar">Dvovrstična orodna vrstica</string>
     <string name="experimental">Eksperimentalno</string>
-    <string name="blur_effect">Učinek zameglitve</string>
-    <string name="blur_effect_description">Omogoči učinek zameglitve za aplikacijo. Nekatere naprave ga morda ne podpirajo.</string>
-    <string name="show_background_in_settings">Prikaži ozadje v nastavitvah</string>
-    <string name="show_background_in_settings_toast">Uveljavljeno bo, ko boste naslednjič odprli Nastavitve.</string>
     <string name="toolbars_settings">Nastavitve orodnih vrstic</string>
     <string name="user_agent_in_desktop_mode">Uporabniški agent v namiznem načinu</string>
-    <string name="user_agent_reduction">Zakritje uporabniškega agenta</string>
-    <string name="user_agent_reduction_description">Iz uporabniškega agenta bodo odstranjeni podatki o napravi in podatki o podrazličici</string>
     <string name="operation_opendownloads">Odpri prenose</string>
     <string name="closed_tab">Zaprti %1$s</string>
     <plurals name="tabs_closed">

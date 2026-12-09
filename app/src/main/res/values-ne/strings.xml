@@ -118,7 +118,6 @@
     <string name="action_source">स्रोत हेर्नुहोस्</string>
     <string name="action_translate">अनुवाद</string>
     <string name="title_edit_folder">फोल्डर सम्पादन गर्नुहोस्</string>
-    <string name="msg_delete_folder">के तपाईं यो फोल्डर मेटाउन चाहानुहुन्छ?</string>
     <string name="desc_suggestion">सुझाव</string>
     <string name="desc_home">घर</string>
     <string name="desc_menu">मेनू</string>
@@ -172,7 +171,7 @@
     <string name="sync_prompt">तपाईंको हालको स्थानीय बुकमार्क र सेटिंग्स अधिलेखन हुनेछ। जारी राख्नु हुन्छ?</string>
     <string name="upload_prompt">तपाईंको हालको स्थानीय बुकमार्क र सेटिंग्स अपलोड हुनेछ। जारी राख्नु हुन्छ?</string>
     <string name="none">कुनै पनि होईन</string>
-    <string name="check_permission">अनुमति अस्वीकृत। के तपाइँ यसलाई अब सेटि inहरूमा सेट गर्न चाहानुहुन्छ?</string>
+    <string name="check_permission">%1$s — अनुमति अस्वीकृत। के तपाइँ यसलाई अब सेटि inहरूमा सेट गर्न चाहानुहुन्छ?</string>
     <string name="restore_tabs_hint">के तपाईं अन्तिम सत्रबाट बन्द नगरिएका ट्याबहरू पूर्वावस्थामा ल्याउन चाहनुहुन्छ?</string>
     <string name="restore_tabs">स्टार्टअपमा ट्याबहरू पुनर्स्थापना गर्नुहोस्</string>
     <string name="log_page_hint">अवरुद्ध सूची %1$s मा छ। \nतपाईं सूची सम्पादन गर्न सक्नुहुन्छ, वा यसको नाकाबन्दी सक्षम/असक्षम गर्न निम्न वस्तुलाई लामो प्रेस गर्नुहोस्।</string>
@@ -218,8 +217,6 @@
     <string name="action_downloads">डाउनलोडहरू</string>
     <string name="empty_username_info">कृपया तपाईको प्रयोगकर्ता नाम इनपुट गर्नुहोस्</string>
     <string name="empty_password_info">कृपया तपाईको पासवर्ड इनपुट गर्नुहोस्</string>
-    <string name="offline_page_hint">यी वेब पृष्ठहरू बचत गरियो। तपाईं तिनीहरूलाई अफलाईन हुँदा पनि खोल्न सक्नुहुन्छ।</string>
-    <string name="history_page_hint_when_incognito">तपाईं incognito ईतिहास रेकर्ड गरिने छैन।</string>
     <string name="action_preview">पूर्वावलोकन</string>
     <string name="action_page_info">पृष्ठ जानकारी</string>
     <string name="page_info_title">शीर्षक:</string>
@@ -264,7 +261,7 @@
     <string name="chinese_server">चीनियाँ</string>
     <string name="global_server">ग्लोबल</string>
     <string name="server_message">यी सर्वरहरूको डाटा समिकरण गरिएको छैन। तपाईले पुन: लग ईन गर्नु पर्छ।</string>
-    <string name="delete_bookmark_folder_message">%1$s फोल्डरमा बुकमार्कहरू पनि मेटिने छन्। के तपाईँ निश्चित हुनुहुन्छ?</string>
+    <string name="delete_bookmark_folder_message">यसले %1$s फोल्डर र यसभित्रका बुकमार्कहरू मेटाउनेछ।</string>
     <string name="action_new">नयाँ</string>
     <string name="block_hint">रोकिएको: %1$s \n प्रभाव लिनको लागि ताजा गर्नुहोस्।</string>
     <string name="unblock_hint">अनब्लक गरियो: %1$s \n प्रभावको लागि ताजा गर्नुहोस्।</string>

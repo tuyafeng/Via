@@ -116,7 +116,6 @@
    <string name="action_source">Праглядзець крыніцу</string>
    <string name="action_translate">Перакласці</string>
    <string name="title_edit_folder">Рэдагаваць папку</string>
-   <string name="msg_delete_folder">Выдаліць папку?</string>
    <string name="desc_suggestion">прапановы</string>
    <string name="desc_home">дамоў</string>
     <string name="desc_menu">меню</string>
@@ -171,7 +170,7 @@
    <string name="sync_prompt">Будуць перазапісаны ўсе лакальныя закладкі і налады. Працягнуць?</string>
    <string name="upload_prompt">Будуць запампаваны лакальныя закладкі і налады. Працягнуць?</string>
    <string name="none">Няма</string>
-   <string name="check_permission">Доступ заблакаваны. Дазволіць у наладах зараз?</string>
+   <string name="check_permission">%1$s — Доступ заблакаваны. Дазволіць у наладах зараз?</string>
     <string name="restore_tabs_hint">Аднавіць мінулыя незакрытыя укладкі?</string>
    <string name="restore_tabs">Аднаўляць укладкі пры запуску</string>
     <string name="log_page_hint">Можна скапіяваць гэту спасылку або дамэн і ўставіць у %1$s для блакавання іх загрузкі з дапамогай вонкавага чорнага спіса.</string>
@@ -218,8 +217,6 @@
    <string name="action_downloads">Спампоўкі</string>
    <string name="empty_username_info">Калі ласка, увядзіце мянушку.</string>
    <string name="empty_password_info">Калі ласка, увядзіце пароль.</string>
-   <string name="offline_page_hint">Ніжэй вашы захаваныя старонкі. Вы можаце чытаць іх нават калі не маеце Інтэрнэту.</string>
-   <string name="history_page_hint_when_incognito">Вы ў рэжыме інкогніта. Новая гісторыя не будзе захоўвацца.</string>
    <string name="action_preview">Прагляд</string>
    <string name="action_page_info">Звесткі пра старонку</string>
    <string name="page_info_title">Назва:</string>
@@ -268,7 +265,7 @@
    <string name="chinese_server">Chinese</string>
    <string name="global_server">Global</string>
    <string name="server_message">The data of these servers are not synchronized. You will be required to log in again.</string>
-   <string name="delete_bookmark_folder_message">Bookmarks in folder %1$s will also be deleted. Are you sure?</string>
+   <string name="delete_bookmark_folder_message">Папка %1$s і закладкі ў ёй будуць выдалены.</string>
    <string name="action_new">New</string>
    <string name="block_hint">Blocked: %1$s\nrefresh to take effect.</string>
    <string name="unblock_hint">Unblocked: %1$s\nrefresh to take effect.</string>

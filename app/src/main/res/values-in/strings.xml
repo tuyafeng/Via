@@ -121,7 +121,6 @@
     <string name="action_source">Lihat sumber</string> 
     <string name="action_translate">Terjemah</string> 
     <string name="title_edit_folder">Edit folder</string> 
-    <string name="msg_delete_folder">Apakah anda ingin menghapus folder ini?</string> 
     <string name="desc_suggestion">Saran</string> 
     <string name="desc_home">Rumah</string>
     <string name="desc_menu">Menu</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">Bookmark dan setelan lokal anda saat ini akan ditimpa. Lanjutkan?</string> 
     <string name="upload_prompt">Bookmark dan setelan lokal anda saat ini akan diunggah. Lanjutkan?</string> 
     <string name="none">Tidak ada</string> 
-    <string name="check_permission">Izin ditolak. Apakah anda ingin menyetelnya di setelan sekarang?</string>
+    <string name="check_permission">%1$s — Izin ditolak. Apakah anda ingin menyetelnya di setelan sekarang?</string>
     <string name="restore_tabs_hint">Apakah anda ingin memulihkan tab yang belum ditutup dari sesi terakhir?</string>
     <string name="restore_tabs">Pulihkan tab saat memulai</string>
     <string name="log_page_hint">Daftar yang diblokir ada di %1$s.\nAnda dapat mengedit daftar, atau tekan lama item berikut untuk mengaktifkan/menonaktifkan pemblokiran.</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">Unduhan</string> 
     <string name="empty_username_info">Silakan masukkan nama pengguna anda</string> 
     <string name="empty_password_info">Silakan masukkan kata sandi anda</string> 
-    <string name="offline_page_hint">Ini adalah halaman web yang disimpan. Anda dapat membukanya bahkan saat offline.</string> 
-    <string name="history_page_hint_when_incognito">Riwayat tidak akan direkam ketika anda berada dalam "Mode penyamaran".</string> 
     <string name="action_preview">Pratinjau</string> 
     <string name="action_page_info">Info halaman</string> 
     <string name="page_info_title">Judul:</string> 
@@ -269,7 +266,7 @@
     <string name="chinese_server">Cina</string> 
     <string name="global_server">Global</string> 
     <string name="server_message">Data server ini tidak disinkronkan. Anda akan diminta untuk masuk lagi.</string> 
-    <string name="delete_bookmark_folder_message">Bookmark di folder %1$s juga akan dihapus. Apa Anda yakin?</string> 
+    <string name="delete_bookmark_folder_message">Folder %1$s beserta markah di dalamnya akan dihapus.</string>
     <string name="action_new">Baru</string> 
     <string name="block_hint">Diblokir: %1$s\nSegarkan untuk melihat perubahan.</string> 
     <string name="unblock_hint">Dibebaskan: %1$s\nSegarkan untuk melihat perubahan.</string> 
@@ -352,7 +349,7 @@
     <string name="move">Pindah</string> 
     <string name="done">Selesai</string>
     <string name="root_folder">Folder root</string> 
-    <string name="delete_item_message">Anda yakin ingin menghapus %1$s?</string> 
+    <string name="delete_item_message">%1$s akan dihapus.</string>
     <string name="item_has_been_deleted">\"%1$s\" telah dihapus</string> 
     <string name="undo">Batalkan</string> 
     <string name="can_not_sort_list_when_sorting_alphabetically">Tidak dapat mengurutkan daftar saat mengurutkan menurut abjad</string> 
@@ -376,8 +373,6 @@
     <string name="desc_favorite_icon">Ikon favorit</string>
     <string name="action_save">Simpan</string>
     <string name="reset_to_default_settings">Atur ulang ke pengaturan default</string> 
-    <string name="save_data">Hemat data</string>
-    <string name="save_data_description">Aktifkan mode hemat data di situs web jika memungkinkan</string> 
     <string name="action_manage_favorites">Pengelola favorit</string>
     <string name="check_for_updates">Periksa pembaruan</string> 
     <string name="checking_for_updates">Memeriksa pembaruan</string> 
@@ -435,7 +430,6 @@
     <string name="today_and_yesterday">Hari ini dan kemarin</string> 
     <string name="last_seven_days">7 hari yang lalu</string> 
     <string name="all_time">Sepanjang waktu</string> 
-    <string name="delete_history_from">Hapus riwayat dari</string> 
     <string name="save_as_pdf">Simpan sebagai PDF</string> 
     <string name="export">Ekspor</string> 
     <string name="export_successfully">Berhasil diekspor</string> 
@@ -612,7 +606,6 @@
     <string name="toast_parsing_script">Mengurai skrip…</string> 
     <string name="title_add_metadata_block">Tambahkan blok metadata</string> 
     <string name="message_add_metadata_block">Skrip ini tidak memiliki blok metadata sehingga tidak dapat disimpan. Apakah anda ingin menambahkan blok metadata default ke dalamnya?</string> 
-    <string name="title_disable_safe_browsing">Matikan penjelajahan aman</string> 
     <string name="title_close_all_tabs">Tutup semua tab</string> 
     <string name="message_close_all_tabs_before_disabling_incognito_mode">Apakah anda ingin menutup semua tab sebelum menonaktifkan mode penyamaran?</string> 
     <string name="action_close">Tutup</string> 
@@ -650,13 +643,11 @@
     <string name="message_delete_following_items">Yakin ingin menghapus item berikut?</string> 
     <string name="list_item">• %1$s</string> 
     <string name="action_reset">Setel ulang</string> 
-    <string name="title_reset_site_conf">Setel ulang konfigurasi situs</string> 
-    <string name="message_reset_site_conf">Yakin ingin menyetel ulang konfigurasi situs untuk %1$s?</string> 
+    <string name="message_reset_site_conf">Setelan situs untuk %1$s akan disetel ulang.</string>
     <string name="title_ignore_ssl_warnings">Abaikan peringatan sertifikat SSL</string> 
     <string name="title_ignore_ssl_warnings_description">Hati-hati, mengabaikan peringatan sertifikat ssl dapat membuat koneksi ke situs web tidak aman</string> 
     <string name="message_ignore_ssl_warnings">Sertifikat SSL digunakan untuk memverifikasi identitas situs web dan mengenkripsi koneksi. Ini seperti memasukkan surat ke dalam amplop dan mengeposkannya, hanya anda dan situs web yang dapat membuka amplop dan membaca surat tersebut.\n\nSetelah anda mengabaikan peringatan SSL, sambungan ke situs web mungkin tidak aman, yang artinya data yang dikirimkan melalui situs web dapat dicuri. Ini seperti memasukkan surat ke dalam amplop yang rusak dan mempostingnya, seseorang yang memalsukan sertifikat dapat membukanya.</string> 
     <string name="title_ignore_ssl_warnings_confirmation">Saya tahu ini mungkin membuat koneksi tidak aman</string> 
-    <string name="title_disable_safe_browsing_description">Penjelajahan aman memungkinkan WebView melindungi dari malware dan serangan phishing dengan memverifikasi tautan</string> 
     <string name="action_close_all_tabs">Tutup semua tab</string> 
     <string name="action_close_other_tabs">Tutup tab lainnya</string> 
     <string name="action_close_tabs_to_the_bottom">Tutup tab ke bawah</string> 
@@ -804,7 +795,6 @@
     <string name="camera_add_site_exception_allow">Izinkan situs tertentu menggunakan kamera.</string>
     <string name="camera_add_site_exception_block">Blokir situs tertentu untuk menggunakan kamera.</string>
     <string name="tab_is_closed">Tab ditutup</string>
-    <string name="recently_closed_tabs">Tab yang baru saja ditutup</string>
     <string name="tabs">Tab</string>
     <string name="tab_settings">Pengaturan tab</string>
     <string name="show_toast_to_undo_closing_tab">Tampilkan pesan singkat untuk membatalkan penutupan tab</string>
@@ -888,7 +878,6 @@
     <string name="disable_webrtc">Nonaktifkan WebRTC</string>
     <string name="lock">Kunci</string>
     <string name="unlock">Buka kunci</string>
-    <string name="delete_items_message">Apakah Anda yakin ingin menghapus %1$d item?</string>
     <string name="pip">Gambar dalam gambar</string>
     <string name="game_mode">Mode permainan</string>
     <string name="game_mode_is_on">Mode permainan aktif, tekan tombol kembali dua kali untuk keluar</string>
@@ -906,8 +895,6 @@
     <string name="update_item_failed">Pembaruan %1$s gagal</string>
     <string name="update_scripts_completed">Pembaruan skrip selesai.</string>
     <string name="request_item_update">Apakah Anda yakin ingin memperbarui %1$s?</string>
-    <string name="vibrate">Getar</string>
-    <string name="vibrate_allowed_description">Izinkan situs untuk bergetar</string>
     <string name="requires">Membutuhkan</string>
     <string name="resources">Sumber daya</string>
     <string name="info_name">Nama</string>
@@ -930,14 +917,8 @@
     <string name="no_camera">Tidak ada kamera</string>
     <string name="two_row_toolbar">Toolbar dua baris</string>
     <string name="experimental">Eksperimental</string>
-    <string name="blur_effect">Efek blur</string>
-    <string name="blur_effect_description">Aktifkan efek blur untuk aplikasi. Beberapa perangkat mungkin tidak mendukungnya.</string>
-    <string name="show_background_in_settings">Tampilkan latar belakang di pengaturan</string>
-    <string name="show_background_in_settings_toast">Ini akan berlaku saat Anda membuka Pengaturan berikutnya</string>
     <string name="toolbars_settings">Pengaturan toolbar</string>
     <string name="user_agent_in_desktop_mode">User-agent dalam mode desktop</string>
-    <string name="user_agent_reduction">Pengurangan user-agent</string>
-    <string name="user_agent_reduction_description">Hapus informasi perangkat dan versi minor dari User-agent</string>
     <string name="operation_opendownloads">Buka unduhan</string>
     <string name="closed_tab">Tab %1$s ditutup</string>
     <plurals name="tabs_closed">

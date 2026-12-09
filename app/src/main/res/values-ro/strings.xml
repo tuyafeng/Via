@@ -122,7 +122,6 @@
     <string name="action_source">Viz. sursa</string>
     <string name="action_translate">Traducere</string>
     <string name="title_edit_folder">Editare dosar</string>
-    <string name="msg_delete_folder">Doriți să ștergeți acest dosar?</string>
     <string name="desc_suggestion">Sugestie</string>
     <string name="desc_home">Acasă</string>
     <string name="desc_menu">Meniu</string>
@@ -188,7 +187,7 @@
     <string name="sync_prompt">Preferințele și setările locale vor fi suprascrise. Continuați?</string>
     <string name="upload_prompt">Preferințele și setările locale vor fi încărcate. Continuați?</string>
     <string name="none">Niciuna</string>
-    <string name="check_permission">Permisiune respinsă. Doriți s-o setați acum în setări?</string>
+    <string name="check_permission">%1$s — Permisiune respinsă. Doriți s-o setați acum în setări?</string>
     <string name="restore_tabs_hint">Doriți să restaurați filele din sesiunea trecută?</string>
     <string name="restore_tabs">Restaurare file la pornire</string>
     <string name="log_page_hint">Lista site-urilor blocate este în %1$s.\nPuteți edita lista, sau să țineți apăsat pe acest element pentru a-i activa sau dezactiva blocada.</string>
@@ -235,8 +234,6 @@
     <string name="action_downloads">Descărcări</string>
     <string name="empty_username_info">Vă rugăm introduceți-vă numele de utilizator.</string>
     <string name="empty_password_info">Vă rugăm introduceți-vă parola.</string>
-    <string name="offline_page_hint">Aceste sunt pagini salvate. Le poți deschide și când ești offline.</string>
-    <string name="history_page_hint_when_incognito">Istoricul nu va fi salvat când ești în modul Incognito.</string>
     <string name="action_preview">Previzualizare</string>
     <string name="action_page_info">Informații pagină</string>
     <string name="page_info_title">Titlu:</string>
@@ -281,7 +278,7 @@
     <string name="chinese_server">Chinez</string>
     <string name="global_server">Global</string>
     <string name="server_message">Datele acestor servere nu sunt sincronizate. Va trebui să vă autentificați din nou.</string>
-    <string name="delete_bookmark_folder_message">Preferințele în dosarul %1$s vor fi șterse. Sunteți sigur(ă)?</string>
+    <string name="delete_bookmark_folder_message">Se vor șterge dosarul %1$s și marcajele din el.</string>
     <string name="action_new">Nou</string>
     <string name="block_hint">Blocat: %1$s\nReîmprospătați ca să ia efect.</string>
     <string name="unblock_hint">Deblocat: %1$s\nReîmprospătați ca să ia efect.</string>
@@ -364,7 +361,7 @@
     <string name="move">Mutare</string>
     <string name="done">Terminat</string>
     <string name="root_folder">Dosar principal</string>
-    <string name="delete_item_message">Sunteți sigur(ă) că doriți să ștergeți %1$s?</string>
+    <string name="delete_item_message">Se va șterge %1$s.</string>
     <string name="item_has_been_deleted">\"%1$s\" a fost șters</string>
     <string name="undo">Anulare</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Lista nu poate fi sortată alfabetic</string>
@@ -388,8 +385,6 @@
     <string name="desc_favorite_icon">Iconiță site favorit</string>
     <string name="action_save">Salvare</string>
     <string name="reset_to_default_settings">Resetare la setările prestabilite</string>
-    <string name="save_data">Salvare date</string>
-    <string name="save_data_description">Activare mod de economisire a datelor pe site-uri suportate</string>
     <string name="action_manage_favorites">Manager de favorite</string>
     <string name="check_for_updates">Căutare actualizări</string>
     <string name="checking_for_updates">Se caută actualizări…</string>

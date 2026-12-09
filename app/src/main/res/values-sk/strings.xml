@@ -116,7 +116,6 @@
     <string name="action_source">Zobraziť zdroj</string>
     <string name="action_translate">Preložiť</string>
     <string name="title_edit_folder">Upraviť zložku</string>
-    <string name="msg_delete_folder">Zmazať túto zložku?</string>
     <string name="desc_suggestion">Návrh</string>
     <string name="desc_home">domov</string>
     <string name="desc_menu">menu</string>
@@ -182,7 +181,7 @@
     <string name="sync_prompt">Prepíše aktuálnu miestnu záložku a nastavenia. Pokračovať?</string>
     <string name="upload_prompt">Nahrať aktuálnu miestnu záložku a nastavenia. Pokračovať?</string>
     <string name="none">Žiadny</string>
-    <string name="check_permission">Prístup odmietnutý. Nastaviť teraz v nastaveniach?</string>
+    <string name="check_permission">%1$s — Prístup odmietnutý. Nastaviť teraz v nastaveniach?</string>
     <string name="restore_tabs_hint">Obnoviť nedávno ukončené karty?</string>
     <string name="restore_tabs">Obnoviť karty pri spustení</string>
     <string name="log_page_hint">Môžete skopírovať následujúcí odkaz alebo doménu a vložit ho na %1$s pre blokovanie jeho načítania pomocou vlastného blokovania.</string>
@@ -229,8 +228,6 @@
     <string name="action_downloads">Sťiahnutie</string>
     <string name="empty_username_info">Prosím zadajte užívatelské meno.</string>
     <string name="empty_password_info">Prosím zadajte heslo.</string>
-    <string name="offline_page_hint">Nasledujú uložené stránky. Môžete si ich prečítať bez ohľadu na to, či ste pripojený k sieti.</string>
-    <string name="history_page_hint_when_incognito">Teraz ste v Anonymnom režime, nová história sa nezaznamená.</string>
     <string name="action_preview">Náhľad</string>
     <string name="action_page_info">Informácie o stránke</string>
     <string name="page_info_title">Názov:</string>

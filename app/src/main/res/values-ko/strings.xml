@@ -121,7 +121,6 @@
     <string name="action_source">소스 보기</string>
     <string name="action_translate">번역</string>
     <string name="title_edit_folder">폴더 수정</string>
-    <string name="msg_delete_folder">이 폴더를 삭제하시겠습니까?</string>
     <string name="desc_suggestion">제안</string>
     <string name="desc_home">홈</string>
     <string name="desc_menu">메뉴</string>
@@ -176,7 +175,7 @@
     <string name="sync_prompt">현재 로컬 북마크와 설정을 덮어씁니다. 계속하시겠습니까?</string>
     <string name="upload_prompt">현재 로컬 북마크와 설정을 업로드합니다. 계속하시겠습니까?</string>
     <string name="none">없음</string>
-    <string name="check_permission">권한이 거부되었습니다. 지금 설정에서 권한을 허용하시겠습니까?</string>
+    <string name="check_permission">%1$s — 권한이 거부되었습니다. 지금 설정에서 권한을 허용하시겠습니까?</string>
     <string name="restore_tabs_hint">마지막 세션에서 닫지 않은 탭을 복원하시겠습니까?</string>
     <string name="restore_tabs">시작 시 탭 복원</string>
     <string name="log_page_hint">차단 목록은 %1$s에 있습니다.\n목록을 수정하거나, 아래 항목을 길게 눌러 차단을 활성화/비활성화할 수 있습니다.</string>
@@ -223,8 +222,6 @@
     <string name="action_downloads">다운로드</string>
     <string name="empty_username_info">사용자 이름을 입력하세요.</string>
     <string name="empty_password_info">비밀번호를 입력하세요.</string>
-    <string name="offline_page_hint">저장된 웹페이지입니다. 오프라인 상태에서도 열 수 있습니다.</string>
-    <string name="history_page_hint_when_incognito">"시크릿 모드"에서는 방문 기록이 기록되지 않습니다.</string>
     <string name="action_preview">미리보기</string>
     <string name="action_page_info">페이지 정보</string>
     <string name="page_info_title">제목:</string>
@@ -269,7 +266,7 @@
     <string name="chinese_server">중국</string>
     <string name="global_server">글로벌</string>
     <string name="server_message">이 서버들의 데이터는 동기화되지 않습니다. 다시 로그인해야 합니다.</string>
-    <string name="delete_bookmark_folder_message">폴더 %1$s 안의 북마크도 삭제됩니다. 확실합니까?</string>
+    <string name="delete_bookmark_folder_message">%1$s 폴더와 그 안의 북마크가 삭제됩니다.</string>
     <string name="action_new">새로 만들기</string>
     <string name="block_hint">차단됨: %1$s\n적용하려면 새로고침하세요.</string>
     <string name="unblock_hint">차단 해제됨: %1$s\n적용하려면 새로고침하세요.</string>
@@ -352,7 +349,7 @@
     <string name="move">이동</string>
     <string name="done">완료</string>
     <string name="root_folder">루트 폴더</string>
-    <string name="delete_item_message">%1$s 항목을 삭제하시겠습니까?</string>
+    <string name="delete_item_message">%1$s 항목이 삭제됩니다.</string>
     <string name="item_has_been_deleted">"%1$s" 항목이 삭제되었습니다.</string>
     <string name="undo">실행 취소</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">가나다 순으로 정렬된 목록은 순서를 변경할 수 없습니다.</string>
@@ -376,8 +373,6 @@
     <string name="desc_favorite_icon">즐겨찾기 아이콘</string>
     <string name="action_save">저장</string>
     <string name="reset_to_default_settings">기본 설정으로 초기화</string>
-    <string name="save_data">데이터 절약</string>
-    <string name="save_data_description">호환되는 웹사이트에서 데이터 절약 모드 활성화</string>
     <string name="action_manage_favorites">즐겨찾기 관리</string>
     <string name="check_for_updates">업데이트 확인</string>
     <string name="checking_for_updates">업데이트 확인 중</string>
@@ -435,7 +430,6 @@
     <string name="today_and_yesterday">오늘 및 어제</string>
     <string name="last_seven_days">지난 7일</string>
     <string name="all_time">전체 기간</string>
-    <string name="delete_history_from">다음 기간의 방문 기록 삭제</string>
     <string name="save_as_pdf">PDF로 저장</string>
     <string name="export">내보내기</string>
     <string name="export_successfully">성공적으로 내보냈습니다.</string>
@@ -612,7 +606,6 @@
     <string name="toast_parsing_script">스크립트 분석 중…</string>
     <string name="title_add_metadata_block">메타데이터 블록 추가</string>
     <string name="message_add_metadata_block">이 스크립트에는 메타데이터 블록이 없어서 저장할 수 없습니다. 기본 메타데이터 블록을 추가하시겠습니까?</string>
-    <string name="title_disable_safe_browsing">세이프 브라우징 비활성화</string>
     <string name="title_close_all_tabs">모든 탭 닫기</string>
     <string name="message_close_all_tabs_before_disabling_incognito_mode">시크릿 모드를 비활성화하기 전에 모든 탭을 닫으시겠습니까?</string>
     <string name="action_close">닫기</string>
@@ -650,13 +643,11 @@
     <string name="message_delete_following_items">다음 항목들을 삭제하시겠습니까?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">초기화</string>
-    <string name="title_reset_site_conf">사이트 설정 초기화</string>
-    <string name="message_reset_site_conf">%1$s 사이트의 설정을 초기화하시겠습니까?</string>
+    <string name="message_reset_site_conf">%1$s 사이트의 설정이 초기화됩니다.</string>
     <string name="title_ignore_ssl_warnings">SSL 인증서 경고 무시</string>
     <string name="title_ignore_ssl_warnings_description">주의: SSL 인증서 경고를 무시하면 웹사이트 연결이 안전하지 않을 수 있습니다.</string>
     <string name="message_ignore_ssl_warnings">SSL 인증서는 웹사이트 신원을 확인하고 연결을 암호화하는 데 사용됩니다. 편지를 봉투에 넣어 보내는 것과 같아서, 귀하와 웹사이트만 봉투를 열고 편지를 읽을 수 있습니다.\n\nSSL 경고를 무시하면 웹사이트와의 연결이 안전하지 않을 수 있으며, 이는 웹사이트와 전송되는 데이터가 도난당할 수 있음을 의미합니다. 깨진 봉투에 편지를 넣어 보내는 것과 같아서, 인증서를 위조한 사람이 열어볼 수 있습니다.</string>
     <string name="title_ignore_ssl_warnings_confirmation">연결이 안전하지 않을 수 있음을 인지했습니다.</string>
-    <string name="title_disable_safe_browsing_description">세이프 브라우징은 링크를 확인하여 WebView가 멀웨어 및 피싱 공격으로부터 보호하도록 합니다.</string>
     <string name="action_close_all_tabs">모든 탭 닫기</string>
     <string name="action_close_other_tabs">다른 탭 닫기</string>
     <string name="action_close_tabs_to_the_bottom">아래 탭 모두 닫기</string>
@@ -804,7 +795,6 @@
     <string name="camera_add_site_exception_allow">특정 사이트가 카메라 사용 허용</string>
     <string name="camera_add_site_exception_block">특정 사이트가 카메라 사용 차단</string>
     <string name="tab_is_closed">탭이 닫혔습니다.</string>
-    <string name="recently_closed_tabs">닫은 탭</string>
     <string name="tabs">탭</string>
     <string name="tab_settings">탭 설정</string>
     <string name="show_toast_to_undo_closing_tab">탭 닫기 취소 알림 표시</string>
@@ -888,7 +878,6 @@
     <string name="disable_webrtc">WebRTC 비활성화</string>
     <string name="lock">잠금</string>
     <string name="unlock">잠금 해제</string>
-    <string name="delete_items_message">%1$d개의 항목을 삭제하시겠습니까?</string>
     <string name="pip">PIP (Picture-in-picture)</string>
     <string name="game_mode">게임 모드</string>
     <string name="game_mode_is_on">게임 모드가 켜졌습니다. 뒤로가기 키를 두 번 눌러 종료하세요.</string>
@@ -906,8 +895,6 @@
     <string name="update_item_failed">%1$s 업데이트 실패</string>
     <string name="update_scripts_completed">스크립트 업데이트가 완료되었습니다.</string>
     <string name="request_item_update">%1$s를 업데이트하시겠습니까?</string>
-    <string name="vibrate">진동</string>
-    <string name="vibrate_allowed_description">사이트가 진동 사용 허용</string>
     <string name="requires">필요</string>
     <string name="resources">리소스</string>
     <string name="info_name">이름</string>
@@ -930,14 +917,8 @@
     <string name="no_camera">카메라 없음</string>
     <string name="two_row_toolbar">두 줄 툴바</string>
     <string name="experimental">실험적</string>
-    <string name="blur_effect">블러 효과</string>
-    <string name="blur_effect_description">앱에 블러 효과를 활성화합니다. 일부 기기에서는 지원되지 않을 수 있습니다.</string>
-    <string name="show_background_in_settings">설정에서 배경 표시</string>
-    <string name="show_background_in_settings_toast">다음에 설정을 열 때 적용됩니다.</string>
     <string name="toolbars_settings">툴바 설정</string>
     <string name="user_agent_in_desktop_mode">데스크톱 모드의 사용자 에이전트</string>
-    <string name="user_agent_reduction">사용자 에이전트 축소</string>
-    <string name="user_agent_reduction_description">사용자 에이전트에서 기기 정보 및 부 버전 정보 제거</string>
     <string name="operation_opendownloads">다운로드 열기</string>
     <string name="closed_tab">%1$s 닫힘</string>
     <plurals name="tabs_closed">

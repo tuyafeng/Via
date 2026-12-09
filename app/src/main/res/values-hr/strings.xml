@@ -121,7 +121,6 @@
     <string name="action_source">Vidi izvor</string>
     <string name="action_translate">Prevedi</string>
     <string name="title_edit_folder">Uredi Folder</string>
-    <string name="msg_delete_folder">Izbriši ovaj folder?</string>
     <string name="desc_suggestion">prijedlozi</string>
     <string name="desc_home">početna</string>
     <string name="desc_menu">izbornik</string>
@@ -186,7 +185,7 @@
 
     <string name="upload_prompt">Ovo će prenijet tvoje lokalne knjižne oznake i postavke. Nastaviti?</string>
     <string name="none">Ništa</string>
-    <string name="check_permission">Pristup odbijen. Postavi ga sada u postavkama?</string>
+    <string name="check_permission">%1$s — Pristup odbijen. Postavi ga sada u postavkama?</string>
     <string name="restore_tabs_hint">Vrati kartice koje se nisu zatvorile od prošlog puta?</string>
     <string name="restore_tabs">Vrati Kartice na Pokretanju</string>
     <string name="log_page_hint">Blokirana lista se nalazi u %1$s\nMožete listu urediti, ili držati duže stvari za blokirati ili ne.</string>
@@ -233,8 +232,6 @@
     <string name="action_downloads">Preuzimanja</string>
     <string name="empty_username_info">Molimo Vas unesite vaše korisničko ime</string>
     <string name="empty_password_info">Molimo Vas unesite vašu lozinku</string>
-    <string name="offline_page_hint">Ovo su spremljene stranice. Možete ih otvoriti kada ste izvan mreže.</string>
-    <string name="history_page_hint_when_incognito">U Inkognito načinu ste. Nova povijest neće biti spremana.</string>
     <string name="action_preview">Pregled</string>
     <string name="action_page_info">Informacije o Stranici</string>
     <string name="page_info_title">Naslov:</string>
@@ -279,7 +276,7 @@
     <string name="chinese_server">Kinesko</string>
     <string name="global_server">Globalno</string>
     <string name="server_message">Podaci ovih servera nisu sinkronizirani. Morat će te se prijaviti ponovno.</string>
-    <string name="delete_bookmark_folder_message">Knjižne oznake u folderu %1$s će također biti izbrisane. Jeste li sigurni?</string>
+    <string name="delete_bookmark_folder_message">Time će se izbrisati mapa %1$s i knjižne oznake u njoj.</string>
     <string name="action_new">Novo</string>
     <string name="block_hint">Blokirano: %1$s\nosvježite da bi imalo učinak.</string>
     <string name="unblock_hint">Odblokirano: %1$s\nosvježite da bi imalo učinak.</string>
