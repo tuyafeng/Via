@@ -9,6 +9,7 @@
     <string name="action_bookmarks">Zakładki</string>
     <string name="action_add_bookmark">Dodaj zakładkę</string>
     <string name="action_night">Tryb nocny</string>
+    <string name="action_day">Tryb dzienny</string>
     <string name="action_copy">Skopiuj adres linku</string>
     <string name="action_block_domain">Zablokuj domenę</string>
     <string name="action_unblock_domain">Odblokuj domenę</string>
@@ -36,11 +37,12 @@
     <string name="search">Wyszukiwarka</string>
     <string name="search_hint">Szukaj</string>
     <string name="action_delete">Usuń</string>
-    <string name="action_delete_all">Usuń wszystko</string>
+    <string name="action_delete_all">Wyczyść</string>
     <string name="action_blank">Pusta strona</string>
     <string name="agent_chrome">Chrome</string>
     <string name="agent_ie">IE 11</string>
     <string name="agent_iphone">Safari</string>
+    <string name="agent_iphone">iPhone</string>
     <string name="agent_symbian">Symbian</string>
     <string name="agent_custom">Własny</string>
     <string name="dialog_download">Pobrać ten plik?</string>
@@ -53,6 +55,7 @@
     <string name="title_edit_bookmark">Edytuj zakładkę</string>
     <string name="action_edit">Edytuj</string>
     <string name="action_incognito">Tryb prywatny</string>
+    <string name="action_exit_incognito">Wyjdź z trybu prywatnego</string>
     <string name="action_find">Szukaj</string>
     <string name="download_pending">Rozpoczynanie pobierania\u2026</string>
     <string name="cannot_download">Pobieranie plików możliwe jest tylko przez \"http\" i \"https\".</string>
@@ -69,6 +72,7 @@
     <string name="google_url">Google</string>
     <string name="sougou_url">Sougou</string>
     <string name="block_ads">Blokowanie reklam</string>
+    <string name="action_disable_adblock">Wyłącz blokowanie</string>
     <string name="title_form_resubmission">Ponowne wysłanie danych</string>
     <string name="message_form_resubmission">Wysłać ponownie dane?</string>
     <string name="message_location">\n chce użyć Twojej lokalizacji</string>
@@ -125,7 +129,7 @@
     <string name="title_edit_folder">Edytuj folder</string>
     <string name="desc_suggestion">sugestie</string>
     <string name="desc_home">Strona domowa</string>
-    <string name="desc_menu">menu</string>
+    <string name="desc_menu">Menu</string>
     <string name="action_mark">Oznacz jako reklamę</string>
     <string name="dialog_confirm_mark">Oznaczyć to jako reklamę?</string>
     <string name="do_not_track">Nie śledź mnie</string>
@@ -183,7 +187,10 @@
     <string name="sync_prompt">Lokalne zakładki i ustawienia zostaną nadpisane. Kontynuować?</string>
     <string name="upload_prompt">Obecne zakładki i ustawienia zostaną wysłane. Kontynuować?</string>
     <string name="none">Nic</string>
-   <string name="check_permission">%1$s — Nie przyznano (niektórych) uprawnień. Ustawić je w ustawieniach systemowych?</string><![CDATA[
+    <string name="check_permission">Wymagane uprawnienie: %1$s. Otworzyć teraz ustawienia?</string>
+    <string name="permission_storage">Pamięć masowa</string>
+    <string name="permission_local_network">Sieć lokalna</string>
+    <string name="permission_camera_and_microphone">Aparat i mikrofon</string><![CDATA[
 
 
 
@@ -215,6 +222,7 @@
     <string name="action_open_in_background">Otwórz w tle</string>
     <string name="cannot_work">Funkcja działa tylko dla \"http\" i \"https\".</string>
     <string name="action_fullscreen">Pełny\nekran</string>
+    <string name="action_exit_fullscreen">Wyjdź z pełnego ekranu</string>
     <string name="settings_general">Ogólne</string>
     <string name="no_bookmark">Brak zakładek</string>
     <string name="import_or_export_bookmarks">Importuj / eksportuj zakładki</string>
@@ -371,6 +379,9 @@
     <string name="done">Zrobione</string>
     <string name="root_folder">Folder główny</string>
     <string name="delete_item_message">Spowoduje to usunięcie %1$s.</string>
+    <string name="clear_debug_logs_message">Spowoduje to wyczyszczenie dzienników debugowania.</string>
+    <string name="password_delete_confirmation">Spowoduje to usunięcie zapisanego hasła dla %2$s w %1$s.</string>
+    <string name="no_username">Brak nazwy użytkownika</string>
     <string name="item_has_been_deleted">Usunięto \"%1$s\".</string>
     <string name="undo">Cofnij</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Nie można posortować listy, gdy jest sortowana alfabetycznie</string>
@@ -393,6 +404,8 @@
     <string name="clear_website_icon_cache_message">Usunięte zostaną wszystkie ikony ulubionych na stronie głównej. Każda ikona zostanie ponownie pobrana przy wizycie na odpowiadającej jej stronie.</string>
     <string name="desc_favorite_icon">Ikona ulubionej strony</string>
     <string name="action_save">Zapisz</string>
+    <string name="reset_menu_message">Spowoduje to przywrócenie domyślnego menu.</string>
+    <string name="reset_context_menu_message">Spowoduje to przywrócenie domyślnego menu kontekstowego.</string>
     <string name="reset_to_default_settings">Zresetuj do ust. domyślnych</string>
     <string name="action_manage_favorites">Menedżer ulubionych</string>
     <string name="check_for_updates">Sprawdź aktualizacje</string>
@@ -449,6 +462,7 @@
     <string name="today_and_yesterday">Ost. 2 dni</string>
     <string name="last_seven_days">Ost. tydzień</string>
     <string name="all_time">Wszystko</string>
+    <string name="history_delete_confirmation">Spowoduje to wyczyszczenie historii przeglądania dla %1$s.</string>
     <string name="save_as_pdf">Zapisz jako PDF</string>
     <string name="export">Eksportuj</string>
     <string name="export_successfully">Wyeksportowano.</string>
@@ -512,7 +526,7 @@
     <string name="message_delete_selected_download_tasks">Usunąć te zadania (łącznie %1$d)?</string>
     <string name="file_name">Nazwa pliku</string>
     <string name="rename">Zmień nazwę</string>
-    <string name="message_re_download">Usunąć pobrany plik i pobrać ponownie %1$s?</string>
+    <string name="message_re_download">Spowoduje to usunięcie istniejącego pliku i ponowne pobranie %1$s.</string>
     <string name="share_image">Udostępnij obraz</string>
     <string name="action_copy_image">Skopiuj obraz</string>
     <string name="ssl_warning_insecure_connection_message">Połączenie z %1$s nie jest bezpieczne:\n%2$s\nKontynuować?</string>
@@ -680,7 +694,7 @@
     <string name="message_delete_following_items">Usunąć te elementy?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Zresetuj</string>
-    <string name="message_reset_site_conf">Ustawienia witryny %1$s zostaną zresetowane.</string>
+    <string name="message_reset_site_conf">Spowoduje to zresetowanie ustawień witryny dla %1$s.</string>
     <string name="title_ignore_ssl_warnings">Ignoruj ostrzeżenia o cert. SSL</string>
     <string name="title_ignore_ssl_warnings_description">Uwaga - połączenie ze stroną może być wtedy niebezpieczne</string>
     <string name="message_ignore_ssl_warnings">Certyfikaty SSL używane są do weryfikacji tożsamości stron i szyfrowania połączenia z nimi.\n\nIgnorowanie certyfikatów SSL sprawia, że połączenie ze stronami może być niebezpieczne, a dane przez nie przesyłane mogą zostać skradzione.</string>
@@ -742,6 +756,9 @@
     <string name="load_skin">Wczytaj skórkę</string>
     <string name="load_skin_failed">Nie udało się wczytać skórki</string>
     <string name="skin_changed">Skórka zmieniona</string>
+    <string name="skin_icons">Ikony skórek</string>
+    <string name="skin_icon_ui">Ikony interfejsu</string>
+    <string name="skin_icon_menu">Ikony menu</string>
     <string name="import_script_from_url">Zaimportuj skrypt z linku</string>
     <string name="import_script_from_file">Zaimportuj skrypt z pliku</string>
     <string name="script_invalid">Nieprawidłowy skrypt</string>
@@ -788,6 +805,13 @@
     <string name="sync_push_description">Zastąp dane z chmury danymi lokalnymi</string>
     <string name="sync_push_confirm">Zastąpić dane z chmury danymi lokalnymi?</string>
     <string name="sync_pull_description">Zastąp dane lokalne daymi z chmury</string>
+    <string name="bookmark_conflict_title">Konflikt zakładek</string>
+    <string name="bookmark_conflict_message">Wybierz wersję danych. Ostatnia aktualizacja chmury: %1$s.</string>
+    <string name="unknown">Nieznane</string>
+    <string name="bookmark_conflict_changed">Zakładki uległy zmianie od czasu wykrycia tego konfliktu. Zsynchronizuj ponownie, aby sprawdzić najnowsze zmiany.</string>
+    <string name="bookmark_use_cloud">Chmura</string>
+    <string name="bookmark_use_local">Lokalne</string>
+    <string name="bookmarks_updated">Zakładki zaktualizowane</string>
     <string name="sync_pull_confirm">Zastąpić dane lokalne daymi z chmury?</string>
     <string name="sync_merge_description">Połącz dane lokalne z tymi z chmury</string>
     <string name="mark_as_ad_expand">Więcej</string>
@@ -917,6 +941,11 @@
     <string name="disable_webrtc">Wyłącz WebRTC</string>
     <string name="lock">Zablokuj</string>
     <string name="unlock">Odblokuj</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="one">%1$d wybrany element zostanie usunięty.</item>
+        <item quantity="few">%1$d wybrane elementy zostaną usunięte.</item>
+        <item quantity="other">%1$d wybranych elementów zostanie usuniętych.</item>
+    </plurals>
     <string name="pip">Obraz w obrazie</string>
     <string name="game_mode">Tryb gry</string>
     <string name="game_mode_is_on">Tryb gry jest włączony. Naciśnij dwukrotnie przycisk wstecz, aby z niego wyjść.</string>
@@ -1100,6 +1129,7 @@
     <string name="translation_failed">Tłumaczenie nie powiodło się. Spróbuj ponownie później.</string>
     <string name="translation_paused">Tłumaczenie wstrzymane po 5 kolejnych nieudanych żądaniach HTTP. Zadania zostały zachowane; kliknij „Przetłumacz”, aby kontynuować.</string>
     <string name="open_translation_settings">Otwórz ustawienia tłumaczenia</string>
+    <string name="translation_invalid_response">Nieprawidłowa odpowiedź od dostawcy usług tłumaczeń</string>
     <string name="translation_settings">Ustawienia tłumaczenia</string>
     <string name="translation_provider_test_idle">Testuj połączenie z dostawcą tłumaczeń</string>
     <string name="translation_provider_test_testing">Testowanie połączenia z dostawcą tłumaczeń</string>
