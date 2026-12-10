@@ -9,6 +9,7 @@
     <string name="action_bookmarks">Закладки</string>
     <string name="action_add_bookmark">Добавить закладку</string>
     <string name="action_night">Ночной режим</string>
+    <string name="action_day">Дневной режим</string>
     <string name="action_copy">Копировать ссылку</string>
     <string name="action_block_domain">Блокировать домен</string>
     <string name="action_unblock_domain">Разблокировать домен</string>
@@ -53,6 +54,7 @@
     <string name="title_edit_bookmark">Редактирование закладки</string>
     <string name="action_edit">Изменить</string>
     <string name="action_incognito">Инкогнито</string>
+    <string name="action_exit_incognito">Отключить \"инкогнито\"</string>
     <string name="action_find">Поиск на странице</string>
     <string name="download_pending">Загрузка…</string>
     <string name="cannot_download">Загрузка возможна только по http(s)-ссылкам</string>
@@ -69,6 +71,7 @@
     <string name="google_url">Google</string>
     <string name="sougou_url">Sogou</string>
     <string name="block_ads">Блокировка рекламы</string>
+    <string name="action_disable_adblock">Отключить блокировку</string>
     <string name="title_form_resubmission">Переотправка формы</string>
     <string name="message_form_resubmission">Повторно отправить данные?</string>
     <string name="message_location">\nСообщить ваше местоположение?</string>
@@ -120,6 +123,7 @@
     <string name="url_box">Содержимое адресной строки</string>
     <string name="url_box_domain">Домен</string>
     <string name="action_pcview">Полная версия</string>
+    <string name="action_mobile_site">Мобильная версия</string>
     <string name="action_source">Исходный код</string>
     <string name="action_translate">Перевод</string>
     <string name="title_edit_folder">Редактирование папки</string>
@@ -178,6 +182,9 @@
     <string name="upload_prompt">Будут отправлены текущие локальные закладки и настройки. Продолжить?</string>
     <string name="none">Нет</string>
     <string name="check_permission">%1$s — Отсутствует разрешение. Предоставить его в настройках сейчас?</string>
+    <string name="permission_storage">Хранилище</string>
+    <string name="permission_local_network">Локальная сеть</string>
+    <string name="permission_camera_and_microphone">Камера и микрофон</string>
     <string name="restore_tabs_hint">Восстановить незакрытые в прошлый раз вкладки?</string>
     <string name="restore_tabs">Восстановление вкладок при запуске</string>
     <string name="log_page_hint">Свой список блокировки находится в %1$s.\nВы можете редактировать этот список напрямую или длительным нажатием на нижеследующие элементы включать/отключать их блокировку.</string>
@@ -202,6 +209,7 @@
     <string name="action_open_in_background">Открыть в фоне</string>
     <string name="cannot_work">Только для http(s)-ссылок</string>
     <string name="action_fullscreen">Полный экран</string>
+    <string name="action_exit_fullscreen">Отключить полный экран</string>
     <string name="settings_general">Основные</string>
     <string name="no_bookmark">Нет закладок</string>
     <string name="import_or_export_bookmarks">Импорт/экспорт закладок</string>
@@ -269,7 +277,7 @@
     <string name="chinese_server">Китайский</string>
     <string name="global_server">Основной</string>
     <string name="server_message">Данные этих серверов не синхронизированы. Вам потребуется снова войти в систему.</string>
-    <string name="delete_bookmark_folder_message">Папка %1$s и закладки в ней будут удалены.</string>
+    <string name="delete_bookmark_folder_message">Папка %1$s и закладки в ней будут удалены</string>
     <string name="action_new">Добавить</string>
     <string name="block_hint">Заблокировано: %1$s\nОбновите для применения.</string>
     <string name="unblock_hint">Разблокировано: %1$s\nОбновите для применения.</string>
@@ -352,7 +360,10 @@
     <string name="move">Переместить</string>
     <string name="done">Готово</string>
     <string name="root_folder">Корневая папка</string>
-    <string name="delete_item_message">Будет удалено: %1$s.</string>
+    <string name="delete_item_message">Будет удалено: %1$s</string>
+    <string name="clear_debug_logs_message">Будут очищены журналы отладки</string>
+    <string name="password_delete_confirmation">Будет удалён сохранённый пароль для %2$s на %1$s</string>
+    <string name="no_username">Нет имени пользователя</string>
     <string name="item_has_been_deleted">Удалено: \"%1$s\"</string>
     <string name="undo">Отмена</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Этот список невозможно отсортировать по алфавиту</string>
@@ -375,6 +386,8 @@
     <string name="clear_website_icon_cache_message">Обратите внимание, что будут очищены все значки избранного на домашней странице. Значок будет загружен при следующем посещении соответствующего сайта.</string>
     <string name="desc_favorite_icon">Значок избранного</string>
     <string name="action_save">Сохранить</string>
+    <string name="reset_menu_message">Будет восстановлено меню по умолчанию</string>
+    <string name="reset_context_menu_message">Будет восстановлено контекстное меню по умолчанию</string>
     <string name="reset_to_default_settings">Сброс настроек по умолчанию</string>
     <string name="action_manage_favorites">Управление избранным</string>
     <string name="check_for_updates">Проверить обновления</string>
@@ -433,6 +446,7 @@
     <string name="today_and_yesterday">сегодня и вчера</string>
     <string name="last_seven_days">последние 7 дней</string>
     <string name="all_time">всё время</string>
+    <string name="history_delete_confirmation">Будет очищена история просмотров для %1$s</string>
     <string name="save_as_pdf">Сохранить как PDF</string>
     <string name="export">Экспорт</string>
     <string name="export_successfully">Экспорт выполнен успешно</string>
@@ -655,7 +669,7 @@
     <string name="message_delete_following_items">Удалить следующие элементы?</string>
     <string name="list_item">• %1$s</string>
     <string name="action_reset">Сброс</string>
-    <string name="message_reset_site_conf">Настройки сайта %1$s будут сброшены.</string>
+    <string name="message_reset_site_conf">Настройки сайта %1$s будут сброшены</string>
     <string name="title_ignore_ssl_warnings">Игнорировать предупреждения о SSL-сертификатах</string>
     <string name="title_ignore_ssl_warnings_description">Будьте осторожны, игнорирование предупреждений о SSL-сертификате может сделать подключение к сайту небезопасным</string>
     <string name="message_ignore_ssl_warnings">SSL-сертификаты используются для проверки подлинности сайта и шифрования подключения. Это как положить письмо в конверт и отправить его по почте, т.е. только вы и сайт можете открыть конверт и прочитать письмо.\n\nЕсли вы проигнорируете предупреждения о SSL, подключение к сайту может быть небезопасным, а это значит, что данные, передаваемые с сайта, могут быть украдены. Это как отправить письмо по почте в разорванном конверте, чтобы тот, кто подделал сертификат, мог свободно вскрыть и прочитать его.</string>
@@ -681,7 +695,7 @@
     <string name="category_content">Содержание</string>
     <string name="category_basics">Общее</string>
     <string name="category_permissions">Разрешения</string>
-    <string name="agent_add_site_exception">Установить пользовательский агент для определённого сайта.</string>
+    <string name="agent_add_site_exception">Установить UserAgent для определённого сайта.</string>
     <string name="images">Изображения</string>
     <string name="images_allowed_description">Разрешать сайтам загружать изображения</string>
     <string name="images_allowed_via_wifi_description">Разрешать сайтам загружать изображения только по Wi-Fi</string>
@@ -717,6 +731,9 @@
     <string name="load_skin">Загрузить оформление</string>
     <string name="load_skin_failed">Загрузка оформления не выполнена</string>
     <string name="skin_changed">Оформление изменено</string>
+    <string name="skin_icons">Значки оформления</string>
+    <string name="skin_icon_ui">Значки интерфейса</string>
+    <string name="skin_icon_menu">Значки меню</string>
     <string name="import_script_from_url">Импорт скрипта по ссылке</string>
     <string name="import_script_from_file">Импорт скрипта из файла</string>
     <string name="script_invalid">Неправильный скрипт</string>
@@ -763,6 +780,13 @@
     <string name="sync_push_description">Перезапись удалённых данных локальными данными</string>
     <string name="sync_push_confirm">Заменить удалённые данные локальными?</string>
     <string name="sync_pull_description">Перезапись локальных данных удалёнными данными</string>
+    <string name="bookmark_conflict_title">Конфликт закладок</string>
+    <string name="bookmark_conflict_message">Выберите версию данных. Последнее обновление в облаке: %1$s</string>
+    <string name="unknown">Неизвестно</string>
+    <string name="bookmark_conflict_changed">Закладки изменились с момента обнаружения конфликта. Повторите синхронизацию, чтобы просмотреть последние изменения.</string>
+    <string name="bookmark_use_cloud">Облако</string>
+    <string name="bookmark_use_local">Устройство</string>
+    <string name="bookmarks_updated">Закладки обновлены</string>
     <string name="sync_pull_confirm">Заменить локальные данные удалёнными?</string>
     <string name="sync_merge_description">Слияние локальных данных с удалёнными данными</string>
     <string name="mark_as_ad_expand">Развернуть</string>
@@ -874,7 +898,7 @@
     <string name="edit_source_code">Изменить исходный код</string>
     <string name="reset_script_message">Выполнить сброс скрипта?</string>
     <string name="exclude_domain">Исключить %1$s</string>
-    <string name="exclude_domain_from_script_toast">Скрипт %1$s не будет выполняться на %2$s.</string>
+    <string name="exclude_domain_from_script_toast">Скрипт %1$s не будет выполняться на %2$s</string>
     <string name="search_history">История поиска</string>
     <string name="metaso_url">Metaso</string>
     <string name="search_settings">Поиск</string>
@@ -892,6 +916,11 @@
     <string name="disable_webrtc">Отключить WebRTC</string>
     <string name="lock">Заблокировать</string>
     <string name="unlock">Разблокировать</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="one">%1$d выбранный элемент будет удалён</item>
+        <item quantity="few">%1$d выбранных элемента будут удалены</item>
+        <item quantity="many">%1$d выбранных элементов будут удалены</item>
+    </plurals>
     <string name="pip">Картинка в картинке</string>
     <string name="game_mode">Игровой режим</string>
     <string name="game_mode_is_on">Игровой режим включён, для выхода дважды нажмите кнопку \"назад\"</string>
@@ -907,7 +936,7 @@
     <string name="update_pending">Обновление…</string>
     <string name="update_item_successfully">Обновление %1$s выполнено</string>
     <string name="update_item_failed">Обновление %1$s не выполнено</string>
-    <string name="update_scripts_completed">Обновление скриптов завершено.</string>
+    <string name="update_scripts_completed">Обновление скриптов завершено</string>
     <string name="request_item_update">Обновить %1$s?</string>
     <string name="requires">Требования</string>
     <string name="resources">Ресурсы</string>
@@ -1074,6 +1103,7 @@
     <string name="translation_paused">Перевод приостановлен после 5 последовательных ошибок HTTP-запросов. Задача сохранена; нажмите \"Перевод\" для продолжения.</string>
     <string name="open_translation_settings">Открыть настройки перевода</string>
     <string name="translation_settings">Настройки перевода</string>
+    <string name="translation_invalid_response">Неправильный ответ от системы перевода</string>
     <string name="translation_provider_test_idle">Проверить подключение системы перевода</string>
     <string name="translation_provider_test_testing">Проверка подключения системы перевода</string>
     <string name="translation_provider_test_success">Система перевода доступна; нажмите для повторной проверки</string>
@@ -1094,5 +1124,5 @@
     <string name="video_gesture_volume">Регулировка громкости</string>
     <string name="video_gesture_brightness">Регулировка яркости</string>
     <string name="hold_playback_speed">Воспроизведение на повышенной скорости</string>
-    <string name="user_agent_for_site">User agent (%1$s)</string>
+    <string name="user_agent_for_site">UserAgent (%1$s)</string>
 </resources>
