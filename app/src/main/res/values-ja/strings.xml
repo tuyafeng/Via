@@ -4,17 +4,16 @@
     <string name="app_name">Via</string>
     <string name="search_in_via">Viaで検索する</string>
     <string name="paste_and_go">貼り付けて開く</string>
-    <string name="action_new_tab">新しいタブ</string>
-    <string name="action_open_in_new">新しいタブで開く</string>
-    <string name="action_open_in_background">バックグラウンドタブで開く</string>
-    <string name="action_download_image">画像をダウンロード</string>
-    <string name="action_save_img">画像を保存</string>
+    <string name="new_tab">新しいタブ</string>
+    <string name="open_in_new_tab">新しいタブで開く</string>
+    <string name="open_in_background">バックグラウンドタブで開く</string>
+    <string name="download_image">画像をダウンロード</string>
+    <string name="save_image">画像を保存</string>
     <string name="image_saved_to_gallery">画像をギャラリーに保存しました</string>
-    <string name="action_copy">アドレスをコピー</string>
-    <string name="action_copy_text">テキストをコピー</string>
-    <string name="action_copy_link_text">テキストをコピー</string>
+    <string name="copy_link">アドレスをコピー</string>
+    <string name="copy_text">テキストをコピー</string>
+    <string name="copy_link_text">テキストをコピー</string>
     <string name="settings">設定</string>
-    <string name="password">パスワードを保存</string>
     <string name="donate">Via を支援</string>
     <string name="donate_details">私たちは仕事の余暇を利用してViaを開発し、維持し続けています。\nViaはまだ大いに改善の余地があります。Viaには広告がないので、収入もありません。\nもしこのアプリが気に入りましたら、下記の連絡先に寄付してくださいね。\n\nすべての支援金を開発に充てます。\n\nAlipay: 2376688759@qq.com\nPayPal: wiar1824@gmail.com</string>
 
@@ -52,9 +51,9 @@
     <string name="site_conf_enabled">Site configuration (Enabled)</string>
     
     <!-- トップ | Cookie -->  
-    <string name="action_view_cookies">Cookieを見る</string>
-    <string name="title_cookies_for_site">%1$s のCookie</string>
-    <string name="message_no_cookies">Cookieがありません</string>
+    <string name="view_cookies">Cookieを見る</string>
+    <string name="cookies_for_site">%1$s のCookie</string>
+    <string name="no_cookies">Cookieがありません</string>
 
     <!-- トップ | リーダービューモード -->  
     <string name="show_reader">リーダービューモードで見る</string>
@@ -82,42 +81,36 @@
     <string name="synced_">%1$件 同期済み</string>
     <string name="auto_sync">自動同期</string>
     <string name="sync_data">同期したデータ</string>
-    <string name="sync_data_none">なし</string>
-    <string name="sync_data_bookmarks">ブックマーク</string>
-    <string name="sync_data_favorites">スピードダイヤル</string>
-    <string name="sync_data_settings">設定</string>
     <string name="delimiter">, </string>
-    <string name="sync_done">同期完了</string>
+    <string name="sync_completed">同期完了</string>
     <string name="sync_failed">同期失敗</string>
     <string name="sync_manually">手動で同期する</string>
     <string name="sync_push_description">Overwrite remote data with local data</string>
     <string name="sync_push_confirm">Are you sure you want to override remote data with local data?</string>
     <string name="sync_pull_description">Overwrite local data with remote data</string>
     <string name="sync_pull_confirm">Are you sure you want to override local data with remote data?</string>
-    <string name="sync_merge_description">Merge local data with remote data</string>
     <string name="user_syns">ユーザーデータの同期</string>
     <string name="settings_cloud">アカウント</string>
     <string name="user">ログイン及び登録</string>
     <string name="login_username">ユーザー名（登録していない場合は先に登録してください）</string>
     <string name="read_and_agree">%1$s と %2$sを事前に確認してください</string>
     <string name="user_update">サーバーにアップロード</string>
-    <string name="wrong_psw">パスワードが間違っています</string>
+    <string name="wrong_password">パスワードが間違っています</string>
     <string name="sign_up_success">登録しました</string>
-    <string name="code_500">サーバーエラー</string>
-    <string name="syns_success">同期成功</string>
+    <string name="server_error">サーバーエラー</string>
     <string name="upload_success">アップロード成功</string>
     <string name="log_out">ログアウトしますか？</string>
     <string name="cloud_data_server">クラウドデータサーバー</string>
     <string name="chinese_server">中国</string>
     <string name="global_server">グローバル</string>
-    <string name="server_message">このサーバーではデータの同期はされていません。再度ログインする必要があります。</string>
-    <string name="action_new">新規作成</string>
-    <string name="hint_username">ユーザー名</string>
-    <string name="hint_password">パスワード</string>
+    <string name="switch_cloud_server">このサーバーではデータの同期はされていません。再度ログインする必要があります。</string>
+    <string name="new_item">新規作成</string>
+    <string name="username">ユーザー名</string>
+    <string name="password">パスワード</string>
     <string name="delete_account">アカウントを削除する</string>
     <string name="delete_account_request_submitted">アカウント削除のリクエストが送信されました</string>
     <string name="delete_account_hint">サーバからアカウントを削除する</string>
-    <string name="delete_account_message">削除リクエストを送信すると、アカウントはログアウトされて15日間の猶予期間に入ります。その間に再度ログインすると削除リクエストはキャンセルされますが、ログインしない場合は猶予期間後にデータが削除されます。\nリクエストを送信するにはパスワードを入力してください。</string>
+    <string name="delete_account_description">削除リクエストを送信すると、アカウントはログアウトされて15日間の猶予期間に入ります。その間に再度ログインすると削除リクエストはキャンセルされますが、ログインしない場合は猶予期間後にデータが削除されます。\nリクエストを送信するにはパスワードを入力してください。</string>
     <string name="confirm_to_delete">削除の確認</string>
 
     <!-- 設定｜一般｜ユーザーエージェント -->
@@ -138,7 +131,6 @@
     <string name="clear_data">プライベートデータの消去</string>
     <string name="data_cache">キャッシュ</string>
     <string name="data_form_data">フォームへの入力履歴</string>
-    <string name="data_history">履歴</string>
     <string name="data_storage">ストレージ</string>
     <string name="data_cookies">Cookie</string>
     <string name="data_app_cache">アプリのキャッシュデータ</string>
@@ -169,7 +161,7 @@
     <string name="update">アップデート</string>
     <string name="filter_subscriptions">購読フィルターリスト</string>
     <string name="filter_subscriptions_description">登録されているAdblock Plusフィルターのリストです</string>
-    <string name="filter_subscription_exist">このフィルターは既に登録されています</string>
+    <string name="filter_subscription_exists">このフィルターは既に登録されています</string>
     <string name="custom_filters">カスタムフィルター</string>
     <string name="custom_filters_description">マークされた広告を含むフィルター</string>
     <string name="custom_filter">カスタムフィルター</string>
@@ -183,7 +175,6 @@
     <string name="site_conf">サイト別設定</string>
     <string name="all_sites">全てのサイト</string>
     <!-- 設定｜一般｜サイト別設定｜コンテンツ -->
-    <string name="category_content">コンテンツ</string>
     <string name="size">フォントサイズ</string>
     <string name="text_size_site_exception_add">特定のサイトのフォントサイズを設定する</string>
     <string name="category_basics">基本設定</string>
@@ -256,14 +247,14 @@
     <string name="passwords">パスワード</string>
     <string name="sites_that_never_save_passwords">パスワードを保存しないサイト</string>
     <string name="save_password">パスワードを保存</string>
-    <string name="save_password_message">%1$s? にパスワードを保存しますか？</string>
+    <string name="confirm_save_password">%1$s? にパスワードを保存しますか？</string>
     <string name="password_saved">パスワードを保存しました</string>
     <string name="update_password">パスワードを更新</string>
-    <string name="update_password_message">%1$s のパスワードを更新しますか？</string>
+    <string name="confirm_update_password">%1$s のパスワードを更新しますか？</string>
     <string name="password_updated">パスワードを更新しました</string>
     <string name="note">メモ</string>
     <string name="password_exists">パスワードは既に存在します</string>
-    <string name="password_exists_message">%1$s にこのユーザー名とパスワードは保存されています。表示しますか？</string>
+    <string name="confirm_view_saved_password">%1$s にこのユーザー名とパスワードは保存されています。表示しますか？</string>
     <string name="view_password">パスワードを表示</string>
     <string name="unlock_device_to_view_password">パスワードを表示するには端末のロックを解除してください</string>
     <string name="fill_password">パスワードを入力</string>
@@ -277,7 +268,6 @@
     <string name="export_passwords_description">エクスポートしたパスワードデータに関しては、データ漏洩を防ぐために使用後に削除してください</string>
     <string name="unlock_device_to_export_passwords">パスワードをエクスポートするには端末のロックを解除してください</string>
     <string name="never_for_this_site">このサイトでは保存しない</string>
-    <string name="unlock_device_to_export_data">データをエクスポートするには端末のロックを解除してください</string>
     <string name="enter_password">パスワードを入力</string>
     <string name="enter_password_for_exporting_data">ログイン情報をエクスポート中です。暗号化のためのキーを入力してください。暗号化キーは紛失するとインポートができなくなるためご注意ください</string>
     <string name="password_required">暗号化キーが必要です</string>
@@ -285,7 +275,6 @@
     <string name="copy_username">ユーザー名をコピー</string>
     <string name="copy_password">パスワードをコピー</string>
     <string name="unlock_device_to_copy_password">パスワードをコピーするには端末のロックを解除してください</string>
-    <string name="unlock_failed_with_message">%1$s のロック解除に失敗しました</string>
     <string name="no_passwords">パスワードがありません</string>
     
     <!-- 設定｜一般｜ナイトモード -->
@@ -302,7 +291,7 @@
     <string name="custom_reader_css">カスタムCSS設定</string>
     
     <!-- 設定｜一般｜ツールバーの設定 -->
-    <string name="toolbars_settings">ツールバーの設定</string>
+    <string name="toolbar_settings">ツールバーの設定</string>
         <!-- 設定｜一般｜ツールバーの設定｜ナビゲーションバーのレイアウト -->
             <string name="ui_mode">ナビゲーションバーのレイアウト</string>
             <string name="ui_traditional">デフォルト</string>
@@ -310,16 +299,15 @@
             <string name="ui_simple_bottom">下部に配置</string>
             <string name="two_row_toolbar">2段で表示する</string>
         <!-- 設定｜一般｜ツールバーの設定｜ナビゲーションバーの非表示 -->
-            <string name="fullscreen">ナビゲーションバーの非表示</string>
-            <string name="disable">無効</string>
+            <string name="auto_hide_toolbars">ナビゲーションバーの非表示</string>
             <string name="fullscreen_0">常に表示</string>
             <string name="fullscreen_1">スクロール</string>
             <string name="fullscreen_2">タップ</string>
             <string name="enable_tab_bar">タブバーを有効にする</string>
         <!-- 設定｜一般｜ツールバーの設定｜アドレスバーの内容 -->
             <string name="url_box">アドレスバーの内容</string>
-            <string name="hint_title">タイトル</string>
-            <string name="hint_url">アドレス</string>
+            <string name="title">タイトル</string>
+            <string name="url">アドレス</string>
             <string name="url_box_domain">ドメイン</string>
         <!-- 設定｜一般｜ツールバーの設定｜カラーモード -->
             <string name="color_mode">カラーモード</string>
@@ -329,7 +317,7 @@
     <string name="customize_menu">メニューのカスタマイズ</string>
     <string name="hold_and_drag_to_rearrange_items">長押し＆ドラッグで項目の並び替えができます。</string>
     <string name="hold_and_drag_or_tap_to_add_item">長押し＆ドラッグ、またはタップで項目の追加が可能です。</string>
-    <string name="action_reset">リセット</string>
+    <string name="reset">リセット</string>
     
     <!-- 設定｜一般｜コンテキストメニューのカスタマイズ -->
     <string name="customize_context_menu">コンテキストメニューのカスタマイズ</string>
@@ -339,9 +327,9 @@
     
     <!-- 設定｜一般｜ホームページの設定 -->
     <string name="home">ホームページ</string>
-    <string name="action_blank">空白のページ</string>    
-    <string name="action_bookmarks">ブックマーク</string>
-    <string name="action_webpage">特定のページ</string>
+    <string name="blank_page">空白のページ</string>
+    <string name="bookmarks">ブックマーク</string>
+    <string name="webpage">特定のページ</string>
 
     <!-- 設定｜一般｜検索設定 -->
     <string name="search_settings">検索設定</string>
@@ -354,7 +342,6 @@
     <string name="message">メッセージ</string>
     <string name="markdown">Markdown（マークダウン）</string>
     <string name="plain_text">プレーンテキスト</string>
-    <string name="resend">再送信</string>
     <string name="operation_ai_pannel">AIパネルを開く</string>
     <string name="clear_messages">メッセージをクリア</string>
     <string name="confirm_to_clear">メッセージをクリアしてもよろしいですか？</string>
@@ -377,31 +364,30 @@
     <string name="error_http">HTTPエラー: %1$d\n\n%2$s</string>
     <string name="error_unknown">不明なエラー: %1$s</string>
     <string name="validate">検証</string>
-    <string name="validate_success">検証に成功しました</string>
+    <string name="validation_succeeded">検証に成功しました</string>
     <string name="validate_failed">検証に失敗しました</string>
     <string name="open_key_management_page">APIキーの生成と管理ページを開く</string>
     <string name="permission_microphone_description">ウェブサイトでの音声入力または録音に使用されます</string>
     <string name="permission_camera_description">ウェブサイトでの写真撮影またはビデオ録画に使用されます</string>
     <string name="permission_summary">%1$s: %2$s</string>
-    <string name="action_add_favorite">お気に入りに追加</string>
+    <string name="add_favorite">お気に入りに追加</string>
     <string name="favorite_added">お気に入りに追加しました</string>
-    <string name="message_favorite_added">お気に入りに正常に追加されました</string>
     <string name="error_ai_service_provider_invalid">AIサービスプロバイダーが無効です</string>
     
     <!-- 設定｜一般｜検索設定｜検索エンジン -->
-    <string name="search">検索エンジン</string>
+    <string name="search_engine">検索エンジン</string>
     <string name="custom_url">カスタム</string>
-    <string name="baidu_url">百度</string>
-    <string name="google_url">Google</string>
-    <string name="bing_url">Bing</string>
-    <string name="yahoo_url">Yahoo!（英語）</string>
-    <string name="startpage_url">StartPage (Ixquick)</string>
-    <string name="duckduckgo_url">DuckDuckGo</string>
+    <string name="baidu">百度</string>
+    <string name="google">Google</string>
+    <string name="bing">Bing</string>
+    <string name="yahoo">Yahoo!（英語）</string>
+    <string name="startpage">StartPage (Ixquick)</string>
+    <string name="duckduckgo">DuckDuckGo</string>
 
     <!-- 設定｜一般｜検索設定｜検索サジェスト -->    
-    <string name="title_search_suggestions">検索サジェスト</string>
-    <string name="message_search_suggestions">アドレスバーに表示する項目を選択します</string>
-    <string name="title_open_tabs">開いているタブ</string>
+    <string name="search_suggestions">検索サジェスト</string>
+    <string name="search_suggestions_description">アドレスバーに表示する項目を選択します</string>
+    <string name="open_tabs">開いているタブ</string>
 
     <!-- 設定｜一般｜検索設定｜検索ツールバー -->    
     <string name="search_toolbar">検索ツールバー</string>
@@ -450,15 +436,15 @@
     <string name="export_bookmarks">ブックマークをエクスポート</string>
     <string name="export_bookmarks_to">ブックマークの書き出し先: %1$s</string>
     <string name="import_bookmarks">ブックマークをインポート</string>
-    <string name="import_bookmark_error">読み込めませんでした</string>
-    <string name="message_add_bookmark">追加しました</string>
+    <string name="bookmark_import_failed">読み込めませんでした</string>
+    <string name="bookmark_added_successfully">追加しました</string>
     <string name="bookmarks_imported">%1d つのブックマークを読み込みました</string>
     <string name="bookmarks_exported_successfully">ブックマークのエクスポートが完了しました</string>
     
     <!-- 設定｜一般｜設定のインポート -->    
     <string name="import_data">設定のインポート</string>
     <string name="import_data_failed">設定のインポートに失敗しました！</string>
-    <string name="import_data_succeed">設定のインポートに成功しました！</string>
+    <string name="import_data_succeeded">設定のインポートに成功しました！</string>
     
     <!-- 設定｜一般｜設定のエクスポート -->        
     <string name="export_data">設定のエクスポート</string>
@@ -482,12 +468,12 @@
     <string name="height">高さ</string>
     <string name="corner_radius">丸み</string>
     <string name="adaptive">画面に合わせる</string>
-    <string name="action_favorites">スピードダイヤル</string>
+    <string name="favorites">スピードダイヤル</string>
     <string name="stroke_width">枠線の幅</string>
     <string name="stroke_opacity">枠線の不透明度</string>
     <string name="opacity">不透明度</string>
     <string name="clear_website_icon_cache">ウェブサイトのアイコンキャッシュを消去する</string>
-    <string name="clear_website_icon_cache_message">この操作を行うと、ホームページ上のお気に入りのアイコンがすべて消去されますのでご注意ください。各アイコンは、次回、対応するウェブサイトにアクセスしたときにダウンロードされます。</string>
+    <string name="clear_website_icon_cache_description">この操作を行うと、ホームページ上のお気に入りのアイコンがすべて消去されますのでご注意ください。各アイコンは、次回、対応するウェブサイトにアクセスしたときにダウンロードされます。</string>
     <string name="reset_to_default_settings">設定を初期化する</string>
     <string name="search_bar_style">バースタイル</string>
     <string name="search_bar_style_line">線</string>
@@ -505,22 +491,19 @@
 
     <!-- 設定｜カスタマイズ｜ブックマーク -->
     <string name="favorites_icon_style">アイコン</string>
-    <string name="favorites_icon_style_text">テキスト</string>
     <string name="favorites_icon_style_icon_first">サイトアイコン</string>
     <string name="favorites_icon_color">アイコン色</string>
     <string name="favorites_icon_color_colorful">カラー</string>
-    <string name="favorites_icon_color_transparent">透明</string>
     
     <!-- 設定｜カスタマイズ｜高度な設定 -->
     <string name="search_bar_effect">バーのエフェクト</string>
     <string name="search_bar_effect_blur">ぼかし</string>
-    <string name="search_bar_effect_transparent">透明</string>
+    <string name="transparent">透明</string>
     <string name="search_part">サーチボックス</string>
-    <string name="search_part_hide">非表示</string>
-    <string name="search_part_show">表示</string>
+    <string name="hide">非表示</string>
+    <string name="show">表示</string>
     <string name="custom_css_special">カスタムCSSを追加</string>
     <string name="favorites_clear_icons">アイコンをリセット</string>
-    <string name="customization_reset">リセット</string>
 
     <!-- 設定｜プライバシー -->
     <string name="settings_privacy">プライバシー</string>    
@@ -536,16 +519,14 @@
     <!-- 設定｜高度な設定 -->
     <string name="settings_advanced">高度な設定</string>
     <string name="show_sniffer_btn_automatically">スニファーボタンを自動的に表示する</string>
-    <string name="block_popup">ポップアップ表示をブロック</string>
-    <string name="java">JavaScript を有効</string>
     <string name="web_page_debug">ウェブページのデバッグを有効にする</string>
     <string name="web_page_debug_info">開発者オプションにてUSBデバッグを有効にした状態でPCに接続し、PCのChromeで\"chrome://inspect\"を開いてください。</string>
     <string name="disable_custom_tabs">カスタムタブを無効にする</string>
     <string name="disable_custom_tabs_description">他のアプリからカスタムタブを開いた時、リダイレクトページをスキップします</string>
-    <string name="title_ignore_ssl_warnings">SSL証明書の警告を無視します</string>
-    <string name="title_ignore_ssl_warnings_description">SSL証明書の警告を無視すると、ウェブサイトへの接続が安全でなくなる可能性があるので注意してください。</string>
-    <string name="message_ignore_ssl_warnings">SSL証明書は、ブラウザとウェブサーバ間の通信を暗号化するために使用される電子証明書です。警告を無視するとパスワードなどを盗まれる可能性があるほか、詐欺サイトやなりすましなどの被害にあう可能性があります。</string>
-    <string name="title_ignore_ssl_warnings_confirmation">SSL証明書の警告を無視することによるリスクを理解しました。</string>
+    <string name="ignore_ssl_warnings">SSL証明書の警告を無視します</string>
+    <string name="ignore_ssl_warnings_description">SSL証明書の警告を無視すると、ウェブサイトへの接続が安全でなくなる可能性があるので注意してください。</string>
+    <string name="risks_of_ignoring_ssl_warnings">SSL証明書は、ブラウザとウェブサーバ間の通信を暗号化するために使用される電子証明書です。警告を無視するとパスワードなどを盗まれる可能性があるほか、詐欺サイトやなりすましなどの被害にあう可能性があります。</string>
+    <string name="ignore_ssl_warnings_confirmation">SSL証明書の警告を無視することによるリスクを理解しました。</string>
     
     <!-- 設定｜スクリプト -->
     <string name="settings_script">スクリプト</string>
@@ -554,7 +535,7 @@
     <string name="import_script_from_file">ファイルからスクリプトをインポートする</string>
     <string name="script_invalid">スクリプトが無効です</string>
     <string name="script_code">コード (JavaScript)</string>
-    <string name="action_save">保存</string>
+    <string name="save">保存</string>
     
     <!-- 設定｜Via について -->
     <string name="settings_about">Via について</string>
@@ -570,7 +551,7 @@
     <string name="open_source_licenses">オープンソースライセンス</string>
 
     <!-- ブックマーク -->
-    <string name="action_add_bookmark">ブックマークに追加</string>
+    <string name="add_bookmark">ブックマークに追加</string>
     <string name="bookmark_added">ブックマーク追加済み</string>
     <string name="root_folder">ルートフォルダー</string>
     <string name="sort_order">並び替え</string>
@@ -585,12 +566,12 @@
     <string name="sort">並び替え</string>
     <string name="done">完了</string>
     <string name="more">その他</string>
-    <string name="action_manage_favorites">スピードダイヤル マネージャー</string>
-    <string name="delete_item_message">%1$s を削除します。</string>
+    <string name="manage_favorites">スピードダイヤル マネージャー</string>
+    <string name="delete_item">%1$s を削除します。</string>
     <string name="item_has_been_deleted">\"%1$s\" は削除されました</string>
     <string name="undo">元に戻す</string>
-    <string name="added_favorite_hint">スピードダイヤルに追加しました。</string>
-    <string name="title_edit_favorite">スピードダイヤルを編集</string>
+    <string name="added_to_favorites">スピードダイヤルに追加しました。</string>
+    <string name="edit_favorite">スピードダイヤルを編集</string>
     <string name="add_shortcut">ショートカットを追加</string>
     <string name="delete_hint">削除(%1$d)</string>
 
@@ -609,27 +590,26 @@
     <string name="export">エクスポート</string>
     
     <!-- ダウンロード --> 
-    <string name="action_re_download">再度ダウンロード</string>
-    <string name="action_copy_download_link">アドレスをコピー</string>
+    <string name="re_download">再度ダウンロード</string>
+    <string name="copy_download_link">アドレスをコピー</string>
     <string name="download_failed">ダウンロードに失敗しました</string>
-    <string name="view_downloads">開く</string>
-    <string name="message_delete_downloading_task">ファイルも含めて削除されます。復元は出来ないので注意してください。</string>
-    <string name="message_delete_downloaded_task">このアイテムを削除しますか？</string>
+    <string name="view">開く</string>
+    <string name="confirm_delete_downloading_task">ファイルも含めて削除されます。復元は出来ないので注意してください。</string>
+    <string name="confirm_delete_downloaded_task">このアイテムを削除しますか？</string>
     <string name="select_all">すべて選択</string>
-    <string name="message_delete_downloaded_file">ダウンロードしたファイルも削除する</string>
+    <string name="delete_downloaded_file">ダウンロードしたファイルも削除する</string>
     <string name="file_name">ファイル名</string>
-    <string name="action_download_file">ダウンロード</string>
+    <string name="download_file">ダウンロード</string>
     <string name="rename">リネーム</string>
-    <string name="message_re_download">ダウンロード済みの %1$s を削除して再ダウンロードしますか？</string>
+    <string name="re_download_description">ダウンロード済みの %1$s を削除して再ダウンロードしますか？</string>
     <string name="app_downloading_files">Viaがファイルをダウンロード中です</string>
     <string name="app_downloading_files_subtitle">タップしてダウンロードを表示</string>
     <string name="download_status_waiting_for_network">ネットワークの待機中です</string>
     <string name="download_status_paused">一時停止中</string>
-    <string name="download_failed_with_message">%1$s によりダウンロードが失敗しました</string>
+    <string name="download_failed_with_reason">%1$s によりダウンロードが失敗しました</string>
     <string name="download_filter_all">全て</string>
     <string name="download_filter_others">その他</string>
     <string name="download_filter_documents">ドキュメント</string>
-    <string name="download_filter_images">画像</string>
     <string name="download_filter_video">動画</string>
     <string name="download_filter_apk">APK</string>
     <string name="download_filter_audio">音声</string>
@@ -639,71 +619,66 @@
     <string name="file_download_failed">%1$s のダウンロードが失敗しました</string>
 
     <!-- ポップアップ -->     
-    <string name="allow_website_to_open_app_message">ウェブサイトを %1$s で開きますか？</string>
+    <string name="confirm_allow_website_to_open_app">ウェブサイトを %1$s で開きますか？</string>
     <string name="no_resource">このページにはメディアがありません。</string>
     <string name="resource_sniffer_hint">\nPS: 見つからない場合は、動画や音声を再生してみてください。</string>
     <string name="no_network_log">このページにはネットワークログはありません。</string>
-    <string name="block_popup_message">ポップアップをブロックしました</string>
+    <string name="popup_blocked">ポップアップをブロックしました</string>
     <string name="allow_popup">今回のみ許可</string>
-    <string name="dialog_download">ダウンロードしますか？</string>
-    <string name="title_warning">警告</string>
-    <string name="title_form_resubmission">フォームの再送</string>
-    <string name="message_form_resubmission">再送信しますか？</string>
-    <string name="message_location">\n位置情報へのアクセスを許可しますか？</string>
-    <string name="action_allow">はい</string>
-    <string name="action_dont_allow">いいえ</string>
+    <string name="confirm_download_file">ダウンロードしますか？</string>
+    <string name="warning">警告</string>
+    <string name="form_resubmission">フォームの再送</string>
+    <string name="confirm_form_resubmission">再送信しますか？</string>
+    <string name="refuse">いいえ</string>
     <string name="bookmarks_data_to_long">ブックマークデータのサイズが大きすぎるため、アップロードできません。その他のデータはアップロードされます。続けますか？</string>
     <string name="restore_tabs_hint_settings">シークレットモードになったため、タブは復元されません。</string>
     <string name="incognito_on">シークレットモードを使用中です</string>
     <string name="incognito_off">シークレットモードを解除しました</string>
-    <string name="title_close_all_tabs">すべてのタブを閉じる</string>
-    <string name="message_close_all_tabs_before_disabling_incognito_mode">シークレットモードを解除する際に、すべてのタブを閉じますか？</string>
-    <string name="action_close">閉じる</string>
-    <string name="action_keep">保持する</string>
+    <string name="confirm_close_all_tabs_before_disabling_incognito_mode">シークレットモードを解除する際に、すべてのタブを閉じますか？</string>
+    <string name="close">閉じる</string>
+    <string name="keep">保持する</string>
     
     <!-- メニュー -->
-    <string name="action_incognito">シークレットモード</string>
+    <string name="incognito">シークレットモード</string>
     <string name="exit_message_if_incognito_mode_is_on">開いているタブは全て閉じられます。復元できませんがよろしいですか？</string>
     <string name="exit">終了</string>
     <string name="dont_remind_me_again">再度表示しない</string>
-    <string name="action_find">ページ内検索</string>
-    <string name="action_translate">翻訳</string>
+    <string name="find_in_page">ページ内検索</string>
+    <string name="translate">翻訳</string>
     <string name="network_log">ネットワークログ</string>
     <string name="resource_sniffer">メディア検知</string>
-    <string name="action_pcview">デスクトップモード</string>
-    <string name="action_source">ソース表示</string>
-    <string name="action_share">共有</string>
+    <string name="desktop_site">デスクトップモード</string>
+    <string name="view_source">ソース表示</string>
+    <string name="share">共有</string>
     <string name="open_app_failed">リンクを開くためのアプリが見つかりません</string>
-    <string name="action_history">履歴</string>
-    <string name="action_night">ナイトモード</string>
+    <string name="history">履歴</string>
+    <string name="night_mode">ナイトモード</string>
     <string name="image_auto">Wi-Fi接続時のみ</string>
     <string name="image_off">画像を非表示</string>
     <string name="image_on">画像を表示</string>
-    <string name="action_tools">ツール</string>
-    <string name="action_fullscreen">全画面表示</string>
-    <string name="action_add_to_homepage">ショートカットを追加</string>
+    <string name="tools">ツール</string>
+    <string name="full_screen">全画面表示</string>
+    <string name="add_to_homepage">ショートカットを追加</string>
     <string name="read_aloud">テキストの読み上げ</string>
     <string name="print_or_pdf">印刷/PDF</string>
     
     <!-- ツール｜ネットワークログ -->
     <string name="log_page_hint">アドレスもしくはドメインをコピーし %1$s に貼り付けて広告ブロックリストを作成できます。</string>
-    <string name="action_block_domain">ドメインをブロック</string>
-    <string name="action_unblock_domain">ドメインのブロックを解除</string>
-    <string name="action_block_url">リンクをブロック</string>
-    <string name="action_unblock_url">リンクのブロックを解除</string>
-    <string name="block_hint">ブロック済み: %1$s\n再読み込みして有効化します。</string>
-    <string name="unblock_hint">ブロック解除済み: %1$s\n再読み込みして有効化します。</string>
+    <string name="block_domain">ドメインをブロック</string>
+    <string name="unblock_domain">ドメインのブロックを解除</string>
+    <string name="block_url">リンクをブロック</string>
+    <string name="unblock_url">リンクのブロックを解除</string>
+    <string name="rule_blocked">ブロック済み: %1$s\n再読み込みして有効化します。</string>
+    <string name="rule_unblocked">ブロック解除済み: %1$s\n再読み込みして有効化します。</string>
 
     <!-- 設定｜タブ設定 -->
     <string name="tabs">タブ</string>
-    <string name="tab_settings">タブ設定</string>
     <string name="show_toast_to_undo_closing_tab">タブを閉じたときに取り消すポップアップを表示する</string>
     <string name="show_toast_to_undo_closing_tab_description">シークレットモード時には表示されません</string>
-    <string name="tab_is_closed">タブを閉じました</string>
-    <string name="action_close_all_tabs">全てのタブを閉じる</string>
-    <string name="action_close_other_tabs">他のタブを閉じる</string>
-    <string name="action_close_tabs_to_the_bottom">下のタブを閉じる</string>
-    <string name="action_close_tabs_to_the_top">上のタブを閉じる</string>
+    <string name="close_all_tabs">全てのタブを閉じる</string>
+    <string name="close_other_tabs">他のタブを閉じる</string>
+    <string name="close_tabs_to_the_bottom">下のタブを閉じる</string>
+    <string name="close_tabs_to_the_top">上のタブを閉じる</string>
     <string name="duplicate_tab">タブを複製する</string>
     <string name="operation_lasttab">前のタブ</string>
     <string name="operation_nexttab">次のタブ</string>
@@ -716,27 +691,27 @@
 
     <string name="is_on">%s を有効化しました</string>
     <string name="is_off">%s を無効化しました</string>
-    <string name="is_set">%s をセットしました</string>
     <string name="is_required">%s が必要です</string>
     <string name="search_hint">検索</string>
-    <string name="action_delete">削除</string>
-    <string name="action_delete_all">全て削除</string>
-    <string name="title_custom_homepage">ページを設定</string>
-    <string name="hint_folder">フォルダー</string>
-    <string name="title_edit_bookmark">編集</string>
-    <string name="action_edit">編集</string>
+    <string name="search">検索</string>
+    <string name="delete">削除</string>
+    <string name="clear">全て削除</string>
+    <string name="custom_homepage">ページを設定</string>
+    <string name="folder">フォルダー</string>
+    <string name="edit_bookmark">編集</string>
+    <string name="edit">編集</string>
     <string name="download_pending">ダウンロード中…</string>
     <string name="cannot_download">\"http\"または\"https\"を使用したサイトからのみファイルをダウンロードできます。</string>
-    <string name="title_sign_in">サインイン</string>
+    <string name="sign_in">サインイン</string>
     <string name="untitled">空白のページ</string>
-    <string name="title_file_chooser">ファイルを開く</string>
-    <string name="message_exit">もう一度押すとアプリを終了します</string>
-    <string name="dialog_message">メッセージ</string>
+    <string name="file_chooser">ファイルを開く</string>
+    <string name="press_again_to_exit">もう一度押すとアプリを終了します</string>
+    <string name="notice">メッセージ</string>
     <string name="wait_a_moment">しばらくお待ちください&#8230;</string>
-    <string name="toast_operation_failed">失敗しました</string>
-    <string name="toast_clear_defaults">設定を消去してください</string>
-    <string name="toast_copy_url_successful">アドレスをコピーしました</string>
-    <string name="toast_copy_text_successful">テキストをコピーしました</string>
+    <string name="operation_failed">失敗しました</string>
+    <string name="clear_defaults">設定を消去してください</string>
+    <string name="copy_url_successful">アドレスをコピーしました</string>
+    <string name="copy_text_successful">テキストをコピーしました</string>
     <string name="operation_none">アクションなし</string>
     <string name="operation_reload">再読み込み</string>
     <string name="add_to_home_screen">ホーム画面に追加</string>
@@ -747,23 +722,21 @@
     <string name="operation_openhistory">履歴</string>
     <string name="operation_closetab">タブを閉じる</string>
     <string name="operation_goback">前に戻る</string>
+    <string name="go_back">前に戻る</string>
     <string name="operation_goforward">次に進む</string>
-    <string name="desc_suggestion">提案</string>
-    <string name="desc_home">ホーム</string>
-    <string name="desc_menu">メニュー</string>
-    <string name="title_edit_folder">フォルダーを編集</string>
+    <string name="suggestion">提案</string>
+    <string name="home_button">ホーム</string>
+    <string name="menu">メニュー</string>
+    <string name="edit_folder">フォルダーを編集</string>
     <string name="msg_intent">外部アプリの起動をしますか？</string>
-    <string name="action_mark">広告をマーク</string>
-    <string name="dialog_confirm_mark">要素をブロックしますか？</string>
-    <string name="dialog_sure">よろしいですか？</string>
-    <string name="toast_operation_done">完了しました</string>
-    <string name="crash_info">エラーが発生しました :(</string>
+    <string name="mark_as_ad">広告をマーク</string>
+    <string name="confirm_mark_as_ad">要素をブロックしますか？</string>
+    <string name="confirm_proceed">よろしいですか？</string>
     <string name="crash_restart">再起動</string>
     <string name="crash_close">終了</string>
-    <string name="upload_completed">報告成功 :)</string>
     <string name="open_with">開く</string>
     <string name="game_mode">ゲームモード</string>
-    <string name="game_mode_is_on">ゲームモードが有効になっています。終了するには「戻る」を2回タップしてください</string>
+    <string name="game_mode_on">ゲームモードが有効になっています。終了するには「戻る」を2回タップしてください</string>
     <string name="game_mode_exit">もう一度タップするとゲームモードを終了します</string>
     <string name="report_abuse">問題を報告</string>
     <string name="reason_distracting_content">気を散らすコンテンツが多すぎる</string>
@@ -772,20 +745,19 @@
     <string name="remarks_optional">備考（オプション）</string>
     <string name="report_submitted">問題の報告が完了しました</string>
     <string name="download_completed">ダウンロード完了</string>
-    <string name="toast_fullscreen_off">全画面解除</string>
-    <string name="action_view_image">画像を開く</string>
-    <string name="action_save_web_page">ページを保存</string>
+    <string name="fullscreen_off">全画面解除</string>
+    <string name="view_image">画像を開く</string>
+    <string name="save_web_page">ページを保存</string>
     <string name="save_as_pdf">PDFで保存する</string>
-    <string name="action_saved_pages">保存済みページ</string>
+    <string name="saved_pages">保存済みページ</string>
     <string name="saved_page_successfully">保存しました</string>
-    <string name="deleted_failed">削除できませんでした。ダウンロードファイルのパス: </string>
     <string name="empty_hint">表示できる項目はありません</string>
     <string name="conn_timeout">接続がタイムアウトしました</string>
     <string name="already_default">デフォルトのブラウザに設定されています</string>
     <string name="set_to_default">設定を適用するには Via で %1$s を開いてください</string>
     <string name="sync_prompt">ブックマークと設定を上書きしますか？</string>
     <string name="upload_prompt">ブックマークと設定をアップロードしますか？</string>
-    <string name="sougou_url">sougou</string>
+    <string name="sougou">sougou</string>
     <string name="restore_tabs_hint">前回閉じたタブを開きますか？</string>
     <string name="check_permission">%1$s — 権限へのアクセス許可が必要です。</string>
     <string name="set_it_as_homepage">ホームページに設定しますか？</string>
@@ -795,34 +767,34 @@
     <string name="crash_hint">申し訳ございません、Viaがクラッシュしました。</string>
     <string name="confirm_to_leave">終了を確認</string>
     <string name="missing_webview">WebViewが正常にインストールしていません。インストールしますか？</string>
-    <string name="action_pic_mode">画像のみ表示</string>
+    <string name="picture_mode">画像のみ表示</string>
     <string name="share_image">画像を共有</string>
     <string name="find_pre">前へ</string>
     <string name="find_next">次へ</string>
-    <string name="action_modify">編集</string>
+    <string name="modify">編集</string>
     <string name="no_bookmark">ブックマークはありません</string>
     <string name="settings_general">一般</string>
     <string name="adblock_info">%1$d件の広告がブロックされ、%2$s節約しました</string>
-    <string name="cannot_work">「http(s)」で始まるURLのみで動作します。</string>
+    <string name="requires_http_or_https">「http(s)」で始まるURLのみで動作します。</string>
     <string name="search_by_image">画像で検索</string>
     <string name="res_log_hint">アイテムを表示するにはタップ、ダウンロードするには長押ししてください。</string>
-    <string name="action_downloads">ダウンロード</string>
-    <string name="empty_username_info">ユーザー名を入力してください。</string>
-    <string name="empty_password_info">パスワードを入力してください。</string>
+    <string name="downloads">ダウンロード</string>
     <string name="file_size">ファイルサイズ: %1$s</string>
-    <string name="action_preview">プレビュー</string>
-    <string name="action_page_info">ページ情報</string>
+    <string name="preview">プレビュー</string>
+    <string name="page_info">ページ情報</string>
     <string name="page_info_title">タイトル:</string>
     <string name="page_info_url">現在のページのURL:</string>
     <string name="page_info_link">リンク先のURL:</string>
-    <string name="no_network">ネットワーク接続がありません</string>
-    <string name="title_app_chooser">アプリ選択</string>
+    <string name="app_chooser">アプリ選択</string>
     <string name="force_enable_zoom">強制的にズームを有効にする</string>
-    <string name="set_ua_as">ユーザーエージェントは %1$s に設定されました</string>
-    <string name="action_play_with">&#8230;で再生する</string>
+    <string name="play_with">&#8230;で再生する</string>
     <string name="open_file_failed">このファイルを開くためのアプリがありません</string>
     <string name="file_does_not_exist">ファイルがありません</string>
-    <string name="dialog_message_from">%1$sからのメッセージ</string>
+    <string name="message_from">%1$sからのメッセージ</string>
     <string name="url_is_invalid">URLが無効です</string>
     <string name="require_javascript_enabled">JavaScriptが有効になってないと有効になりません。</string>
+    <string name="ok">OK</string>
+    <string name="cancel">キャンセル</string>
+    <string name="copy">コピー</string>
+    <string name="paste">貼り付け</string>
 </resources>
