@@ -9,6 +9,7 @@
     <string name="action_bookmarks">Záložky</string>
     <string name="action_add_bookmark">Přidat záložku</string>
     <string name="action_night">Noční režim</string>
+    <string name="action_day">Denní režim</string>
     <string name="action_copy">Kopírovat odkaz</string>
     <string name="action_block_domain">Blokovat doménu</string>
     <string name="action_unblock_domain">Odblokovat doménu</string>
@@ -53,6 +54,7 @@
     <string name="title_edit_bookmark">Upravit záložku</string>
     <string name="action_edit">Upravit</string>
     <string name="action_incognito">Anonymní režim</string>
+    <string name="action_exit_incognito">Ukončit anonymní režim</string>
     <string name="action_find">Hledat na stránce</string>
     <string name="download_pending">Spouští se stahování…</string>
     <string name="cannot_download">Stahovat lze pouze z adres typu "http" nebo "https".</string>
@@ -69,6 +71,7 @@
     <string name="google_url">Google</string>
     <string name="sougou_url">Sogou</string>
     <string name="block_ads">Blokování reklam</string>
+    <string name="action_disable_adblock">Vypnout blokování</string>
     <string name="title_form_resubmission">Opětovné odeslání formuláře</string>
     <string name="message_form_resubmission">Chcete data formuláře odeslat znovu?</string>
     <string name="message_location">\nžádá o přístup k vaší poloze</string>
@@ -120,6 +123,7 @@
     <string name="url_box">Zobrazení v adresním řádku</string>
     <string name="url_box_domain">Pouze doména</string>
     <string name="action_pcview">Verze pro počítač</string>
+    <string name="action_mobile_site">Verze pro mobil</string>
     <string name="action_source">Zobrazit zdrojový kód</string>
     <string name="action_translate">Přeložit</string>
     <string name="title_edit_folder">Upravit složku</string>
@@ -177,7 +181,10 @@
     <string name="sync_prompt">Vaše aktuální místní záložky a nastavení budou přepsány. Pokračovat?</string>
     <string name="upload_prompt">Vaše aktuální místní záložky a nastavení budou nahrány na server. Pokračovat?</string>
     <string name="none">Žádné</string>
-    <string name="check_permission">%1$s — Přístup byl odepřen. Chcete jej nyní povolit v nastavení?</string>
+    <string name="check_permission">Vyžadováno oprávnění: %1$s. Otevřít nastavení?</string>
+    <string name="permission_storage">Úložiště</string>
+    <string name="permission_local_network">Místní síť</string>
+    <string name="permission_camera_and_microphone">Fotoaparát a mikrofon</string>
     <string name="restore_tabs_hint">Chcete obnovit neuzavřené karty z minulé relace?</string>
     <string name="restore_tabs">Obnovit karty při spuštění</string>
     <string name="log_page_hint">Seznam blokovaných položek je v %1$s.\nMůžete seznam upravit, nebo dlouhým stisknutím následující položky zapnout/vypnout její blokování.</string>
@@ -202,6 +209,7 @@
     <string name="action_open_in_background">Otevřít na pozadí</string>
     <string name="cannot_work">Funguje pouze na adresách typu "http" nebo "https".</string>
     <string name="action_fullscreen">Celá obrazovka</string>
+    <string name="action_exit_fullscreen">Ukončit celou obrazovku</string>
     <string name="settings_general">Obecné</string>
     <string name="no_bookmark">Žádné záložky</string>
     <string name="import_or_export_bookmarks">Importovat / exportovat záložky</string>
@@ -345,6 +353,9 @@
     <string name="done">Hotovo</string>
     <string name="root_folder">Výchozí složka</string>
     <string name="delete_item_message">Tím se odstraní %1$s.</string>
+    <string name="clear_debug_logs_message">Tímto vymažete protokoly ladění.</string>
+    <string name="password_delete_confirmation">Tímto odstraníte uložené heslo pro %2$s na %1$s.</string>
+    <string name="no_username">Bez uživatelského jména</string>
     <string name="item_has_been_deleted">Položka "%1$s" byla smazána</string>
     <string name="undo">Vrátit zpět</string>
     <string name="can_not_sort_list_when_sorting_alphabetically">Při abecedním řazení nelze seznam ručně uspořádat</string>
@@ -367,6 +378,8 @@
     <string name="clear_website_icon_cache_message">Tímto krokem vymažete všechny ikony oblíbených na domovské stránce. Každá ikona se znovu stáhne při příští návštěvě webu.</string>
     <string name="desc_favorite_icon">Ikona oblíbené položky</string>
     <string name="action_save">Uložit</string>
+    <string name="reset_menu_message">Tímto obnovíte výchozí nabídku.</string>
+    <string name="reset_context_menu_message">Tímto obnovíte výchozí kontextovou nabídku.</string>
     <string name="reset_to_default_settings">Obnovit výchozí nastavení</string>
     <string name="action_manage_favorites">Správce oblíbených</string>
     <string name="check_for_updates">Zkontrolovat aktualizace</string>
@@ -423,6 +436,7 @@
     <string name="today_and_yesterday">Dnes a včera</string>
     <string name="last_seven_days">Posledních 7 dní</string>
     <string name="all_time">Celá historie</string>
+    <string name="history_delete_confirmation">Tímto vymažete historii prohlížení pro %1$s.</string>
     <string name="save_as_pdf">Uložit jako PDF</string>
     <string name="export">Exportovat</string>
     <string name="export_successfully">Export byl úspěšný</string>
@@ -712,6 +726,9 @@
     <string name="load_skin">Načíst motiv</string>
     <string name="load_skin_failed">Načtení motivu se nezdařilo</string>
     <string name="skin_changed">Motiv byl změněn</string>
+    <string name="skin_icons">Ikony motivu</string>
+    <string name="skin_icon_ui">Ikony rozhraní</string>
+    <string name="skin_icon_menu">Ikony nabídky</string>
     <string name="import_script_from_url">Importovat skript z adresy URL</string>
     <string name="import_script_from_file">Importovat skript ze souboru</string>
     <string name="script_invalid">Neplatný skript</string>
@@ -758,6 +775,13 @@
     <string name="sync_push_description">Přepsat vzdálená data místními daty</string>
     <string name="sync_push_confirm">Opravdu chcete přepsat data na serveru místními daty?</string>
     <string name="sync_pull_description">Přepsat místní data daty ze serveru</string>
+    <string name="bookmark_conflict_title">Konflikt záložek</string>
+    <string name="bookmark_conflict_message">Zvolte verzi dat. Poslední aktualizace v cloudu: %1$s.</string>
+    <string name="unknown">Neznámé</string>
+    <string name="bookmark_conflict_changed">Záložky se od zjištění tohoto konfliktu změnily. Synchronizujte znovu a zkontrolujte nejnovější změny.</string>
+    <string name="bookmark_use_cloud">Cloud</string>
+    <string name="bookmark_use_local">Místní</string>
+    <string name="bookmarks_updated">Záložky aktualizovány</string>
     <string name="sync_pull_confirm">Opravdu chcete přepsat místní data daty ze serveru?</string>
     <string name="sync_merge_description">Sloučit místní data se vzdálenými daty</string>
     <string name="mark_as_ad_expand">Rozšířit</string>
@@ -887,6 +911,11 @@
     <string name="disable_webrtc">Vypnout WebRTC</string>
     <string name="lock">Zamknout</string>
     <string name="unlock">Odemknout</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="one">Bude smazána %1$d vybraná položka.</item>
+        <item quantity="few">Budou smazány %1$d vybrané položky.</item>
+        <item quantity="other">Bude smazáno %1$d vybraných položek.</item>
+    </plurals>
     <string name="pip">Obraz v obraze</string>
     <string name="game_mode">Herní režim</string>
     <string name="game_mode_is_on">Herní režim je aktivní. Pro ukončení stiskněte tlačítko Zpět dvakrát</string>
@@ -1069,6 +1098,7 @@
     <string name="translation_paused">Překlad byl pozastaven po 5 po sobě jdoucích selháních požadavků HTTP. Úlohy byly zachovány; klikněte na „Přeložit“ pro pokračování.</string>
     <string name="open_translation_settings">Otevřít nastavení překladu</string>
     <string name="translation_settings">Nastavení překladu</string>
+    <string name="translation_invalid_response">Neplatná odpověď od poskytovatele překladu</string>
     <string name="translation_provider_test_idle">Otestovat dostupnost překladače</string>
     <string name="translation_provider_test_testing">Testování dostupnosti překladače…</string>
     <string name="translation_provider_test_success">Překladač je dostupný; klepnutím otestujete znovu</string>
