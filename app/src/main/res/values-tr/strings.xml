@@ -9,6 +9,7 @@
     <string name="bookmarks">Yer işaretleri</string>
     <string name="add_bookmark">Yer işareti ekle</string>
     <string name="night_mode">Gece modu</string>
+    <string name="day_mode">Gündüz modu</string>
     <string name="copy_link">Bağlantıyı kopyala</string>
     <string name="block_domain">Alan adını engelle</string>
     <string name="unblock_domain">Alan adı engelini kaldır</string>
@@ -49,6 +50,7 @@
     <string name="edit_bookmark">Yer işaretini düzenle</string>
     <string name="edit">Düzenle</string>
     <string name="incognito">Gizli mod</string>
+    <string name="exit_incognito">Gizli moddan çık</string>
     <string name="find_in_page">Sayfada bul</string>
     <string name="download_pending">İndirme başlıyor\u2026</string>
     <string name="cannot_download">Yalnızca \"http\" veya \"https\" URL\'lerinden indirilebilir.</string>
@@ -65,6 +67,7 @@
     <string name="google">Google</string>
     <string name="sougou">Sogou</string>
     <string name="block_ads">Reklam engelleme</string>
+    <string name="disable_adblock">Engellemeyi kapat</string>
     <string name="form_resubmission">Formu yeniden gönder</string>
     <string name="confirm_form_resubmission">Veriler yeniden gönderilsin mi?</string>
     <string name="refuse">Reddet</string>
@@ -113,6 +116,7 @@
     <string name="url_box">URL alanı içeriği</string>
     <string name="url_box_domain">Alan adı</string>
     <string name="desktop_site">Masaüstü sitesi</string>
+    <string name="mobile_site">Mobil site</string>
     <string name="view_source">Kaynağı görüntüle</string>
     <string name="translate">Çevir</string>
     <string name="edit_folder">Klasörü düzenle</string>
@@ -165,6 +169,9 @@
     <string name="upload_prompt">Mevcut yerel yer işaretleriniz ve ayarlarınız yüklenecek. Devam edilsin mi?</string>
     <string name="none">Yok</string>
     <string name="check_permission">%1$s izni gerekiyor. Ayarlar açılsın mı?</string>
+    <string name="permission_storage">Depolama</string>
+    <string name="permission_local_network">Yerel ağ</string>
+    <string name="permission_camera_and_microphone">Kamera ve mikrofon</string>
     <string name="restore_tabs_hint">Son oturumdaki kapatılmamış sekmeler geri yüklensin mi?</string>
     <string name="restore_tabs">Başlangıçta sekmeleri geri yükle</string>
     <string name="log_page_hint">Engellenenler listesi %1$s içinde.\nListeyi düzenleyebilir veya engeli açıp kapatmak için aşağıdaki öğeye uzun basabilirsiniz.</string>
@@ -189,6 +196,7 @@
     <string name="open_in_background">Arka planda aç</string>
     <string name="requires_http_or_https">Yalnızca \"http\" veya \"https\" URL\'leriyle çalışır.</string>
     <string name="full_screen">Tam ekran</string>
+    <string name="exit_fullscreen">Tam ekrandan çık</string>
     <string name="settings_general">Genel</string>
     <string name="no_bookmark">Yer işareti yok</string>
     <string name="import_or_export_bookmarks">Yer işaretlerini içe/dışa aktar</string>
@@ -335,6 +343,9 @@
     <string name="done">Tamam</string>
     <string name="root_folder">Kök klasör</string>
     <string name="delete_item">%1$s silinecek.</string>
+    <string name="clear_debug_logs">Hata ayıklama günlükleri temizlenecek.</string>
+    <string name="password_will_be_deleted">%1$s üzerindeki %2$s için kayıtlı şifre silinecek.</string>
+    <string name="no_username">Kullanıcı adı yok</string>
     <string name="item_has_been_deleted">\"%1$s\" silindi</string>
     <string name="undo">Geri al</string>
     <string name="opened_in_background">Yeni sekme arka planda açıldı</string>
@@ -356,6 +367,8 @@
     <string name="clear_website_icon_cache_description">Ana sayfadaki tüm favori simgeleri temizler. Her simge ilgili siteyi bir sonraki ziyaretinizde yeniden indirilir.</string>
     <string name="favorite_icon">Favori simgesi</string>
     <string name="save">Kaydet</string>
+    <string name="reset_menu">Varsayılan menü geri yüklenecek.</string>
+    <string name="reset_context_menu">Varsayılan bağlam menüsü geri yüklenecek.</string>
     <string name="reset_to_default_settings">Varsayılan ayarlara sıfırla</string>
     <string name="manage_favorites">Favori yöneticisi</string>
     <string name="check_for_updates">Güncellemeleri denetle</string>
@@ -414,6 +427,7 @@
     <string name="today_and_yesterday">Bugün ve dün</string>
     <string name="last_seven_days">Son 7 gün</string>
     <string name="all_time">Tüm zamanlar</string>
+    <string name="history_will_be_cleared">%1$s için tarama geçmişi temizlenecek.</string>
     <string name="save_as_pdf">PDF olarak kaydet</string>
     <string name="export">Dışa aktar</string>
     <string name="export_successfully">Dışa aktarıldı</string>
@@ -459,6 +473,7 @@
     <string name="wechat_official_account">WeChat resmi hesabı</string>
     <string name="notification_channel_downloads">İndirme içerikleri</string>
     <string name="notification_channel_foreground">Ön plan bildirimi</string>
+    <string name="middle_dot_separator" translatable="false">" · "</string>
     <string name="download_progress">%1$s/%2$s</string>
     <string name="download_progress_indeterminate">%1$s</string>
     <string name="download_status_paused">Duraklatıldı</string>
@@ -683,6 +698,9 @@
     <string name="load_skin">Tema yükle</string>
     <string name="load_skin_failed">Tema yüklenemedi</string>
     <string name="skin_changed">Tema değiştirildi</string>
+    <string name="skin_icons">Tema simgeleri</string>
+    <string name="skin_icon_ui">Arayüz simgeleri</string>
+    <string name="skin_icon_menu">Menü simgeleri</string>
     <string name="import_script_from_url">URL\'den script içe aktar</string>
     <string name="import_script_from_file">Dosyadan script içe aktar</string>
     <string name="script_invalid">Script geçersiz</string>
@@ -725,6 +743,13 @@
     <string name="sync_push_description">Uzak verilerin üzerine yerel verileri yaz</string>
     <string name="sync_push_confirm">Uzak verilerin üzerine yerel veriler yazılsın mı?</string>
     <string name="sync_pull_description">Yerel verilerin üzerine uzak verileri yaz</string>
+    <string name="bookmark_conflict_title">Yer işareti çakışması</string>
+    <string name="bookmark_conflict">Bir veri sürümü seçin. Son bulut güncellemesi: %1$s.</string>
+    <string name="unknown">Bilinmiyor</string>
+    <string name="bookmark_conflict_changed">Bu çakışma algılandığından beri yer işaretleri değişti. Son değişiklikleri incelemek için yeniden eşitleyin.</string>
+    <string name="bookmark_use_cloud">Bulut</string>
+    <string name="bookmark_use_local">Yerel</string>
+    <string name="bookmarks_updated">Yer işaretleri güncellendi</string>
     <string name="sync_pull_confirm">Yerel verilerin üzerine uzak veriler yazılsın mı?</string>
     <string name="mark_as_ad_expand">Genişlet</string>
     <string name="mark_as_ad_shrink">Daralt</string>
@@ -849,6 +874,10 @@
     <string name="disable_webrtc">WebRTC\'yi devre dışı bırak</string>
     <string name="lock">Kilitle</string>
     <string name="unlock">Kilidi aç</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="one">%1$d seçili öğe silinecek.</item>
+        <item quantity="other">%1$d seçili öğe silinecek.</item>
+    </plurals>
     <string name="pip">Resim içinde resim</string>
     <string name="game_mode">Oyun modu</string>
     <string name="game_mode_on">Oyun modu açık; çıkmak için geri tuşuna iki kez basın</string>
@@ -947,6 +976,8 @@
     <string name="font">Yazı tipi</string>
     <string name="unable_to_add_font">Yazı tipi eklenemedi, hata kodu: %1$d</string>
     <string name="export_thread">Sohbeti dışa aktar</string>
+    <string name="hide_password">Şifreyi gizle</string>
+    <string name="show_password">Şifreyi göster</string>
     <string name="password_manager">Şifre yöneticisi</string>
     <string name="offer_to_save_passwords">Şifre kaydetmeyi öner</string>
     <string name="sites_that_never_save_passwords">Şifrelerin asla kaydedilmediği siteler</string>
@@ -1025,6 +1056,7 @@
     <string name="translation_paused">Ardışık 5 HTTP isteği hatasından sonra çeviri duraklatıldı. Görevler korundu; devam etmek için \"Çevir\"e dokunun.</string>
     <string name="open_translation_settings">Çeviri ayarlarını aç</string>
     <string name="translation_settings">Çeviri ayarları</string>
+    <string name="translation_invalid_response">Çeviri sağlayıcısından geçersiz yanıt alındı</string>
     <string name="translation_provider_test_idle">Çeviri sağlayıcısı bağlantısını test et</string>
     <string name="translation_provider_test_testing">Çeviri sağlayıcısı bağlantısı test ediliyor</string>
     <string name="translation_provider_test_success">Çeviri sağlayıcısı kullanılabilir; tekrar test etmek için dokunun</string>
