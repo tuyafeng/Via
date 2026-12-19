@@ -10,12 +10,14 @@
     <string name="bookmarks">Favoris</string>
     <string name="add_bookmark">Ajouter aux favoris</string>
     <string name="night_mode">Mode nuit</string>
+    <string name="day_mode">Mode jour</string>
     <string name="copy_link">Copier le lien</string>
     <string name="block_domain">Bloquer le site</string>
     <string name="unblock_domain">Débloquer le site</string>
     <string name="unblock_url">Débloquer le lien</string>
     <string name="block_url">Bloquer le lien</string>
     <string name="copy_text">Copier le texte</string>
+    <string name="copy_link_text">Copier le texte du lien</string>
     <string name="tools">Outils</string>
     <string name="settings">Paramètres</string>
     <string name="location">Accès aux données de localisation</string>
@@ -34,6 +36,15 @@
     <string name="search_engine">Moteur de recherche</string>
     <string name="search_hint">Rechercher</string>
     <string name="search">Rechercher</string>
+    <string name="fill_password_for_site">Remplir le mot de passe pour %1$s</string>
+    <string name="gestures">Gestes</string>
+    <string name="video_gesture_settings">Gestes du lecteur vidéo</string>
+    <string name="video_gesture_seek">Glisser pour avancer ou reculer</string>
+    <string name="video_gesture_speed">Maintenir pour accélérer</string>
+    <string name="video_gesture_volume">Régler le volume</string>
+    <string name="video_gesture_brightness">Régler la luminosité</string>
+    <string name="hold_playback_speed">Lecture en vitesse accélérée</string>
+    <string name="user_agent_for_site">Agent utilisateur (%1$s)</string>
     <string name="delete">Supprimer</string>
     <string name="clear">Supprimer tout</string>
     <string name="blank_page">Page vierge</string>
@@ -50,6 +61,7 @@
     <string name="edit_bookmark">Modifier le favori</string>
     <string name="edit">Modifier</string>
     <string name="incognito">Mode incognito</string>
+    <string name="exit_incognito">Quitter le mode incognito</string>
     <string name="find_in_page">Rechercher dans la Page</string>
     <string name="download_pending">Démarrage du téléchargement\u2026</string>
     <string name="cannot_download">Seules les URLs \"http\" ou \"https\" peuvent être téléchargées.</string>
@@ -66,17 +78,88 @@
     <string name="google">Google</string>
     <string name="sougou">Sougou</string>
     <string name="block_ads">Bloquer les annonces(ADS)</string>
+    <string name="disable_adblock">Désactiver le blocage</string>
     <string name="form_resubmission">Renvoyer le formulaire</string>
     <string name="confirm_form_resubmission">Voulez-vous renvoyer les données?</string>
     <string name="allow">Autoriser</string>
+    <string name="all_sites">Tous les sites</string>
+    <string name="category_basics">Général</string>
+    <string name="category_permissions">Autorisations</string>
+    <string name="agent_add_site_exception">Définir l\'agent utilisateur pour un site spécifique.</string>
+    <string name="images">Images</string>
+    <string name="images_allowed_description">Autoriser les sites à charger les images</string>
+    <string name="images_allowed_via_wifi_description">Autoriser les sites à charger les images uniquement via le wifi</string>
+    <string name="images_allowed_via_wifi_description_short">Autorisé uniquement via le wifi</string>
+    <string name="images_add_site_exception_allow">Afficher les images pour un site spécifique.</string>
+    <string name="images_add_site_exception_block">Bloquer les images pour un site spécifique.</string>
+    <string name="javascript">JavaScript</string>
+    <string name="javascript_allowed_description">Autoriser les sites à exécuter JavaScript</string>
+    <string name="javascript_add_site_exception_allow">Autoriser JavaScript pour un site spécifique.</string>
+    <string name="javascript_add_site_exception_block">Bloquer JavaScript pour un site spécifique.</string>
+    <string name="cookies">Cookies</string>
+    <string name="cookies_allowed_description">Autoriser les sites à enregistrer et à lire les données des cookies</string>
+    <string name="cookies_allowed_except_third_party_description_short">Autorisé, sauf les cookies tiers</string>
+    <string name="popups">Pop-ups</string>
+    <string name="popups_ask_first_description">Demander avant d\'autoriser les sites à afficher des pop-ups</string>
+    <string name="clipboard">Presse-papiers</string>
+    <string name="clipboard_ask_first_description">Demander avant d\'autoriser les sites à utiliser votre presse-papiers</string>
+    <string name="clipboard_allowed_description">Autoriser les sites à utiliser votre presse-papiers</string>
+    <string name="clipboard_blocked_description">Empêcher les sites d\'utiliser votre presse-papiers</string>
+    <string name="clipboard_add_site_exception_allow">Autoriser un site spécifique à utiliser votre presse-papiers.</string>
+    <string name="clipboard_add_site_exception_block">Empêcher un site spécifique d\'utiliser votre presse-papiers.</string>
+    <string name="location1">Position</string>
+    <string name="location_ask_first_description">Demander avant d\'autoriser les sites à connaître votre position</string>
+    <string name="camera">Appareil photo</string>
+    <string name="camera_ask_first_description">Demander avant d\'autoriser les sites à utiliser votre appareil photo</string>
+    <string name="microphone">Microphone</string>
+    <string name="microphone_ask_first_description">Demander avant d\'autoriser les sites à utiliser votre microphone</string>
+    <string name="on">Activé</string>
+    <string name="off">Désactivé</string>
+    <string name="default_description">%1$s (par défaut)</string>
+    <string name="grant">Accorder</string>
+    <string name="skins">Skins</string>
+    <string name="load_skin">Charger un skin</string>
+    <string name="load_skin_failed">Échec du chargement du skin</string>
+    <string name="skin_changed">Skin modifié</string>
+    <string name="skin_icons">Icônes du skin</string>
+    <string name="skin_icon_ui">Icônes de l\'interface</string>
+    <string name="skin_icon_menu">Icônes du menu</string>
+    <string name="import_script_from_url">Importer un script depuis une URL</string>
+    <string name="import_script_from_file">Importer un script depuis un fichier</string>
+    <string name="script_invalid">Script non valide</string>
+    <string name="open_app">Ouvrir l\'application</string>
+    <string name="open_app_ask_first_description">Demander avant d\'autoriser les sites à ouvrir votre application</string>
+    <string name="open_app_allowed_description">Autoriser les sites à ouvrir votre application</string>
+    <string name="open_app_blocked_description">Empêcher les sites d\'ouvrir votre application</string>
+    <string name="open_app_add_site_exception_allow">Autoriser un site spécifique à ouvrir votre application.</string>
+    <string name="open_app_add_site_exception_block">Empêcher un site spécifique d\'ouvrir votre application.</string>
+    <string name="update_interval">Fréquence de mise à jour</string>
+    <string name="never">Jamais</string>
+    <string name="every_day">Tous les jours</string>
+    <string name="every_3_days">Tous les 3 jours</string>
+    <string name="every_week">Toutes les semaines</string>
+    <string name="every_15_days">Tous les 15 jours</string>
+    <string name="adblock_add_site_exception_on">Activer le blocage des annonces pour un site spécifique.</string>
+    <string name="adblock_add_site_exception_off">Désactiver le blocage des annonces pour un site spécifique.</string>
+    <string name="sync">Synchronisation</string>
+    <string name="sync_webdav">WebDAV</string>
+    <string name="sync_webdav_user">%1$s (WebDAV)</string>
+    <string name="webdav_configuration">Configuration WebDAV</string>
+    <string name="webdav_digest_access_authentication">Utilise l\'authentification d\'accès Digest</string>
+    <string name="no_configuration">Non configuré</string>
+    <string name="has_never_been_synced">Jamais synchronisé</string>
+    <string name="synced_">Synchronisé %1$s</string>
+    <string name="auto_sync">Synchronisation automatique</string>
+    <string name="sync_data">Synchroniser les données</string>
+    <string name="delimiter">, </string>
     <string name="refuse">Refuser</string>
     <string name="sign_in">Se connecter</string>
     <string name="username">Nom d\'utilisateur</string>
     <string name="password">Mot de passe</string>
     <string name="untitled">Sans titre</string>
     <string name="image_auto">Afficher les images uniquement via le wifi</string>
-    <string name="image_off">Afficher les images</string>
-    <string name="image_on">Bloquer les images</string>
+    <string name="image_off">Bloquer les images</string>
+    <string name="image_on">Afficher les images</string>
     <string name="file_chooser">Sélectionneur de fichiers</string>
     <string name="import_bookmarks">Importer les favoris</string>
     <string name="export_bookmarks_to">Favoris exportés vers: %1$s</string>
@@ -92,6 +175,7 @@
     <string name="clear_defaults">Effacer les valeurs par défaut</string>
     <string name="copy_url_successful">Copie du lien réussie</string>
     <string name="copy_text_successful">Copie du texte réussie</string>
+    <string name="copy_image_successful">Image copiée avec succès</string>
     <string name="incognito_on">Vous êtes en mode incognito</string>
     <string name="incognito_off">Arrêt du mode incognito</string>
     <string name="operation_none">Aucun</string>
@@ -100,12 +184,146 @@
     <string name="operation_bottom">Bas de la page</string>
     <string name="operation_input">Entrer URL</string>
     <string name="operation_openbookmark">Ouvrir les favoris</string>
+    <string name="operation_open_bookmarks_dialog">Ouvrir la boîte de dialogue des favoris</string>
     <string name="operation_openhistory">Ouvrir l\'historique</string>
     <string name="operation_closetab">Fermer l\'onglet</string>
     <string name="operation_lasttab">Onglet précédent</string>
     <string name="operation_nexttab">Onglet suivant</string>
     <string name="operation_goback">Précédent</string>
     <string name="go_back">Précédent</string>
+    <string name="hide_popup_window">Masquer la fenêtre pop-up</string>
+    <plurals name="open_tabs">
+        <item quantity="one">%d onglet</item>
+        <item quantity="other">%d onglets</item>
+    </plurals>
+    <string name="open_tabs">Onglets ouverts</string>
+    <string name="fill_in_text">Remplir le texte</string>
+    <string name="directory_name">Nom du dossier (laisser vide pour la valeur par défaut)</string>
+    <string name="default_location">Emplacement par défaut</string>
+    <string name="choose_folder">Choisir un dossier…</string>
+    <string name="permission_denied">Autorisation refusée</string>
+    <string name="reselect_download_location">L\'autorisation de stockage pour le dossier de téléchargement a été révoquée. Veuillez sélectionner à nouveau l\'emplacement du dossier de téléchargement.</string>
+    <string name="target_language">Langue cible</string>
+    <string name="saucenao">SauceNAO</string>
+    <string name="iqdb">IQDB</string>
+    <string name="iqdb_3d">3D IQDB</string>
+    <string name="whatanime">WhatAnime</string>
+    <string name="ascii2d">Ascii2D</string>
+    <string name="scripts_for_site">Scripts pour %1$s</string>
+    <string name="qr_code">QR code</string>
+    <string name="download_speed_unknown">N/D</string>
+    <string name="download_eta_unknown">-</string>
+    <plurals name="hours_left">
+        <item quantity="one">%d heure restante</item>
+        <item quantity="other">%d heures restantes</item>
+    </plurals>
+    <plurals name="mins_left">
+        <item quantity="one">%d min restante</item>
+        <item quantity="other">%d min restantes</item>
+    </plurals>
+    <plurals name="secs_left">
+        <item quantity="one">%d s restante</item>
+        <item quantity="other">%d s restantes</item>
+    </plurals>
+    <string name="ignore_site_message_for_a_minute">Ignorer les messages de ce site pendant une minute</string>
+    <string name="download_status_waiting_for_network">En attente du réseau</string>
+    <string name="download_failed_with_reason">Échec du téléchargement : %1$s</string>
+    <string name="remove_identifying_headers">Supprimer les en-têtes d\'identification</string>
+    <string name="remove_identifying_headers_description">Une fois cette option activée, les en-têtes X-Requested-With et X-Wap-Profile seront vides, ce qui peut perturber le fonctionnement de certaines pages</string>
+    <string name="agent_windows_chrome">Windows (Chrome)</string>
+    <string name="agent_windows_ie11">Windows (IE 11)</string>
+    <string name="agent_android_phone">Android (téléphone)</string>
+    <string name="agent_android_tablet">Android (tablette)</string>
+    <string name="agent_ipad">iPad</string>
+    <string name="agent_osx">macOS</string>
+    <string name="toutiao">Toutiao</string>
+    <string name="download_filter_all">Tous</string>
+    <string name="download_filter_others">Autres</string>
+    <string name="download_filter_documents">Documents</string>
+    <string name="download_filter_video">Vidéo</string>
+    <string name="download_filter_apk">APK</string>
+    <string name="download_filter_audio">Audio</string>
+    <string name="download_filter_archives">Archives</string>
+    <string name="simple_guide_of_writing_userscript"><![CDATA[
+        <b>Bloc de métadonnées</b><br />
+        Les métadonnées doivent respecter ce format :<br />
+        <tt>
+        // ==UserScript==<br />
+        // @clé valeur<br />
+        // ==/UserScript==
+        </tt>
+        <br /><br />
+        <b><tt>@name</tt></b> : le nom du script utilisateur.
+        <br /><br />
+        <b><tt>@namespace</tt></b> : la combinaison de <tt>@namespace</tt> et <tt>@name</tt> est l\'identifiant unique d\'un script utilisateur.
+        <br /><br />
+        <b><tt>@match/@exclude-match</tt></b> : définissent les règles qui déterminent si un script doit être exécuté. Il est recommandé d\'utiliser <tt>@match</tt> plutôt que <tt>@include</tt>.
+        <br /><br />
+        <b><tt>@include/@exclude</tt></b> : l\'ancienne façon de déterminer si un script doit être exécuté.
+        <br /><br />
+        <b><tt>@noframes</tt></b> : exécute le script uniquement dans la page principale, pas dans les frames ni les iframes. Cette balise ne prend pas de valeur.
+        <br /><br />
+        <b><tt>@version</tt></b> : la version du script utilisateur.
+        <br /><br />
+        <b><tt>@description</tt></b> : la description du script utilisateur.
+        <br /><br />
+        <b><tt>@author</tt></b> : l\'auteur du script utilisateur.
+        <br /><br />
+        <b><tt>@require</tt></b> : une dépendance du script utilisateur. Par exemple, <br /><tt>// @require https://my.cdn.com/jquery.js</tt>.
+        <br /><br />
+        <b><tt>@run-at</tt></b> : détermine quand le script est exécuté. <tt>document-start</tt> injecte les scripts avant le chargement de la page, <tt>document-end</tt> les injecte après le chargement de la page et <tt>document-idle</tt> les injecte une fois la page inactive.
+        <br /><br />
+        <b><tt>@grant</tt></b> : indique quelles API spéciales GM_* sont accordées et utilisables lors de l\'exécution du script.<br />
+        <br /><br />
+        <b><tt>@downloadURL</tt></b> : l\'URL depuis laquelle le script peut être téléchargé.
+        <br /><br />
+        <b><tt>@supportURL</tt></b> : l\'URL d\'assistance du script utilisateur.
+        <br /><br />
+        <b><tt>@homepageURL</tt></b> : l\'URL de la page d\'accueil du script utilisateur.
+        <br /><br />
+        <b>API GM_*</b><br />
+        <tt>GM_*</tt> désigne un groupe d\'API spéciales fournies par Via. Les API spéciales actuellement prises en charge sont : <br/>
+        <tt>GM_getValue/GM_setValue/GM_deleteValue/GM_listValues/GM_getResourceText/GM_getResourceURL/GM_addElement/GM_addStyle/GM_setClipboard/GM_xmlhttpRequest/GM_download/GM_registerMenuCommand/GM_unregisterMenuCommand</tt>.
+        <br /><br />
+        <b>Correspondance</b><br />
+        <tt>@match</tt> définit une règle de correspondance d\'URL. <tt>@exclude-match</tt> définit aussi une règle de correspondance, mais pour exclure les URL correspondantes, comme <tt>@exclude</tt>.
+        <br /><br />
+        Par exemple :<br />
+        <tt>
+        // @match https://www.google.com/something <br />
+        // @match https://www.google.com/any/* <br />
+        // @exclude-match https://www.google.com/any/not_me
+        </tt>
+        <br /><br />
+    ]]></string>
+    <string name="install_script_successfully">Installation de \"%1$s\" réussie !</string>
+    <string name="install_script_failed_unknown">Échec de l\'installation de \"%1$s\" !</string>
+    <string name="install_script_failed_dependency_error">Échec du téléchargement de la dépendance \"%1$s\" !</string>
+    <string name="install_script">Installer le script</string>
+    <string name="confirm_install_script">Voulez-vous vraiment installer \"%1$s\" (%2$s) ?</string>
+    <string name="reinstall_script">Réinstaller le script</string>
+    <string name="confirm_reinstall_script">Voulez-vous vraiment réinstaller \"%1$s\" (%2$s) ?</string>
+    <string name="update_script">Mettre à jour le script</string>
+    <string name="confirm_update_script">Voulez-vous vraiment mettre à jour \"%1$s\" (%2$s -> %3$s) ?</string>
+    <string name="parsing_script">Analyse du script…</string>
+    <string name="add_metadata_block">Ajouter un bloc de métadonnées</string>
+    <string name="confirm_add_metadata_block">Ce script n\'a pas de bloc de métadonnées et ne peut donc pas être enregistré. Voulez-vous y ajouter un bloc de métadonnées par défaut ?</string>
+    <string name="confirm_close_all_tabs_before_disabling_incognito_mode">Voulez-vous fermer tous les onglets avant de désactiver le mode incognito ?</string>
+    <string name="close">Fermer</string>
+    <string name="keep">Conserver</string>
+    <string name="folder_with_name">Dossier %1$s</string>
+    <string name="splash_agreement">En utilisant Via, vous acceptez nos %1$s et %2$s.</string>
+    <string name="feedback">Commentaires</string>
+    <string name="view_cookies">Voir les cookies</string>
+    <string name="cookies_for_site">Cookies de %1$s</string>
+    <string name="no_cookies">Aucun cookie.</string>
+    <string name="cookies_for_site_cleared">Les cookies de %1$s ont été vidés</string>
+    <string name="site_does_not_support_resource_sniffing">Ce site ne prend pas en charge le reniflage de ressources</string>
+    <string name="expand_text">Déplier le texte</string>
+    <string name="collapse_text">Replier le texte</string>
+    <string name="clear_text">Effacer le texte</string>
+    <string name="search_suggestions">Suggestions de recherche</string>
+    <string name="search_suggestions_description">Lors de l\'utilisation de la barre d\'adresse, suggérer</string>
     <string name="operation_goforward">Suivant</string>
     <string name="settings_operation">Raccourcis</string>
     <string name="settings_privacy">Vie privée</string>
@@ -114,6 +332,7 @@
     <string name="url_box">Contenu du lien</string>
     <string name="url_box_domain">Domaine</string>
     <string name="desktop_site">Version ordinateur</string>
+    <string name="mobile_site">Version mobile</string>
     <string name="view_source">Afficher la source</string>
     <string name="translate">Traduction</string>
     <string name="edit_folder">Modifier le dossier</string>
@@ -133,6 +352,60 @@
     <string name="sign_up_success">Inscription réussie</string>
     <string name="server_error">Service indisponible</string>
     <string name="sync_completed">Synchronisation réussie</string>
+    <string name="sync_failed">Échec de la synchronisation</string>
+    <string name="password_unchanged">Mot de passe (inchangé)</string>
+    <string name="enable_video_player_gestures">Activer les gestes du lecteur vidéo</string>
+    <string name="enable_video_player_gestures_description">Permet de glisser pour régler la progression de la vidéo, la luminosité de l\'écran et le volume de l\'appareil lors de la lecture en plein écran, si possible</string>
+    <string name="external_video_player">Lecteur vidéo externe</string>
+    <string name="external_video_player_description">Pour choisir le lecteur vidéo externe qui lira la vidéo, utiliser</string>
+    <string name="player_system_sharing">Partage du système</string>
+    <string name="request_to_download_full_script">Le script est incomplet et ne fonctionne pas. Voulez-vous télécharger le script complet ?</string>
+    <string name="data_app_cache">Cache de l\'application</string>
+    <string name="sync_manually">Synchroniser manuellement</string>
+    <string name="sync_push_description">Remplacer les données distantes par les données locales</string>
+    <string name="sync_push_confirm">Voulez-vous vraiment remplacer les données distantes par les données locales ?</string>
+    <string name="sync_pull_description">Remplacer les données locales par les données distantes</string>
+    <string name="bookmark_conflict_title">Conflit de favoris</string>
+    <string name="bookmark_conflict">Choisissez une version des données. Dernière mise à jour dans le cloud : %1$s.</string>
+    <string name="unknown">Inconnu</string>
+    <string name="bookmark_conflict_changed">Les favoris ont changé depuis la détection de ce conflit. Synchronisez à nouveau pour examiner les dernières modifications.</string>
+    <string name="bookmark_use_cloud">Cloud</string>
+    <string name="bookmark_use_local">Local</string>
+    <string name="bookmarks_updated">Favoris mis à jour</string>
+    <string name="sync_pull_confirm">Voulez-vous vraiment remplacer les données locales par les données distantes ?</string>
+    <string name="mark_as_ad_expand">Agrandir</string>
+    <string name="mark_as_ad_shrink">Réduire</string>
+    <string name="mark_as_ad_move_view">Déplacer la vue</string>
+    <string name="page_redirection">Redirection de page</string>
+    <string name="page_redirection_allowed_description">Autoriser la redirection de page vers n\'importe quelle URL</string>
+    <string name="page_redirection_ask_first_description">Demander avant une redirection de page vers une URL d\'une autre origine</string>
+    <string name="page_redirection_ask_first_description_short">Demander avant une redirection vers une autre origine</string>
+    <string name="page_redirection_add_site_exception_allow">Autoriser la redirection de page vers n\'importe quelle URL pour un site spécifique.</string>
+    <string name="page_redirection_add_site_exception_ask_first">Demander avant une redirection vers une autre origine pour un site spécifique.</string>
+    <string name="allow_page_redirection_to_msg">Autoriser la redirection de la page vers %1$s ?</string>
+    <string name="allow_page_redirection_msg">Autoriser la redirection de la page ?</string>
+    <string name="sort">Trier</string>
+    <string name="new_folder">Nouveau dossier</string>
+    <string name="page_up">Page vers le haut</string>
+    <string name="page_down">Page vers le bas</string>
+    <string name="select_action">Sélectionner une action</string>
+    <string name="tab_actions">Actions sur les onglets</string>
+    <string name="feature_actions">Actions sur les fonctions</string>
+    <string name="address_bar_actions">Actions de la barre d\'adresse</string>
+    <string name="webpage_actions">Actions sur la page web</string>
+    <string name="confirm_close_all_tabs">Voulez-vous vraiment fermer tous les onglets ?</string>
+    <string name="search_in_via">Rechercher dans Via</string>
+    <string name="following_filters_invalid">Les filtres suivants n\'ont pas le bon format :</string>
+    <string name="customize_menu">Personnaliser le menu</string>
+    <string name="hold_and_drag_to_rearrange_items">Maintenez et faites glisser pour réorganiser les éléments</string>
+    <string name="hold_and_drag_or_tap_to_add_item">Maintenez et faites glisser ou appuyez pour ajouter un élément</string>
+    <string name="enable_tab_bar">Activer la barre d\'onglets</string>
+    <string name="enable_scripts">Activer les scripts</string>
+    <string name="scripts_enabled">Scripts activés</string>
+    <string name="print_or_pdf">Imprimer/PDF</string>
+    <string name="site_info">Informations sur le site</string>
+    <string name="is_on">%s : activé</string>
+    <string name="is_off">%s : désactivé</string>
     <string name="upload_success">Envoi réussi</string>
     <string name="log_out">Se déconnecter ?</string>
     <string name="crash_restart">Redémarrer l\'application</string>
@@ -178,6 +451,9 @@
     <string name="upload_prompt">Cette action enverra vos favoris et paramètres locaux actuels vers le serveur. Continuer ?</string>
     <string name="none">Aucun</string>
     <string name="check_permission">%1$s — Permission refusée. Autoriser dans les paramètres maintenant ?</string>
+    <string name="permission_storage">Stockage</string>
+    <string name="permission_local_network">Réseau local</string>
+    <string name="permission_camera_and_microphone">Appareil photo et microphone</string>
     <string name="restore_tabs_hint">Restaurer les onglets non fermés de la dernière session ?</string>
     <string name="restore_tabs">Restaurer les onglets au démarrage</string>
     <string name="log_page_hint">Vous pouvez copier le lien ou le domaine suivant et le coller dans le fichier %1$s des filtres personnalisées.</string>
@@ -202,6 +478,7 @@
     <string name="open_in_background">Ouvrir en arrière-plan</string>
     <string name="requires_http_or_https">Ne fonctionne qu\'avec les URLs \"http\" ou \"https\"</string>
     <string name="full_screen">Plein écran</string>
+    <string name="exit_fullscreen">Quitter le plein écran</string>
     <string name="settings_general">Paramètres généraux</string>
     <string name="no_bookmark">Aucun favori~</string>
     <string name="import_or_export_bookmarks">Importer/Exporter les favoris</string>
@@ -212,6 +489,27 @@
     <string name="operation_hint">Gestes, raccourcis, etc.</string>
     <string name="adblock_info">%1$d annonces ont été bloquées et %2$s économisés</string>
     <string name="disabled">Désactiver</string>
+    <string name="enabled">Activé</string>
+    <string name="view_in_settings">Voir dans les paramètres</string>
+    <string name="reset">Réinitialiser</string>
+    <string name="reset_site_conf">Les paramètres du site %1$s seront réinitialisés.</string>
+    <string name="ignore_ssl_warnings">Ignorer les avertissements de certificat SSL</string>
+    <string name="ignore_ssl_warnings_description">Attention, ignorer les avertissements de certificat SSL peut rendre la connexion au site web non sécurisée</string>
+    <string name="risks_of_ignoring_ssl_warnings">Les certificats SSL servent à vérifier l\'identité des sites web et à chiffrer la connexion. C\'est comme envoyer une lettre dans une enveloppe : seuls vous et le site web pouvez l\'ouvrir et la lire.\n\nSi vous ignorez les avertissements SSL, la connexion au site web risque de ne plus être sécurisée, et les données échangées avec lui peuvent être volées. C\'est comme envoyer la lettre dans une enveloppe déchirée : quelqu\'un qui a falsifié le certificat pourrait l\'ouvrir.</string>
+    <string name="ignore_ssl_warnings_confirmation">Je sais que la connexion peut ne pas être sécurisée</string>
+    <string name="close_all_tabs">Fermer tous les onglets</string>
+    <string name="close_other_tabs">Fermer les autres onglets</string>
+    <string name="close_tabs_to_the_bottom">Fermer les onglets vers le bas</string>
+    <string name="close_tabs_to_the_top">Fermer les onglets vers le haut</string>
+    <string name="close_tabs_to_the_left">Fermer les onglets à gauche</string>
+    <string name="close_tabs_to_the_right">Fermer les onglets à droite</string>
+    <string name="permission_request">%1$s souhaite utiliser</string>
+    <string name="list_item_dash">- %1$s</string>
+    <string name="add_site_exception">Ajouter une exception de site</string>
+    <string name="blocked">Bloqué</string>
+    <string name="allowed">Autorisé</string>
+    <string name="exception">Exception</string>
+    <string name="block">Bloquer</string>
     <string name="ui_traditional">Normal</string>
     <string name="color_mode_hint">Ajustement automatique de la couleur de la barre d\'action lors de la navigation</string>
     <string name="file_size">Taille du fichier: %1$s</string>
@@ -223,6 +521,287 @@
     <string name="resource_sniffer_hint">\nLa capture est plus facile quand la lecture de son ou de vidéo est en cours. PS: certains sites ne sont pas compatibles avec cette fonctionnalité.</string>
     <string name="downloads">Téléchargements</string>
     <string name="is_required">Veuillez remplir le champ « %1$s »</string>
+    <string name="close_tab_description">Fermer %s</string>
+    <string name="choose_toolbar_mode_to_enable_tab_bar">Veuillez choisir un autre mode d\'affichage pour activer la barre d\'onglets</string>
+    <string name="import_data_failed_file_too_large">Le fichier est trop volumineux et ne peut pas être importé</string>
+    <string name="remember_my_choice">Mémoriser mon choix</string>
+    <string name="microphone_add_site_exception_allow">Autoriser un site spécifique à utiliser votre microphone.</string>
+    <string name="microphone_add_site_exception_block">Empêcher un site spécifique d\'utiliser votre microphone.</string>
+    <string name="camera_add_site_exception_allow">Autoriser un site spécifique à utiliser votre appareil photo.</string>
+    <string name="camera_add_site_exception_block">Empêcher un site spécifique d\'utiliser votre appareil photo.</string>
+    <string name="tabs">Onglets</string>
+    <string name="show_toast_to_undo_closing_tab">Proposer d\'annuler la fermeture d\'un onglet</string>
+    <string name="show_toast_to_undo_closing_tab_description">Le message ne s\'affiche pas si le mode incognito est activé</string>
+    <string name="open_all">Tout ouvrir</string>
+    <string name="expand_web_content_automatically">Déplier automatiquement le contenu des pages web</string>
+    <string name="expand_web_content_automatically_description">Déplier automatiquement le contenu replié à l\'ouverture d\'une page web</string>
+    <string name="read_aloud">Lire à voix haute</string>
+    <string name="read_aloud_started">Démarrer la lecture à voix haute</string>
+    <string name="cannot_read_this_page_aloud">Impossible de lire cette page à voix haute</string>
+    <string name="tts_failed_to_initialize">Impossible d\'initialiser le moteur de synthèse vocale</string>
+    <string name="fastforward">Avance rapide</string>
+    <string name="rewind">Retour rapide</string>
+    <string name="add_to_home_screen">Ajouter à l\'écran d\'accueil</string>
+    <string name="certificate_detail_fingerprints"><![CDATA[
+        <b>EMPREINTES SHA-256</b><br />
+        <b>Certificat</b><br />
+        %1$s
+        <br /><b>Clé publique</b><br />
+        %2$s
+        <br />
+    ]]></string>
+    <string name="show_reader">Afficher le mode lecture</string>
+    <string name="hide_reader">Masquer le mode lecture</string>
+    <string name="reader_is_shown">Le mode lecture est affiché</string>
+    <string name="reader_is_hidden">Le mode lecture est masqué</string>
+    <string name="custom_reader_css">CSS personnalisé du mode lecture</string>
+    <string name="reader_mode">Mode lecture</string>
+    <string name="the_page_has_not_fully_loaded">La page n\'est pas entièrement chargée</string>
+    <string name="more_options">Plus d\'options</string>
+    <string name="link_too_long_to_generate_qr_code">Le lien est trop long pour générer un QR code</string>
+    <string name="view_scripts">Voir les scripts</string>
+    <string name="exit_message_if_incognito_mode_is_on">Tous les onglets ouverts seront supprimés et ne pourront pas être restaurés. Voulez-vous vraiment quitter l\'application ?</string>
+    <string name="dont_remind_me_again">Ne plus me le rappeler</string>
+    <string name="cannot_work_javascript_is_blocked">Ne fonctionne que si JavaScript est autorisé.</string>
+    <string name="cannot_work_on_this_site">Ne fonctionne pas sur ce site.</string>
+    <string name="one_filter_per_line">Un filtre par ligne.</string>
+    <string name="confirm_save_changes">Le contenu modifié n\'a pas été enregistré. Voulez-vous l\'enregistrer ?</string>
+    <string name="operation_opensettings">Ouvrir les paramètres</string>
+    <string name="file_download_completed">%1$s téléchargé</string>
+    <string name="file_download_failed">Échec du téléchargement de %1$s</string>
+    <string name="require_confirmation_to_enable_reader_mode">Demander une confirmation avant d\'afficher le mode lecture</string>
+    <string name="require_confirmation_to_enable_reader_mode_description_enabled">Afficher d\'abord le menu lors d\'un appui sur l\'icône du mode lecture de la barre d\'adresse</string>
+    <string name="require_confirmation_to_enable_reader_mode_description_disabled">Afficher le mode lecture lors d\'un appui sur l\'icône du mode lecture de la barre d\'adresse</string>
+    <string name="appearance">Apparence</string>
+    <string name="open_app_failed">Impossible de trouver une application associée pour ouvrir le lien</string>
+    <string name="stop_reading_aloud">Arrêter la lecture à voix haute</string>
+    <string name="read_aloud_panel">Panneau de lecture à voix haute</string>
+    <string name="duplicate_tab">Dupliquer l\'onglet</string>
+    <string name="clear_search_history">Effacer l\'historique de recherche</string>
+    <string name="confirm_clear_search_history">Voulez-vous vraiment effacer l\'historique de recherche ?</string>
+    <string name="open">Ouvrir</string>
+    <string name="mark_as_ad_guide">Veuillez appuyer sur la zone de l\'annonce pour la marquer</string>
+    <string name="log_out_webdav">Se déconnecter</string>
+    <string name="run_at">Exécuter à</string>
+    <string name="matches">Correspondances</string>
+    <string name="match">Correspondance</string>
+    <string name="add_match">Ajouter une correspondance</string>
+    <string name="excludes">Exclusions</string>
+    <string name="exclude">Exclusion</string>
+    <string name="add_exclusion">Ajouter une exclusion</string>
+    <string name="edit_source_code">Modifier le code source</string>
+    <string name="confirm_reset_script">Voulez-vous vraiment réinitialiser ce script ?</string>
+    <string name="exclude_domain">Exclure %1$s</string>
+    <string name="exclude_domain_from_script">Le script %1$s ne sera pas exécuté sur %2$s.</string>
+    <string name="search_history">Historique de recherche</string>
+    <string name="metaso">Metaso</string>
+    <string name="search_settings">Rechercher dans les paramètres</string>
+    <string name="search_engines">Moteurs de recherche</string>
+    <string name="search_toolbar">Barre d\'outils de recherche</string>
+    <string name="enable_search_toobar">Activer la barre d\'outils de recherche</string>
+    <string name="invalid_url">URL non valide</string>
+    <string name="grant_camera_permission_hint">Appuyez sur l\'écran pour autoriser l\'appareil photo \nà scanner le code</string>
+    <string name="location_add_site_exception_allow">Autoriser un site spécifique à utiliser votre position.</string>
+    <string name="location_add_site_exception_block">Empêcher un site spécifique d\'utiliser votre position.</string>
+    <string name="site_request_location_permission">%1$s souhaite utiliser votre position.</string>
+    <string name="site_is_using_your_location">%1$s utilise votre position</string>
+    <string name="text_size_site_exception_add">Définir la taille du texte pour un site spécifique.</string>
+    <string name="only_take_effect_for_current_site">S\'applique uniquement au site actuel</string>
+    <string name="disable_webrtc">Désactiver WebRTC</string>
+    <string name="lock">Verrouiller</string>
+    <string name="unlock">Déverrouiller</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="one">%1$d élément sélectionné sera supprimé.</item>
+        <item quantity="other">%1$d éléments sélectionnés seront supprimés.</item>
+    </plurals>
+    <string name="pip">Image dans l\'image</string>
+    <string name="game_mode">Mode jeu</string>
+    <string name="game_mode_on">Le mode jeu est activé, appuyez deux fois sur la touche Retour pour quitter</string>
+    <string name="game_mode_exit">Appuyez une nouvelle fois pour quitter le mode jeu</string>
+    <string name="show_details">Afficher les détails</string>
+    <string name="hide_details">Masquer les détails</string>
+    <plurals name="items">
+        <item quantity="one">%d élément</item>
+        <item quantity="other">%d éléments</item>
+    </plurals>
+    <string name="no_images">Aucune image</string>
+    <string name="update_started">Démarrage de la mise à jour\u2026</string>
+    <string name="update_scripts_completed">Mise à jour des scripts terminée.</string>
+    <string name="request_item_update">Voulez-vous vraiment mettre à jour %1$s ?</string>
+    <string name="requires">Dépendances</string>
+    <string name="resources">Ressources</string>
+    <string name="name">Nom</string>
+    <string name="version">Version</string>
+    <string name="download_url">URL de téléchargement</string>
+    <string name="homepage_url">URL de la page d\'accueil</string>
+    <string name="support_url">URL d\'assistance</string>
+    <string name="link_url">URL</string>
+    <string name="file_path">Chemin du fichier</string>
+    <string name="updated">Mis à jour</string>
+    <string name="created">Créé</string>
+    <string name="item_size">Taille</string>
+    <string name="confirm_download_missing_resource">La ressource n\'existe pas et le script risque de ne pas fonctionner correctement. Voulez-vous la télécharger ?</string>
+    <string name="script_info">Informations sur le script</string>
+    <string name="resource_info">Informations sur la ressource</string>
+    <string name="quick_back_add_site_exception_on">Activer le retour sans rechargement pour un site spécifique.</string>
+    <string name="quick_back_add_site_exception_off">Désactiver le retour sans rechargement pour un site spécifique.</string>
+    <string name="desktop_mode_add_site_exception_on">Activer la version ordinateur pour un site spécifique.</string>
+    <string name="desktop_mode_add_site_exception_off">Désactiver la version ordinateur pour un site spécifique.</string>
+    <string name="no_camera">Aucun appareil photo</string>
+    <string name="two_row_toolbar">Barre d\'actions sur deux lignes</string>
+    <string name="experimental">Expérimental</string>
+    <string name="toolbar_settings">Paramètres de la barre d\'actions</string>
+    <string name="toolbar">Barre d\'actions</string>
+    <string name="user_agent_in_desktop_mode">Agent utilisateur pour la version ordinateur</string>
+    <string name="operation_opendownloads">Ouvrir les téléchargements</string>
+    <string name="closed_tab">%1$s fermé</string>
+    <plurals name="tabs_closed">
+        <item quantity="one">%d onglet fermé</item>
+        <item quantity="other">%d onglets fermés</item>
+    </plurals>
+    <string name="find">Rechercher</string>
+    <string name="google_lens">Google Lens</string>
+    <string name="ai">IA</string>
+    <string name="threads">Fils de discussion</string>
+    <string name="new_thread">Nouveau fil de discussion</string>
+    <string name="assistant">Assistant</string>
+    <string name="send">Envoyer</string>
+    <string name="stop">Arrêter</string>
+    <string name="ai_settings">Paramètres d\'IA</string>
+    <string name="ai_service_provider">Fournisseur de service d\'IA</string>
+    <string name="api_key">Clé API</string>
+    <string name="model_id">ID du modèle</string>
+    <string name="message">Message</string>
+    <string name="markdown">Markdown</string>
+    <string name="plain_text">Texte brut</string>
+    <string name="operation_ai_pannel">Ouvrir le panneau d\'IA</string>
+    <string name="clear_messages">Effacer les messages</string>
+    <string name="confirm_to_clear">Confirmer l\'effacement</string>
+    <string name="no_messages">Aucun message</string>
+    <string name="select_model">Sélectionner un modèle</string>
+    <string name="add_model">Ajouter un modèle</string>
+    <string name="ai_prompt">Prompt d\'IA</string>
+    <string name="system_prompt">Prompt système</string>
+    <string name="message_template">Modèle de message</string>
+    <string name="available_variables">Variables disponibles</string>
+    <string name="var_webpage_url_description">L\'URL de la page web.</string>
+    <string name="var_webpage_title_description">Le titre de la page web.</string>
+    <string name="var_webpage_content_description">Le contenu de la page web en texte brut.</string>
+    <string name="var_input_description">Le contenu du champ de saisie.</string>
+    <string name="var_time_description">Heure actuelle yyyy-MM-dd HH:mm:ss EEEE (ZZZZ).</string>
+    <string name="content">Contenu</string>
+    <string name="casual_chat">Discussion libre</string>
+    <string name="copy_all">Tout copier</string>
+    <string name="error_no_ai_service_provider">Aucun fournisseur de service d\'IA</string>
+    <string name="error_no_completion">Aucune réponse générée</string>
+    <string name="error_http">Erreur HTTP : %1$d\n\n%2$s</string>
+    <string name="error_unknown">Erreur inconnue : %1$s</string>
+    <string name="validate">Valider</string>
+    <string name="validation_succeeded">Validation réussie</string>
+    <string name="validate_failed">Échec de la validation</string>
+    <string name="open_key_management_page">Ouvrir la page de création et de gestion des clés API</string>
+    <string name="permission_microphone_description">Utilisé pour la saisie vocale ou l\'enregistrement audio sur les sites web</string>
+    <string name="permission_camera_description">Utilisé pour prendre des photos ou enregistrer des vidéos sur les sites web</string>
+    <string name="permission_summary">%1$s : %2$s</string>
+    <string name="add_favorite">Ajouter un favori</string>
+    <string name="favorite_added">Favori ajouté</string>
+    <string name="error_ai_service_provider_invalid">Fournisseur de service d\'IA non valide</string>
+    <string name="customize_context_menu">Personnaliser le menu contextuel</string>
+    <string name="font">Police</string>
+    <string name="unable_to_add_font">Impossible d\'ajouter la police, code d\'erreur : %1$d</string>
+    <string name="export_thread">Exporter le fil de discussion</string>
+    <string name="hide_password">Masquer le mot de passe</string>
+    <string name="show_password">Afficher le mot de passe</string>
+    <string name="password_manager">Gestionnaire de mots de passe</string>
+    <string name="offer_to_save_passwords">Proposer d\'enregistrer les mots de passe</string>
+    <string name="sites_that_never_save_passwords">Sites dont les mots de passe ne sont jamais enregistrés</string>
+    <string name="passwords">Mots de passe</string>
+    <string name="save_password">Enregistrer le mot de passe</string>
+    <string name="confirm_save_password">Enregistrer le mot de passe sur %1$s ?</string>
+    <string name="password_saved">Mot de passe enregistré</string>
+    <string name="update_password">Mettre à jour le mot de passe</string>
+    <string name="confirm_update_password">Mettre à jour le mot de passe sur %1$s ?</string>
+    <string name="password_updated">Mot de passe mis à jour</string>
+    <string name="note">Note</string>
+    <string name="password_exists">Le mot de passe existe déjà</string>
+    <string name="confirm_view_saved_password">Vous avez enregistré ce nom d\'utilisateur et ce mot de passe sur %1$s. Voulez-vous les voir ?</string>
+    <string name="view_password">Voir le mot de passe</string>
+    <string name="unlock_device_to_view_password">Déverrouillez l\'appareil pour voir le mot de passe</string>
+    <string name="fill_password">Remplir le mot de passe</string>
+    <string name="unlock_device_to_fill_password">Déverrouillez l\'appareil pour remplir le mot de passe</string>
+    <string name="verify_fingerprint">Veuillez vérifier votre empreinte digitale</string>
+    <string name="import_passwords">Importer des mots de passe</string>
+    <string name="import_passwords_description">Importer des mots de passe depuis un fichier CSV</string>
+    <string name="failed_to_import_passwords">Échec de l\'importation des mots de passe</string>
+    <string name="passwords_import">%1$d mots de passe importés</string>
+    <string name="export_passwords">Exporter les mots de passe</string>
+    <string name="export_passwords_description">Après avoir utilisé le fichier de mots de passe, supprimez-le pour éviter toute fuite de données</string>
+    <string name="unlock_device_to_export_passwords">Déverrouillez l\'appareil pour exporter les mots de passe</string>
+    <string name="never_for_this_site">Jamais pour ce site</string>
+    <string name="enter_password">Saisir le mot de passe</string>
+    <string name="enter_password_for_exporting_data">Vous exportez des données secrètes, veuillez saisir un mot de passe pour les chiffrer. Retenez bien ce mot de passe. S\'il est perdu, vous ne pourrez pas importer les données chiffrées.</string>
+    <string name="password_required">Mot de passe requis</string>
+    <string name="password_required_for_importing_data">Vous importez des données chiffrées. Veuillez saisir le mot de passe pour les déchiffrer et les importer. Si le mot de passe est incorrect, seules les données non chiffrées seront importées.</string>
+    <string name="copy_username">Copier le nom d\'utilisateur</string>
+    <string name="copy_password">Copier le mot de passe</string>
+    <string name="unlock_device_to_copy_password">Déverrouillez l\'appareil pour copier le mot de passe</string>
+    <string name="no_passwords">Aucun mot de passe</string>
+    <string name="report_abuse">Signaler un abus</string>
+    <string name="reason_distracting_content">Trop de contenu gênant</string>
+    <string name="reason_dangerous_website">Ce site web est dangereux</string>
+    <string name="reason_display_incorrectly">La page ne s\'affiche pas correctement</string>
+    <string name="remarks_optional">Remarques (facultatif)</string>
+    <string name="report_submitted">Signalement envoyé avec succès</string>
+    <string name="unknown_website">Site web inconnu</string>
+    <string name="install_script_failed_parse_error">Échec de l\'analyse du script !</string>
+    <string name="fullscreen_0">Toujours afficher</string>
+    <string name="open_in_via">Ouvrir dans Via</string>
+    <string name="oops">Oups</string>
+    <string name="disable_custom_tabs">Désactiver les onglets personnalisés</string>
+    <string name="disable_custom_tabs_description">Ignorer la page de redirection lorsque des applications tierces ouvrent des liens via les onglets personnalisés</string>
+    <string name="open_file_no_available_options">Aucun moyen disponible pour ouvrir ce fichier.</string>
+    <string name="open_option_pdf_preview">Prévisualiser le PDF</string>
+    <string name="image_saved_to_gallery">Image enregistrée dans la galerie</string>
+    <string name="download_image">Télécharger l\'image</string>
+    <string name="save_and_exit">Enregistrer et quitter</string>
+    <string name="playback_speed_description">Vitesse de lecture : %1$s fois</string>
+    <string name="accessibility_selected">Sélectionné</string>
+    <string name="accessibility_not_selected">Non sélectionné</string>
+    <string name="move_tab_previous">Déplacer l\'onglet à la position précédente</string>
+    <string name="move_tab_next">Déplacer l\'onglet à la position suivante</string>
+    <string name="key_is_set_as_value">%1$s est défini sur %2$s</string>
+    <string name="search_shortcut">Raccourci de recherche</string>
+    <string name="search_shortcut_description">Saisissez “raccourci + espace + recherche” pour rechercher avec ce moteur, par exemple “g Via”. Utilisez 16 caractères maximum, sans espaces, ou laissez vide pour désactiver le raccourci.</string>
+    <string name="search_shortcut_invalid">Raccourci non valide</string>
+    <string name="search_shortcut_duplicate">Ce raccourci est déjà utilisé</string>
+    <string name="site_conf_exists">Une configuration du site existe déjà pour %1$s.</string>
+    <string name="disable_predictive_back_gesture">Désactiver le geste de retour prédictif</string>
+    <string name="fab_settings_title">Bouton flottant</string>
+    <string name="fab_actions_summary">Haut : %1$s\nBas : %2$s\nGauche : %3$s\nDroite : %4$s</string>
+    <string name="fab_preview_hint">Faites glisser le bouton flottant vers le haut, le bas, la gauche ou la droite pour définir une action</string>
+    <string name="operation_show_tabs_panel">Afficher le panneau des onglets</string>
+    <string name="select_text">Sélectionner le texte</string>
+    <string name="translate_panel_title">Traduire la page web</string>
+    <string name="translate_provider">Fournisseur de traduction</string>
+    <string name="auto_translate_site">Traduire automatiquement ce site</string>
+    <string name="restore_original">Rétablir l\'original</string>
+    <string name="translation_start_failed">Impossible de démarrer la traduction. Veuillez réessayer.</string>
+    <string name="translation_failed">Échec de la traduction. Veuillez réessayer plus tard.</string>
+    <string name="translation_paused">Traduction mise en pause après 5 échecs consécutifs de requêtes HTTP. Les tâches sont conservées ; appuyez sur \"Traduction\" pour continuer.</string>
+    <string name="open_translation_settings">Ouvrir les paramètres de traduction</string>
+    <string name="translation_settings">Paramètres de traduction</string>
+    <string name="translation_invalid_response">Réponse non valide du fournisseur de traduction</string>
+    <string name="translation_provider_test_idle">Tester la connexion au fournisseur de traduction</string>
+    <string name="translation_provider_test_testing">Test de la connexion au fournisseur de traduction</string>
+    <string name="translation_provider_test_success">Le fournisseur de traduction est disponible ; appuyez pour refaire le test</string>
+    <string name="translation_provider_test_error">Le fournisseur de traduction est indisponible ; appuyez pour refaire le test</string>
+    <string name="translation_loading">Traduction du contenu actuel</string>
+    <string name="translation_complete">Contenu actuel traduit</string>
+    <string name="translation_display_mode">Mode d\'affichage</string>
+    <string name="translation_only">Traduction uniquement</string>
+    <string name="translation_bilingual">Bilingue</string>
+    <string name="expand_folder">Déplier %1$s</string>
+    <string name="collapse_folder">Replier %1$s</string>
     <string name="preview">Prévisualiser</string>
     <string name="page_info">Informations sur la page</string>
     <string name="page_info_title">Titre :</string>
@@ -238,6 +817,7 @@
     <string name="import_data">Importer les données</string>
     <string name="import_data_failed">Echec de l\'import des données !</string>
     <string name="import_data_succeeded">Import des données réussi !</string>
+    <string name="import_data_encrypted_skipped_wrong_password">Mot de passe incorrect. L\'importation des données chiffrées a été ignorée.</string>
     <string name="export_data">Exporter les données</string>
     <string name="export_data_to">Export des données vers : %1$s</string>
     <string name="always_restore">Toujours restaurer</string>
@@ -246,8 +826,260 @@
     <string name="data_file">DataExport</string>
     <string name="bookmarks_data_to_long">Les données de favoris sont trop volumineuses, mais les autres données vont être envoyées normalement. Continuer ?</string>
     <string name="restore_tabs_hint_settings">Les onglets ne seront pas restaurés quand vous êtes en \"Mode Incognito\".</string>
+    <string name="web_page_debug">Activer le débogage des pages web</string>
+    <string name="web_page_debug_info">Vous pouvez maintenant connecter votre téléphone à l\'ordinateur, puis déboguer la page web avec Chrome (PC) via \"chrome://inspect\". N\'oubliez pas d\'activer d\'abord le débogage USB dans le menu : Plus d\'outils > Outils de développement.</string>
+    <string name="re_download">Télécharger à nouveau</string>
+    <string name="copy_download_link">Copier le lien de téléchargement</string>
+    <string name="download_failed">Échec du téléchargement</string>
+    <string name="view">Afficher</string>
+    <string name="confirm_delete_downloading_task">Le fichier téléchargé sera aussi supprimé. Voulez-vous continuer ?</string>
+    <string name="confirm_delete_downloaded_task">Supprimer cette tâche de téléchargement ?</string>
+    <string name="delete_downloaded_file">Y compris le fichier téléchargé</string>
+    <string name="popup_blocked">Fenêtre pop-up bloquée</string>
+    <string name="allow_popup">Autoriser une fois</string>
+    <string name="system_download_manager">Gestionnaire de téléchargements du système</string>
+    <string name="play_with">Lire avec&#8230;</string>
+    <string name="show_sniffer_btn_automatically">Afficher automatiquement le bouton du renifleur</string>
+    <string name="open_file_failed">Impossible de trouver une application associée pour ouvrir le fichier</string>
+    <string name="cloud_data_server">Serveur de données cloud</string>
+    <string name="chinese_server">Chinois</string>
+    <string name="global_server">Mondial</string>
+    <string name="switch_cloud_server">Les données de ces serveurs ne sont pas synchronisées. Vous devrez vous reconnecter.</string>
+    <string name="delete_bookmark_folder">Le dossier %1$s et les favoris qu\'il contient seront supprimés.</string>
+    <string name="new_item">Nouveau</string>
     <string name="rule_blocked">Bloqué: %1$s\nactualiser pour prendre en compte le paramètre.</string>
     <string name="rule_unblocked">Débloqué: %1$s\n pour prendre en compte le paramètre.</string>
+    <string name="block_3rd_party_cookies">Bloquer les cookies tiers</string>
+    <string name="enable_site_conf">Activer la configuration du site pour %1$s</string>
+    <string name="site_conf">Configuration du site</string>
+    <string name="ui_simple_top">Barre d\'actions en haut</string>
+    <string name="ui_simple_bottom">Barre d\'actions en bas</string>
+    <string name="file_does_not_exist">Le fichier n\'existe pas</string>
+    <string name="message_from">Message de %1$s</string>
+    <string name="filter_subscriptions">Abonnements aux filtres</string>
+    <string name="filter_subscriptions_description">S\'abonner aux listes de filtres Adblock Plus</string>
+    <string name="filter_subscription_exists">Cet abonnement aux filtres existe déjà.</string>
+    <string name="custom_filters">Filtres personnalisés</string>
+    <string name="custom_filters_description">Y compris les filtres personnalisés et les annonces marquées</string>
+    <string name="custom_filter">Filtre personnalisé</string>
+    <string name="add_filter_subscription">Ajouter un abonnement aux filtres</string>
+    <string name="edit_filter_subscription">Modifier l\'abonnement aux filtres</string>
+    <string name="update_filter_subscriptions_completed">Mise à jour des abonnements aux filtres terminée.</string>
+    <string name="has_not_been_updated">jamais mis à jour</string>
+    <string name="just_now">à l\'instant</string>
+    <string name="url_is_invalid">L\'URL n\'est pas valide.</string>
+    <string name="simple_guide_of_writing_rule">Via prend en charge presque tous les filtres Adblock Plus.
+        \nVous pouvez bloquer les requêtes de example.com avec un filtre comme :
+        \n||example.com^ (ou simplement : example.com)
+        \n\nLes caractères génériques sont acceptés, par exemple :
+        \n||example.com/js/ads_*.js
+        \n\nPour les éléments d\'une page web, utilisez un filtre comme :
+        \nexample.com###ad
+        \n\nVous pouvez débloquer certaines requêtes avec un filtre comme :
+        \n@@||example.com^</string>
+    <string name="help">Aide</string>
+    <string name="learn_more">En savoir plus</string>
+    <plurals name="filters">
+        <item quantity="one">%d filtre</item>
+        <item quantity="other">%d filtres</item>
+    </plurals>
+    <string name="updated_">mis à jour %1$s</string>
+    <string name="filter_subscription_info">%1$s, %2$s</string>
+    <string name="enable_built_in_filters">Activer les filtres intégrés</string>
+    <string name="enable_built_in_filters_description">Les filtres intégrés bloquent uniquement les annonces courantes</string>
+    <string name="update">Mettre à jour</string>
+    <string name="bookmarks_exported_successfully">Favoris exportés avec succès</string>
+    <string name="data_exported_successfully">Données exportées avec succès</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="terms_of_use">Conditions d\'utilisation</string>
+    <string name="welcome">Bienvenue</string>
+    <string name="agreement_short">Vous devez accepter toutes les conditions avant de commencer à utiliser notre service.</string>
+    <string name="agree_and_continue">Accepter</string>
+    <string name="disagree">Refuser</string>
+    <string name="exit">Quitter</string>
+    <string name="delete_account">Supprimer le compte</string>
+    <string name="delete_account_request_submitted">La demande de suppression du compte a été envoyée.</string>
+    <string name="delete_account_hint">Supprimer le compte du serveur</string>
+    <string name="delete_account_description">Après l\'envoi de la demande de suppression, le compte sera déconnecté et un délai d\'attente de 15 jours commencera. Si vous vous reconnectez au compte et envoyez des données pendant ce délai, votre demande de suppression sera annulée. À l\'expiration du délai, le compte et les données associées seront entièrement supprimés du serveur.\nVeuillez saisir votre mot de passe pour envoyer la demande.</string>
+    <string name="confirm_to_delete">Confirmer la suppression</string>
+    <string name="select_all">Tout sélectionner</string>
+    <string name="open_source_licenses">Licences open source</string>
+    <string name="debugging_info">Informations de débogage</string>
+    <string name="join_qq_group">Rejoindre le groupe QQ</string>
+    <string name="join_telegram_group">Rejoindre le groupe Telegram</string>
+    <string name="follow_me_on_twitter">Me suivre sur Twitter</string>
+    <string name="follow_me_on_weibo">Me suivre sur Weibo</string>
+    <string name="paste_and_go">Coller et ouvrir</string>
+    <string name="night_filter_for_web_contents">Filtre de nuit pour le contenu web</string>
+    <string name="force_dark_mode_for_web_contents">Forcer le mode sombre pour le contenu web</string>
+    <string name="force_dark_mode_for_web_contents_description">Une fois cette option activée, les pages web seront assombries de force, ce qui peut perturber le fonctionnement de certaines pages.</string>
+    <string name="require_javascript_enabled">Cette option prend effet si JavaScript est activé.</string>
+    <string name="keyboard_shortcuts">Raccourcis clavier</string>
+    <string name="export_data_description">Exporter les favoris, les paramètres, les scripts et les filtres d\'annonces</string>
+    <string name="language">Langue</string>
+    <string name="restart_to_take_effect">Ce changement prendra effet à la prochaine ouverture de l\'application. Voulez-vous la redémarrer maintenant pour l\'appliquer immédiatement ?</string>
+    <string name="more">Plus</string>
+    <string name="sort_order">Ordre de tri</string>
+    <string name="sort_by_oldest_first">Plus anciens d\'abord</string>
+    <string name="sort_by_newest_first">Plus récents d\'abord</string>
+    <string name="sort_by_alphabetical_order">Ordre alphabétique</string>
+    <string name="select_folder">Sélectionner un dossier</string>
+    <string name="move">Déplacer</string>
+    <string name="done">Terminé</string>
+    <string name="root_folder">Dossier racine</string>
+    <string name="delete_item">%1$s sera supprimé.</string>
+    <string name="clear_debug_logs">Les journaux de débogage seront effacés.</string>
+    <string name="password_will_be_deleted">Le mot de passe enregistré pour %2$s sur %1$s sera supprimé.</string>
+    <string name="no_username">Aucun nom d\'utilisateur</string>
+    <string name="item_has_been_deleted">\"%1$s\" a été supprimé</string>
+    <string name="undo">Annuler</string>
+    <string name="opened_in_background">Nouvel onglet ouvert en arrière-plan</string>
+    <string name="bookmark_added">Favori ajouté</string>
+    <string name="confirm_allow_website_to_open_app">Autoriser le site web à ouvrir %1$s ?</string>
+    <string name="width">Largeur</string>
+    <string name="height">Hauteur</string>
+    <string name="corner_radius">Rayon des angles</string>
+    <string name="adaptive">Adaptatif</string>
+    <string name="favorites">Favoris</string>
+    <string name="skin_search_bar">Barre de recherche</string>
+    <string name="stroke_width">Épaisseur de la bordure</string>
+    <string name="stroke_opacity">Opacité de la bordure</string>
+    <string name="opacity">Opacité</string>
+    <string name="font_style">Style de police</string>
+    <string name="bold">Gras</string>
+    <string name="italics">Italique</string>
+    <string name="clear_website_icon_cache">Vider le cache des icônes de sites web</string>
+    <string name="clear_website_icon_cache_description">Toutes les icônes des favoris de la page d\'accueil seront effacées. Chaque icône sera téléchargée à nouveau lors de votre prochaine visite sur le site web correspondant.</string>
+    <string name="favorite_icon">Icône d\'un favori</string>
+    <string name="save">Enregistrer</string>
+    <string name="reset_menu">Le menu par défaut sera restauré.</string>
+    <string name="reset_context_menu">Le menu contextuel par défaut sera restauré.</string>
+    <string name="reset_to_default_settings">Rétablir les paramètres par défaut</string>
+    <string name="manage_favorites">Gestionnaire de favoris</string>
+    <string name="check_for_updates">Rechercher des mises à jour</string>
+    <string name="checking_for_updates">Recherche de mises à jour</string>
+    <string name="latest_version_already_installed">La dernière version est déjà installée</string>
+    <string name="new_version_available">Nouvelle version disponible</string>
+    <string name="download_file">Télécharger</string>
+    <string name="delete_hint">Supprimer (%1$d)</string>
+    <string name="follow_system_dark_mode_on">Le suivi du mode sombre du système est activé</string>
+    <string name="scoped_search">Rechercher %1$s</string>
+    <string name="add_shortcut">Ajouter un raccourci</string>
+    <string name="need_shortcut_permission">Autorisation refusée. Veuillez aller dans les paramètres et activer l\'autorisation \"Créer des raccourcis sur l\'écran d\'accueil\" pour cette application.</string>
+    <string name="create_shortcut_successfully">Raccourci vers %1$s créé avec succès</string>
+    <string name="update_shortcut_successfully">Raccourci vers %1$s mis à jour avec succès</string>
+    <string name="today">Aujourd\'hui</string>
+    <string name="yesterday">Hier</string>
+    <string name="same_year_date_format">EEE dd MMM</string>
+    <string name="default_date_format">EEE dd MMM yyyy</string>
+    <string name="view_certificate">Afficher le certificat</string>
+    <string name="certificate_info">Informations sur le certificat</string>
+    <string name="certificate_detail"><![CDATA[
+        <b>ÉMIS POUR</b><br />
+        <b>Nom commun (CN)</b><br />
+        %1$s
+        <br /><b>Organisation (O)</b><br />
+        %2$s
+        <br /><b>Unité d\'organisation (OU)</b><br />
+        %3$s
+        <br /><br /><b>ÉMIS PAR</b><br />
+        <b>Nom commun (CN)</b><br />
+        %4$s
+        <br /><b>Organisation (O)</b><br />
+        %5$s
+        <br /><br /><b>PÉRIODE DE VALIDITÉ</b><br />
+        <b>Émis le</b><br />
+        %6$s
+        <br /><b>Expire le</b><br />
+        %7$s
+        <br />
+    ]]></string>
+    <string name="no_certificate">Le site web n\'a pas de certificat.</string>
+    <string name="site_conf_enabled">Configuration du site (activée)</string>
+    <string name="do_not_sell_or_share">Ne pas vendre ni partager mes données</string>
+    <string name="do_not_sell_or_share_description">Demander au site web de ne pas vendre ni partager mes données afin de protéger ma vie privée (expérimental)</string>
+    <string name="email_me">M\'envoyer un e-mail</string>
+    <string name="scan_qr_code">Scanner un QR code</string>
+    <string name="scan_qr_code_from_image">Scanner un QR code depuis une image</string>
+    <string name="switch_flash">Activer/désactiver le flash</string>
+    <string name="qr_code_scan_result">Résultat du scan du QR code</string>
+    <string name="qr_code_not_detected">Aucun QR code détecté</string>
+    <string name="save_qr_code_successfully">Le QR code a été enregistré dans la galerie</string>
+    <string name="description_with_number">%1$s (%2$d)</string>
+    <string name="last_hour">La dernière heure</string>
+    <string name="today_and_yesterday">Aujourd\'hui et hier</string>
+    <string name="last_seven_days">Les 7 derniers jours</string>
+    <string name="all_time">Toute la période</string>
+    <string name="history_will_be_cleared">L\'historique de navigation de %1$s sera effacé.</string>
+    <string name="save_as_pdf">Enregistrer au format PDF</string>
+    <string name="export">Exporter</string>
+    <string name="export_successfully">Exportation réussie</string>
+    <string name="stop_loading_description">Via a empêché le chargement de la page suivante :</string>
+    <string name="stop_loading_reason">En raison du filtre suivant :</string>
+    <string name="continue_loading">Poursuivre le chargement</string>
+    <string name="ask_to_allow_webpage_to_copy_text">Voulez-vous vraiment copier du texte depuis %DOMAIN% ?</string>
+    <string name="deny">Refuser</string>
+    <string name="search_bar_style">Style de la barre</string>
+    <string name="search_bar_style_line">Ligne</string>
+    <string name="search_bar_style_rectangle">Rectangle</string>
+    <string name="favorites_icon_style">Style des icônes</string>
+    <string name="favorites_icon_style_icon_first">Icône en premier</string>
+    <string name="favorites_icon_color">Couleur des icônes</string>
+    <string name="favorites_icon_color_colorful">Coloré</string>
+    <string name="search_location">Emplacement de la recherche</string>
+    <string name="address_bar">Barre d\'adresse</string>
+    <string name="search_bar_effect">Effet de la barre</string>
+    <string name="search_bar_effect_blur">Flou</string>
+    <string name="transparent">Transparent</string>
+    <string name="search_part">Partie recherche</string>
+    <string name="hide">Masquer</string>
+    <string name="show">Afficher</string>
+    <string name="background_color">Couleur</string>
+    <string name="image">Image</string>
+    <string name="favorites_clear_icons">Effacer les icônes</string>
+    <string name="theme_color">Couleur du thème</string>
+    <string name="theme_color_dark">Sombre</string>
+    <string name="theme_color_light">Clair</string>
+    <string name="processing_blob_data">Traitement des données Blob…</string>
+    <string name="blob_download_error">%1$s (B%2$02d)</string>
+    <string name="blob_error_unknown">Échec du téléchargement du Blob</string>
+    <string name="blob_error_source">Impossible de télécharger depuis la page source</string>
+    <string name="blob_error_fetch">Impossible de récupérer les données du Blob</string>
+    <string name="blob_error_read">Impossible de lire les données du Blob</string>
+    <string name="blob_error_timeout">Le délai de transfert des données du Blob a expiré</string>
+    <string name="blob_error_interrupted">La page a changé ; téléchargement du Blob interrompu</string>
+    <string name="blob_error_cache">Impossible de traiter le fichier de cache du Blob</string>
+    <string name="blob_error_data">Données de transfert du Blob non valides</string>
+    <string name="tineye">TinEye</string>
+    <string name="login_username">Nom d\'utilisateur (le compte sera créé s\'il n\'existe pas)</string>
+    <string name="read_and_agree">Veuillez lire et accepter %1$s et %2$s</string>
+    <string name="wechat_official_account">Compte officiel WeChat</string>
+    <string name="notification_channel_downloads">Téléchargements</string>
+    <string name="notification_channel_foreground">Notification de premier plan</string>
+    <string name="download_progress">%1$s/%2$s</string>
+    <string name="download_progress_indeterminate">%1$s</string>
+    <string name="download_status_paused">En pause</string>
+    <string name="download_action_pause">Pause</string>
+    <string name="download_action_resume">Reprendre</string>
+    <string name="app_downloading_files">Via télécharge des fichiers</string>
+    <string name="app_downloading_files_subtitle">Appuyez pour voir les téléchargements</string>
+    <string name="built_in_download_manager">Gestionnaire de téléchargements intégré</string>
+    <string name="deselect_all">Tout désélectionner</string>
+    <string name="confirm_delete_selected_download_tasks">Supprimer ces tâches de téléchargement (%1$d au total) ?</string>
+    <string name="file_name">Nom du fichier</string>
+    <string name="rename">Renommer</string>
+    <string name="re_download_description">Le fichier existant sera supprimé et %1$s sera téléchargé à nouveau.</string>
+    <string name="share_image">Partager l\'image</string>
+    <string name="copy_image">Copier l\'image</string>
+    <string name="confirm_proceed_with_insecure_connection">La connexion à %1$s n\'est pas sécurisée :\n%2$s\nPoursuivre quand même ?</string>
+    <string name="ssl_warning_dont_ask_again">Ne plus demander pendant cette session de navigation</string>
+    <string name="ssl_warning_certificate_untrusted">Le certificat n\'est pas approuvé</string>
+    <string name="ssl_warning_certificate_date_invalid">La date du certificat n\'est pas valide</string>
+    <string name="ssl_warning_certificate_expired">Le certificat a expiré</string>
+    <string name="ssl_warning_certificate_domain_mismatch">Le domaine du certificat ne correspond pas à celui du site</string>
+    <string name="ssl_warning_certificate_invalid">Le certificat n\'est pas valide</string>
+    <string name="ssl_warning_certificate_not_yet_valid">Le certificat n\'est pas encore valide</string>
+    <string name="the_site">Le site</string>
     <string name="ok">OK</string>
     <string name="cancel">Annuler</string>
     <string name="copy">Copier</string>
