@@ -125,14 +125,6 @@
     <string name="color_mode">Renk modu</string>
     <string name="confirm_proceed">Devam etmek istediğinize emin misiniz?</string>
     <string name="settings_cloud">Hesap</string>
-    <string name="user">Giriş yap / Kayıt ol</string>
-    <string name="user_syns">Eşitle</string>
-    <string name="user_update">Yükle</string>
-    <string name="wrong_password">Hatalı şifre.</string>
-    <string name="sign_up_success">Kayıt başarılı</string>
-    <string name="server_error">Hizmet kullanılamıyor.</string>
-    <string name="upload_success">Yükleme tamamlandı</string>
-    <string name="log_out">Çıkış yapılsın mı?</string>
     <string name="crash_restart">Yeniden başlat</string>
     <string name="crash_close">Kapat</string>
     <string name="ui_mode">Araç çubuğu arayüz modu</string>
@@ -161,8 +153,6 @@
     <string name="conn_timeout">Bağlantı zaman aşımına uğradı</string>
     <string name="already_default">Zaten varsayılan olarak ayarlandı</string>
     <string name="set_to_default">%1$s bağlantısını açtıktan sonra varsayılan olarak ayarlanacak. Bağlantıyı açmak için lütfen Via\'yı seçin.</string>
-    <string name="sync_prompt">Mevcut yerel yer işaretleriniz ve ayarlarınız üzerine yazılacak. Devam edilsin mi?</string>
-    <string name="upload_prompt">Mevcut yerel yer işaretleriniz ve ayarlarınız yüklenecek. Devam edilsin mi?</string>
     <string name="none">Yok</string>
     <string name="check_permission">%1$s izni gerekiyor. Ayarlar açılsın mı?</string>
     <string name="restore_tabs_hint">Son oturumdaki kapatılmamış sekmeler geri yüklensin mi?</string>
@@ -230,7 +220,6 @@
     <string name="ask_first">Önce sor</string>
     <string name="disable_restore">Geri yükleme</string>
     <string name="data_file">Veri dışa aktarımı</string>
-    <string name="bookmarks_data_to_long">Yer işareti verileri yüklenemeyecek kadar büyük, ancak diğer veriler normal yüklenecek. Devam edilsin mi?</string>
     <string name="restore_tabs_hint_settings">\"Gizli mod\"dayken sekmeler geri yüklenmez.</string>
     <string name="web_page_debug">Web sayfası hata ayıklamayı etkinleştir</string>
     <string name="web_page_debug_info">Telefonunuzu bilgisayara bağlayıp Chrome (PC) üzerinden \"chrome://inspect\" ile web sayfasında hata ayıklayabilirsiniz. Önce Diğer Araçlar &gt; Geliştirici Araçları menüsünden USB Hata Ayıklama\'yı açmayı unutmayın.</string>
@@ -247,10 +236,8 @@
     <string name="play_with">Şununla oynat&#8230;</string>
     <string name="show_sniffer_btn_automatically">Yakalayıcı düğmesini otomatik göster</string>
     <string name="open_file_failed">Dosyayı açacak uygulama bulunamadı</string>
-    <string name="cloud_data_server">Bulut veri sunucusu</string>
-    <string name="chinese_server">Çin</string>
-    <string name="global_server">Global</string>
-    <string name="switch_cloud_server">Sunucuların verileri eşitlenmez. Tekrar giriş yapmanız gerekecek.</string>
+    <string name="chinese_server">Çin sunucusu</string>
+    <string name="global_server">Küresel sunucu</string>
     <string name="delete_bookmark_folder">%1$s klasörü ve içindeki yer işaretleri silinecek.</string>
     <string name="new_item">Yeni</string>
     <string name="rule_blocked">Engellendi: %1$s\nEtkili olması için yenileyin.</string>
@@ -304,18 +291,11 @@
     <string name="agree_and_continue">Kabul et</string>
     <string name="disagree">Reddet</string>
     <string name="exit">Çıkış</string>
-    <string name="delete_account">Hesabı sil</string>
-    <string name="delete_account_request_submitted">Hesap silme isteği gönderildi.</string>
-    <string name="delete_account_hint">Hesabı sunucudan sil</string>
-    <string name="delete_account_description">Silme isteği gönderildikten sonra oturum kapatılır ve 15 günlük bekleme süresi başlar. Bekleme süresi içinde tekrar giriş yapıp veri yüklerseniz silme isteği iptal edilir. Süre dolduğunda hesap ve ilgili veriler sunucudan tamamen silinir.\nİsteği göndermek için lütfen şifrenizi girin.</string>
-    <string name="confirm_to_delete">Silmeyi onayla</string>
     <string name="select_all">Tümünü seç</string>
     <string name="open_source_licenses">Açık kaynak lisansları</string>
     <string name="debugging_info">Hata ayıklama bilgisi</string>
     <string name="join_qq_group">QQ grubuna katıl</string>
     <string name="join_telegram_group">Telegram grubuna katıl</string>
-    <string name="follow_me_on_twitter">Twitter\'da takip et</string>
-    <string name="follow_me_on_weibo">Weibo\'da takip et</string>
     <string name="paste_and_go">Yapıştır ve git</string>
     <string name="night_filter_for_web_contents">Web içeriği için gece filtresi</string>
     <string name="force_dark_mode_for_web_contents">Web içeriğini karanlık moda zorla</string>
@@ -359,9 +339,6 @@
     <string name="reset_to_default_settings">Varsayılan ayarlara sıfırla</string>
     <string name="manage_favorites">Favori yöneticisi</string>
     <string name="check_for_updates">Güncellemeleri denetle</string>
-    <string name="checking_for_updates">Güncellemeler denetleniyor</string>
-    <string name="latest_version_already_installed">En son sürüm zaten yüklü</string>
-    <string name="new_version_available">Yeni sürüm mevcut</string>
     <string name="download_file">İndir</string>
     <string name="delete_hint">Sil (%1$d)</string>
     <string name="follow_system_dark_mode_on">Sistem karanlık modunu izle açık</string>
@@ -454,8 +431,6 @@
     <string name="blob_error_cache">Blob önbellek dosyası işlenemiyor</string>
     <string name="blob_error_data">Geçersiz Blob aktarım verisi</string>
     <string name="tineye">TinEye</string>
-    <string name="login_username">Kullanıcı adı (yoksa hesap oluşturulur)</string>
-    <string name="read_and_agree">Lütfen %1$s ve %2$s belgelerini okuyup kabul edin</string>
     <string name="wechat_official_account">WeChat resmi hesabı</string>
     <string name="notification_channel_downloads">İndirme içerikleri</string>
     <string name="notification_channel_foreground">Ön plan bildirimi</string>
@@ -596,7 +571,6 @@
     <string name="keep">Tut</string>
     <string name="folder_with_name">%1$s klasörü</string>
     <string name="splash_agreement">Via\'yı kullanarak %1$s ve %2$s belgelerini kabul etmiş olursunuz.</string>
-    <string name="feedback">Geri bildirim</string>
     <string name="view_cookies">Çerezleri görüntüle</string>
     <string name="cookies_for_site">%1$s çerezleri</string>
     <string name="no_cookies">Çerez yok.</string>
@@ -609,7 +583,6 @@
     <string name="search_suggestions_description">Adres çubuğunu kullanırken öner:</string>
     <string name="open_tabs">Açık sekmeler</string>
     <string name="fill_in_text">Metni doldur</string>
-    <string name="directory_name">Klasör adı (varsayılan için boş bırakın)</string>
     <string name="default_location">Varsayılan konum</string>
     <string name="choose_folder">Klasör seç…</string>
     <string name="permission_denied">İzin verilmedi</string>
@@ -994,7 +967,6 @@
     <string name="oops">Hay aksi</string>
     <string name="disable_custom_tabs">Özel Sekmeleri devre dışı bırak</string>
     <string name="disable_custom_tabs_description">Üçüncü taraf uygulamalar bağlantıları Özel Sekmeler ile açtığında yönlendirme sayfasını atla</string>
-    <string name="open_file_no_available_options">Dosyayı açacak seçenek yok.</string>
     <string name="open_option_pdf_preview">PDF önizleme</string>
     <string name="image_saved_to_gallery">Görsel galeriye kaydedildi</string>
     <string name="download_image">Görseli indir</string>
@@ -1012,8 +984,7 @@
     <string name="site_conf_exists">%1$s için site yapılandırması zaten var.</string>
     <string name="disable_predictive_back_gesture">Tahmini geri hareketini devre dışı bırak</string>
     <string name="fab_settings_title">Yüzen düğme</string>
-    <string name="fab_actions_summary">Yukarı: %1$s\nAşağı: %2$s\nSol: %3$s\nSağ: %4$s</string>
-    <string name="fab_preview_hint">Hareket atamak için yüzen düğmeyi yukarı, aşağı, sola veya sağa sürükleyin</string>
+    <string name="fab_preview_hint">Eylemi değiştirmek için simgeye dokunun</string>
     <string name="operation_show_tabs_panel">Sekme panelini göster</string>
     <string name="select_text">Metin seç</string>
     <string name="translate_panel_title">Web sayfasını çevir</string>

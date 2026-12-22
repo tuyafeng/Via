@@ -89,29 +89,12 @@
     <string name="sync_push_confirm">Are you sure you want to override remote data with local data?</string>
     <string name="sync_pull_description">Overwrite local data with remote data</string>
     <string name="sync_pull_confirm">Are you sure you want to override local data with remote data?</string>
-    <string name="user_syns">ユーザーデータの同期</string>
     <string name="settings_cloud">アカウント</string>
-    <string name="user">ログイン及び登録</string>
-    <string name="login_username">ユーザー名（登録していない場合は先に登録してください）</string>
-    <string name="read_and_agree">%1$s と %2$sを事前に確認してください</string>
-    <string name="user_update">サーバーにアップロード</string>
-    <string name="wrong_password">パスワードが間違っています</string>
-    <string name="sign_up_success">登録しました</string>
-    <string name="server_error">サーバーエラー</string>
-    <string name="upload_success">アップロード成功</string>
-    <string name="log_out">ログアウトしますか？</string>
-    <string name="cloud_data_server">クラウドデータサーバー</string>
-    <string name="chinese_server">中国</string>
-    <string name="global_server">グローバル</string>
-    <string name="switch_cloud_server">このサーバーではデータの同期はされていません。再度ログインする必要があります。</string>
+    <string name="chinese_server">中国サーバー</string>
+    <string name="global_server">グローバルサーバー</string>
     <string name="new_item">新規作成</string>
     <string name="username">ユーザー名</string>
     <string name="password">パスワード</string>
-    <string name="delete_account">アカウントを削除する</string>
-    <string name="delete_account_request_submitted">アカウント削除のリクエストが送信されました</string>
-    <string name="delete_account_hint">サーバからアカウントを削除する</string>
-    <string name="delete_account_description">削除リクエストを送信すると、アカウントはログアウトされて15日間の猶予期間に入ります。その間に再度ログインすると削除リクエストはキャンセルされますが、ログインしない場合は猶予期間後にデータが削除されます。\nリクエストを送信するにはパスワードを入力してください。</string>
-    <string name="confirm_to_delete">削除の確認</string>
 
     <!-- 設定｜一般｜ユーザーエージェント -->
     <string name="agent">ユーザーエージェント</string>
@@ -541,10 +524,8 @@
     <string name="settings_about">Via について</string>
     <string name="join_telegram_group">Telegramグループに参加する</string>
     <string name="email_me">メールを送る</string>
-    <string name="follow_me_on_twitter">Twitterをフォローする</string>
     <string name="debugging_info">デバッグ情報</string>
     <string name="join_qq_group">QQグループに参加する</string>
-　　 <string name="follow_me_on_weibo">Weiboをフォローする</string>
     <string name="help_us_translate">翻訳に協力する・不具合報告 (GitHub)</string>
     <string name="terms_of_use">利用規約（英語）</string>
     <string name="privacy_policy">プライバシーポリシー（英語）</string>
@@ -630,7 +611,6 @@
     <string name="form_resubmission">フォームの再送</string>
     <string name="confirm_form_resubmission">再送信しますか？</string>
     <string name="refuse">いいえ</string>
-    <string name="bookmarks_data_to_long">ブックマークデータのサイズが大きすぎるため、アップロードできません。その他のデータはアップロードされます。続けますか？</string>
     <string name="restore_tabs_hint_settings">シークレットモードになったため、タブは復元されません。</string>
     <string name="incognito_on">シークレットモードを使用中です</string>
     <string name="incognito_off">シークレットモードを解除しました</string>
@@ -755,8 +735,6 @@
     <string name="conn_timeout">接続がタイムアウトしました</string>
     <string name="already_default">デフォルトのブラウザに設定されています</string>
     <string name="set_to_default">設定を適用するには Via で %1$s を開いてください</string>
-    <string name="sync_prompt">ブックマークと設定を上書きしますか？</string>
-    <string name="upload_prompt">ブックマークと設定をアップロードしますか？</string>
     <string name="sougou">sougou</string>
     <string name="restore_tabs_hint">前回閉じたタブを開きますか？</string>
     <string name="check_permission">%1$s — 権限へのアクセス許可が必要です。</string>

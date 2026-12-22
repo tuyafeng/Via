@@ -122,15 +122,7 @@
     <string name="color_mode">रंग मोड</string>
     <string name="confirm_proceed">के तपाइँ अगाडि बढ्न निश्चित हुनुहुन्छ?</string>
     <string name="settings_cloud">खाता</string>
-    <string name="user">लग इन गर्नुहोस् / साइन अप गर्नुहोस्</string>
-    <string name="user_syns">सिnc्क गर्नुहोस्</string>
-    <string name="user_update">अपलोड गर्नुहोस्</string>
-    <string name="wrong_password">गलत पासवर्ड।</string>
-    <string name="sign_up_success">साइन अप सफल</string>
-    <string name="server_error">सेवा अनुपलब्ध।</string>
     <string name="sync_completed">सिंक पूर्ण भयो</string>
-    <string name="upload_success">अपलोड सम्पन्न भयो</string>
-    <string name="log_out">बाहिर निस्कनु?</string>
     <string name="crash_restart">फेरि शुरु गर्नु</string>
     <string name="crash_close">बन्द</string>
     <string name="ui_mode">उपकरण पट्टी UI मोड</string>
@@ -159,8 +151,6 @@
     <string name="conn_timeout">जडानको समय सकियो</string>
     <string name="already_default">यो पहिले नै पूर्वनिर्धारितको रूपमा सेट गरिएको छ</string>
     <string name="set_to_default">यो लिंक%1$s खोले पछि पूर्वनिर्धारित रूपमा सेट हुनेछ। लिंक खोल्न कृपया Via चयन गर्नुहोस्।</string>
-    <string name="sync_prompt">तपाईंको हालको स्थानीय बुकमार्क र सेटिंग्स अधिलेखन हुनेछ। जारी राख्नु हुन्छ?</string>
-    <string name="upload_prompt">तपाईंको हालको स्थानीय बुकमार्क र सेटिंग्स अपलोड हुनेछ। जारी राख्नु हुन्छ?</string>
     <string name="none">कुनै पनि होईन</string>
     <string name="check_permission">%1$s — अनुमति अस्वीकृत। के तपाइँ यसलाई अब सेटि inहरूमा सेट गर्न चाहानुहुन्छ?</string>
     <string name="restore_tabs_hint">के तपाईं अन्तिम सत्रबाट बन्द नगरिएका ट्याबहरू पूर्वावस्थामा ल्याउन चाहनुहुन्छ?</string>
@@ -228,7 +218,6 @@
     <string name="ask_first">पहिले सोध्नुहोस्</string>
     <string name="disable_restore">पुनर्स्थापना नगर्नुहोस्</string>
     <string name="data_file">डाटा निर्यात</string>
-    <string name="bookmarks_data_to_long">बुकमार्क डेटा अपलोड गर्न धेरै ठूलो छ, तर अन्य डाटा सामान्यतया अपलोड हुनेछ। जारी राख्नु हुन्छ?</string>
     <string name="restore_tabs_hint_settings">तपाईं incognito ट्याबहरू पुनर्स्थापित हुनेछैन।</string>
     <string name="web_page_debug">वेब पृष्ठ डिबगिंग सक्षम गर्नुहोस्</string>
     <string name="web_page_debug_info">अब तपाइँ तपाइँको फोनलाई कम्प्युटरमा जडान गर्न सक्नुहुन्छ, तब वेब पृष्ठलाई क्रोम (पीसी) को साथ \ "क्रोम://इन्स्पेक्ट\" प्रयोग गरेर डिबग गर्न सक्नुहुन्छ। याद गर्नुहोस् पहिले USB डिबगिंग सक्षम गर्न मेनूमा: अधिक उपकरणहरू&gt; विकासकर्ता उपकरणहरू।</string>
@@ -245,10 +234,8 @@
     <string name="play_with">यससँग खेल्नुहोस्…</string>
     <string name="show_sniffer_btn_automatically">स्निफर बटन स्वचालित रूपमा देखाउनुहोस्</string>
     <string name="open_file_failed">फाइल खोल्नको लागि सम्बन्धित अनुप्रयोग फेला पार्न असमर्थ</string>
-    <string name="cloud_data_server">क्लाउड डाटा सर्भर</string>
-    <string name="chinese_server">चीनियाँ</string>
-    <string name="global_server">ग्लोबल</string>
-    <string name="switch_cloud_server">यी सर्वरहरूको डाटा समिकरण गरिएको छैन। तपाईले पुन: लग ईन गर्नु पर्छ।</string>
+    <string name="chinese_server">चीनको सर्भर</string>
+    <string name="global_server">विश्वव्यापी सर्भर</string>
     <string name="delete_bookmark_folder">यसले %1$s फोल्डर र यसभित्रका बुकमार्कहरू मेटाउनेछ।</string>
     <string name="new_item">नयाँ</string>
     <string name="rule_blocked">रोकिएको: %1$s \n प्रभाव लिनको लागि ताजा गर्नुहोस्।</string>
@@ -293,11 +280,6 @@
     <string name="agree_and_continue">सहमत हुनुहोस् र जारी राख्नुहोस्</string>
     <string name="disagree">असहमत</string>
     <string name="exit">बाहिर निस्कनुहोस्</string>
-    <string name="delete_account">खाता मेटाउनुहोस्</string>
-    <string name="delete_account_request_submitted">खाता मेटाउने अनुरोध पेश गरिएको छ।</string>
-    <string name="delete_account_hint">सर्भरबाट खाता मेटाउनुहोस्</string>
-    <string name="delete_account_description">मेटाउने अनुरोध पेश गरेपछि, खाता लग आउट हुनेछ र 15-दिन मेटाउने प्रतीक्षा अवधि प्रविष्ट गर्दछ। लगआउट अवधिमा, यदि तपाईं फेरि खातामा लग इन गर्नुभयो र डाटा अपलोड गर्नुभयो भने, मेटाउने अनुरोध फिर्ता लिने छ। प्रतीक्षा अवधि समाप्त भएपछि, खाता र सम्बन्धित डाटा सर्वरबाट पूर्ण रूपले मेटिनेछ। submit n कृपया अनुरोध पेस गर्न तपाईंको पासवर्ड प्रविष्ट गर्नुहोस्।</string>
-    <string name="confirm_to_delete">मेट्न निश्चित गर्नुहोस्</string>
     <string name="ok">ठिक छ</string>
     <string name="cancel">रद्द गर्नुहोस्</string>
     <string name="copy">कपी गर्नुहोस्</string>

@@ -127,15 +127,7 @@
     <string name="color_mode">வண்ண முறை</string>
     <string name="confirm_proceed">தொடர சரியா?</string>
     <string name="settings_cloud">கணக்கு</string>
-    <string name="user">புகுபதிகை / பதிவு செய்தல்</string>
-    <string name="user_syns">ஒத்திசைவு</string>
-    <string name="user_update">பதிவேற்றவும்</string>
-    <string name="wrong_password">தவறான கடவுச்சொல்.</string>
-    <string name="sign_up_success">பதிவுபெறு வெற்றி</string>
-    <string name="server_error">சேவை கிடைக்கவில்லை.</string>
     <string name="sync_completed">ஒத்திசைவு முடிந்தது</string>
-    <string name="upload_success">பதிவேற்றம் முடிந்தது</string>
-    <string name="log_out">வெளியேறு?</string>
     <string name="crash_restart">மறுதொடக்கம்</string>
     <string name="crash_close">நெருக்கமான</string>
     <string name="ui_mode">கருவிப்பட்டி UI பயன்முறை</string>
@@ -175,8 +167,6 @@
 
     <string name="set_to_default">%1$s இணைப்பைத் திறந்த பிறகு இது இயல்புநிலையாக அமைக்கப்படும். இணைப்பைத் திறக்க Via என்பதைத் தேர்ந்தெடுக்கவும்.</string>
 
-    <string name="sync_prompt">உங்கள் தற்போதைய உள்ளூர் புக்மார்க்குகள் மற்றும் அமைப்புகள் மேலெழுதப்படும். தொடரவா?</string>
-    <string name="upload_prompt">உங்கள் தற்போதைய உள்ளூர் புக்மார்க்குகள் மற்றும் அமைப்புகள் பதிவேற்றப்படும். தொடரவா?</string>
     <string name="none">எதுவுமில்லை</string>
     <string name="check_permission">%1$s — அனுமதி மறுக்கப்பட்டது. இப்போது அதை அமைப்புகளில் அமைக்க விரும்புகிறீர்களா?</string>
     <string name="restore_tabs_hint">கடைசி அமர்விலிருந்து திறக்கப்படாத தாவல்களை மீட்டமைக்க விரும்புகிறீர்களா?</string>
@@ -245,7 +235,6 @@
     <string name="ask_first">முதலில் கேளுங்கள்</string>
     <string name="disable_restore">மீட்டெடுக்க வேண்டாம்</string>
     <string name="data_file">தரவு ஏற்றுமதி</string>
-    <string name="bookmarks_data_to_long">புக்மார்க்குகளின் தரவு பதிவேற்ற முடியாத அளவுக்கு பெரியது, ஆனால் பிற தரவு பொதுவாக பதிவேற்றப்படும். தொடரவா?</string>
     <string name="restore_tabs_hint_settings">நீங்கள் \"மறைநிலை பயன்முறையில்\" இருக்கும்போது தாவல்கள் மீட்டமைக்கப்படாது.</string>
     <string name="web_page_debug">வலைப்பக்க பிழைத்திருத்தத்தை இயக்கு</string>
     <string name="web_page_debug_info">இப்போது நீங்கள் உங்கள் தொலைபேசியை கணினியுடன் இணைக்கலாம், பின்னர் \"chrome://inspect\" ஐப் பயன்படுத்தி வலைப்பக்கத்தை Chrome (PC) உடன் பிழைத்திருத்தலாம். மெனுவில் முதலில் யூ.எஸ்.பி பிழைத்திருத்தத்தை இயக்க நினைவில் கொள்க: கூடுதல் கருவிகள்> டெவலப்பர் கருவிகள்.</string>
@@ -262,10 +251,8 @@
     <string name="play_with">&#8230; உடன் விளையாடு</string>
     <string name="show_sniffer_btn_automatically">ஸ்னிஃபர் பொத்தானை தானாகக் காட்டு</string>
     <string name="open_file_failed">கோப்பைத் திறக்க தொடர்புடைய பயன்பாட்டைக் கண்டுபிடிக்க முடியவில்லை</string>
-    <string name="cloud_data_server">கிளவுட் தரவு சேவையகம்</string>
-    <string name="chinese_server">சீன</string>
-    <string name="global_server">உலகளாவிய</string>
-    <string name="switch_cloud_server">இந்த சேவையகங்களின் தரவு ஒத்திசைக்கப்படவில்லை. நீங்கள் மீண்டும் உள்நுழைய வேண்டும்.</string>
+    <string name="chinese_server">சீனச் சேவையகம்</string>
+    <string name="global_server">உலகளாவிய சேவையகம்</string>
     <string name="delete_bookmark_folder">இதனால் %1$s கோப்புறையும் அதில் உள்ள புக்மார்க்குகளும் நீக்கப்படும்.</string>
     <string name="new_item">புதியது</string>
     <string name="rule_blocked">Blocked: %1$s\nநடைமுறைக்கு வர புதுப்பிக்கவும்.</string>
@@ -319,18 +306,11 @@
     <string name="agree_and_continue">ஒப்புக்கொண்டு தொடரவும்</string>
     <string name="disagree">கருத்து வேறுபாடு</string>
     <string name="exit">வெளியேறு</string>
-    <string name="delete_account">கணக்கை நீக்கு</string>
-    <string name="delete_account_request_submitted">கணக்கு நீக்குதல் கோரிக்கை சமர்ப்பிக்கப்பட்டுள்ளது.</string>
-    <string name="delete_account_hint">சேவையகத்திலிருந்து கணக்கை நீக்கு</string>
-    <string name="delete_account_description">நீக்குதல் கோரிக்கையைச் சமர்ப்பித்த பிறகு, கணக்கு வெளியேறி, 15 நாள் நீக்குதல் காத்திருப்பு காலத்தை உள்ளிடவும். வெளியேறுதல் காலத்தில், நீங்கள் மீண்டும் கணக்கில் உள்நுழைந்து தரவைப் பதிவேற்றினால், நீக்குதல் கோரிக்கை திரும்பப் பெறப்படும். காத்திருப்பு காலம் காலாவதியான பிறகு, கணக்கு மற்றும் தொடர்புடைய தரவு சேவையகத்திலிருந்து முற்றிலும் நீக்கப்படும்.\nகோரிக்கையைச் சமர்ப்பிக்க உங்கள் கடவுச்சொல்லை உள்ளிடவும்.</string>
-    <string name="confirm_to_delete">நீக்க உறுதிப்படுத்தவும்</string>
     <string name="select_all">அனைத்தையும் தேர்வுசெய்</string>
     <string name="open_source_licenses">திறந்த மூல உரிமங்கள்</string>
     <string name="debugging_info">பிழைத்திருத்த தகவல்</string>
     <string name="join_qq_group">QQ குழுவில் சேர்</string>
     <string name="join_telegram_group">டெலிகிராம் குழுவில் சேர்</string>
-    <string name="follow_me_on_twitter">என்னை ட்விட்டரில் பின்தொடருங்கள்</string>
-    <string name="follow_me_on_weibo">வெய்போவில் என்னைப் பின்தொடரவும்</string>
     <string name="paste_and_go">ஒட்டு &amp; போ</string>
     <string name="night_filter_for_web_contents">வலை உள்ளடக்கங்களுக்கான இரவு வடிப்பான்</string>
     <string name="force_dark_mode_for_web_contents">வலை உள்ளடக்கங்களுக்கு இருண்ட பயன்முறையை கட்டாயப்படுத்து</string>

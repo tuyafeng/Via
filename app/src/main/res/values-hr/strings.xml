@@ -126,15 +126,7 @@
     <string name="color_mode">Način Boje</string>
     <string name="confirm_proceed">Jeste li sigurni da želite ovo učiniti?</string>
     <string name="settings_cloud">Račun</string>
-    <string name="user">Prijavi se/Registriraj se</string>
-    <string name="user_syns">Sinkroniziraj</string>
-    <string name="user_update">Prenesi</string>
-    <string name="wrong_password">Pogrešna Lozinka</string>
-    <string name="sign_up_success">Registracija uspješna</string>
-    <string name="server_error">Usluga nedostupna</string>
     <string name="sync_completed">Sinkronizirano</string>
-    <string name="upload_success">Prijenos Uspješan</string>
-    <string name="log_out">Odjavi se?</string>
     <string name="crash_restart">Ponovno pokreni</string>
     <string name="crash_close">Zatvori</string>
     <string name="ui_mode">Operation Bar UI Način</string>
@@ -174,7 +166,6 @@
 
     <string name="set_to_default">Nakon otvaranja poveznice(%1$s), bit će postavljeno zadano. Molimo Vas da odaberete način otvaranja poveznice.</string>
 
-    <string name="upload_prompt">Ovo će prenijet tvoje lokalne knjižne oznake i postavke. Nastaviti?</string>
     <string name="none">Ništa</string>
     <string name="check_permission">%1$s — Pristup odbijen. Postavi ga sada u postavkama?</string>
     <string name="restore_tabs_hint">Vrati kartice koje se nisu zatvorile od prošlog puta?</string>
@@ -243,7 +234,6 @@
     <string name="ask_first">Prvo pitaj</string>
     <string name="disable_restore">Nemoj vratiti</string>
     <string name="data_file">Izvoz Podataka</string>
-    <string name="bookmarks_data_to_long">Podaci knjižnih oznaka su preveliki za prenijeti, ali ostali podaci će biti noramlno preneseni. Nastaviti?</string>
     <string name="restore_tabs_hint_settings">Kartice neće biti vraćene kada si u \"Inkognito Načinu\"</string>
     <string name="web_page_debug">Omogući ispravljanje grešaka na stranici</string>
     <string name="web_page_debug_info">Sada možeš spojiti mobitel na računalo, onda pronaći grešku web stranice sa Chrome-om(PC) koristeći \"chrome://inspect\". Ne zaboravite prvo uključiti USB Ispravljanje Grešaka u Postavke > Opcije za razvojne programere</string>
@@ -260,10 +250,8 @@
     <string name="play_with">Pokreni s&#8230;</string>
     <string name="show_sniffer_btn_automatically">Prikaži Njuškalo dugme automatski</string>
     <string name="open_file_failed">Nije moguće pronaći aplikaciju za otvaranje ove vrste datoteke</string>
-    <string name="cloud_data_server">Cloud Data Server</string>
-    <string name="chinese_server">Kinesko</string>
-    <string name="global_server">Globalno</string>
-    <string name="switch_cloud_server">Podaci ovih servera nisu sinkronizirani. Morat će te se prijaviti ponovno.</string>
+    <string name="chinese_server">Kineski poslužitelj</string>
+    <string name="global_server">Globalni poslužitelj</string>
     <string name="delete_bookmark_folder">Time će se izbrisati mapa %1$s i knjižne oznake u njoj.</string>
     <string name="new_item">Novo</string>
     <string name="rule_blocked">Blokirano: %1$s\nosvježite da bi imalo učinak.</string>

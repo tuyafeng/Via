@@ -139,14 +139,6 @@
     <string name="color_mode">Modo color</string>
     <string name="confirm_proceed">¿Realmente quieres continuar?</string>
     <string name="settings_cloud">Cuenta</string>
-    <string name="user">Iniciar sesión/Registrarse</string>
-    <string name="user_syns">Sincronizar</string>
-    <string name="user_update">Cargar</string>
-    <string name="wrong_password">Contraseña incorrecta.</string>
-    <string name="sign_up_success">Registrado correctamente</string>
-    <string name="server_error">Servicio no disponible.</string>
-    <string name="upload_success">Carga completa</string>
-    <string name="log_out">¿Cerrar sesión?</string>
     <string name="crash_restart">Reiniciar</string>
     <string name="crash_close">Cerrar</string>
     <string name="ui_mode">Modo de interfaz de la barra de herramientas</string>
@@ -175,8 +167,6 @@
     <string name="conn_timeout">Se agotó el tiempo de espera de la conexión</string>
     <string name="already_default">Ya se configuró como predeterminado</string>
     <string name="set_to_default">Se establecerá como predeterminado después de abrir el enlace %1$s. Elija Via para abrir el enlace.</string>
-    <string name="sync_prompt">Se sobrescribirán los marcadores y los ajustes locales actuales. ¿Continuar?</string>
-    <string name="upload_prompt">Se cargarán los marcadores y los ajustes locales actuales. ¿Continuar?</string>
     <string name="none">Ninguno</string>
     <string name="check_permission">%1$s — Permiso denegado. ¿Quieres configurarlo en los ajustes ahora?</string>
     <string name="permission_storage">Almacenamiento</string>
@@ -248,7 +238,6 @@
     <string name="ask_first">Preguntar primero</string>
     <string name="disable_restore">No restaurar</string>
     <string name="data_file">Exportación de datos</string>
-    <string name="bookmarks_data_to_long">Los datos de los marcadores son demasiado grandes para cargarlos, pero otros datos se cargarán normalmente. ¿Continuar?</string>
     <string name="restore_tabs_hint_settings">Las pestañas no se restaurarán cuando estés en \"Modo incógnito\".</string>
     <string name="web_page_debug">Activar depuración de páginas web</string>
     <string name="web_page_debug_info">Ahora puedes conectar tu teléfono a la computadora y luego depurar la página web con Chrome (PC) usando \"chrome://inspect\". Recuerda activar primero la depuración USB en el menú: Más herramientas > Herramientas de desarrollador.</string>
@@ -265,10 +254,8 @@
     <string name="play_with">Reproducir con&#8230;</string>
     <string name="show_sniffer_btn_automatically">Mostrar el botón detector automáticamente</string>
     <string name="open_file_failed">No se puede encontrar la aplicación asociada para abrir el archivo</string>
-    <string name="cloud_data_server">Servidor de datos en la nube</string>
-    <string name="chinese_server">Chino</string>
-    <string name="global_server">Global</string>
-    <string name="switch_cloud_server">Los datos de estos servidores no están sincronizados. Se le pedirá que inicie sesión nuevamente.</string>
+    <string name="chinese_server">Servidor de China</string>
+    <string name="global_server">Servidor global</string>
     <string name="delete_bookmark_folder">Se eliminarán la carpeta %1$s y sus marcadores.</string>
     <string name="new_item">Nuevo</string>
     <string name="rule_blocked">Bloqueado: %1$s\nActualiza para que tenga efecto.</string>
@@ -322,18 +309,11 @@
     <string name="agree_and_continue">De acuerdo</string>
     <string name="disagree">En desacuerdo</string>
     <string name="exit">Salir</string>
-    <string name="delete_account">Eliminar cuenta</string>
-    <string name="delete_account_request_submitted">Se ha enviado la solicitud de eliminación de cuenta.</string>
-    <string name="delete_account_hint">Eliminar la cuenta del servidor</string>
-    <string name="delete_account_description">Después de enviar la solicitud de eliminación, la cuenta se cerrará y entrará en un período de espera de eliminación de 15 días. Si vuelves a iniciar sesión en la cuenta y cargar datos durante el período de espera, se retirará tu solicitud de eliminación. Una vez que expire el período de espera, la cuenta y los datos relacionados se eliminarán por completo del servidor. \nIngresa tu contraseña para enviar la solicitud.</string>
-    <string name="confirm_to_delete">Confirmar para eliminar</string>
     <string name="select_all">Seleccionar todo</string>
     <string name="open_source_licenses">Licencias de código abierto</string>
     <string name="debugging_info">Información de depuración</string>
     <string name="join_qq_group">Únete al grupo de QQ</string>
     <string name="join_telegram_group">Únete al grupo de Telegram</string>
-    <string name="follow_me_on_twitter">Sígueme en Twitter</string>
-    <string name="follow_me_on_weibo">Sígueme en Weibo</string>
     <string name="paste_and_go">Pegar e Ir</string>
     <string name="night_filter_for_web_contents">Filtro nocturno para contenido web</string>
     <string name="force_dark_mode_for_web_contents">Forzar operación oscura para contenido web</string>
@@ -382,9 +362,6 @@
     <string name="reset_to_default_settings">Restablecer la configuración predeterminada</string>
     <string name="manage_favorites">Administrador de favoritos</string>
     <string name="check_for_updates">Buscar actualizaciones</string>
-    <string name="checking_for_updates">Buscando actualizaciones</string>
-    <string name="latest_version_already_installed">Última versión ya instalada</string>
-    <string name="new_version_available">Nueva versión disponible</string>
     <string name="download_file">Descargar</string>
     <string name="delete_hint">Eliminar (%1$d)</string>
     <string name="follow_system_dark_mode_on">Seguir el modo oscuro del sistema está activado</string>
@@ -478,8 +455,6 @@
     <string name="blob_error_cache">No se puede procesar el archivo de caché del Blob</string>
     <string name="blob_error_data">Datos de transferencia del Blob no válidos</string>
     <string name="tineye">TinEye</string>
-    <string name="login_username">Nombre de usuario (la cuenta se creará si no existe)</string>
-    <string name="read_and_agree">Lee y acepta %1$s y %2$s</string>
     <string name="wechat_official_account">Cuenta oficial de Wechat</string>
     <string name="notification_channel_downloads">Contenido descargado</string>
     <string name="notification_channel_foreground">Notificación en primer plano</string>
@@ -618,7 +593,6 @@
     <string name="keep">Mantener</string>
     <string name="folder_with_name">Carpeta %1$s</string>
     <string name="splash_agreement">Al utilizar Via, aceptas nuestras %1$s y %2$s.</string>
-    <string name="feedback">Comentarios</string>
     <string name="view_cookies">Ver cookies</string>
     <string name="cookies_for_site">Cookies de %1$s</string>
     <string name="no_cookies">No hay cookies.</string>
@@ -631,7 +605,6 @@
     <string name="search_suggestions_description">Al utilizar la barra de direcciones, sugerir</string>
     <string name="open_tabs">Abrir pestañas</string>
     <string name="fill_in_text">Ajustar texto</string>
-    <string name="directory_name">Nombre del directorio</string>
     <string name="default_location">Ruta predeterminada</string>
     <string name="choose_folder">Seleccionar una carpeta...</string>
     <string name="permission_denied">Permiso denegado</string>
@@ -1032,7 +1005,6 @@
     <string name="oops">Oops</string>
     <string name="disable_custom_tabs">Desactivar pestañas personalizadas</string>
     <string name="disable_custom_tabs_description">Omite la página de redireccionamiento cuando aplicaciones de terceros abran enlaces a través de pestañas personalizadas</string>
-    <string name="open_file_no_available_options">No hay ninguna forma disponible de abrir este archivo.</string>
     <string name="open_option_pdf_preview">Vista previa del PDF</string>
     <string name="image_saved_to_gallery">Imagen guardada en la galería</string>
     <string name="download_image">Descargar imagen</string>
@@ -1050,8 +1022,7 @@
     <string name="site_conf_exists">Ya existe una configuración del sitio para %1$s.</string>
     <string name="disable_predictive_back_gesture">Desactivar el gesto de retroceso predictivo</string>
     <string name="fab_settings_title">Botón flotante</string>
-    <string name="fab_actions_summary">Arriba: %1$s\nAbajo: %2$s\nIzquierda: %3$s\nDerecha: %4$s</string>
-    <string name="fab_preview_hint">Arrastra el botón flotante hacia arriba, abajo, la izquierda o la derecha para establecer una acción</string>
+    <string name="fab_preview_hint">Toca un icono para cambiar su acción</string>
     <string name="operation_show_tabs_panel">Mostrar el panel de pestañas</string>
     <string name="select_text">Seleccionar texto</string>
     <string name="translate_panel_title">Traducir página web</string>

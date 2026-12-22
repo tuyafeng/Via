@@ -127,15 +127,7 @@
     <string name="color_mode">Farbmodus</string>
     <string name="confirm_proceed">Sind Sie sicher, dass Sie das möchten?</string>
     <string name="settings_cloud">Konto</string>
-    <string name="user">Einloggen/Anmelden</string>
-    <string name="user_syns">Sync</string>
-    <string name="user_update">Hochladen</string>
-    <string name="wrong_password">Falsches Passwort.</string>
-    <string name="sign_up_success">Anmeldung erfolgreich</string>
-    <string name="server_error">Service nicht erreichbar.</string>
     <string name="sync_completed">Sync abgeschlossen</string>
-    <string name="upload_success">Hochladen abgeschlossen</string>
-    <string name="log_out">Ausloggen?</string>
     <string name="crash_restart">Starte App neu</string>
     <string name="crash_close">App schließen</string>
     <string name="ui_mode">Toolbar-UI-Modus</string>
@@ -175,8 +167,6 @@
     
     <string name="set_to_default">Es wird als Standard festgelegt, nachdem der Link %1$s geöffnet wird. Bitte Via wählen, um den Link zu öffnen.</string>
     
-    <string name="sync_prompt">Bestehende lokale Lesezeichen und Einstellungen werden überschrieben. Fortfahren?</string>
-    <string name="upload_prompt">Bestehende lokale Lesezeichen und Einstellungen werden hochgeladen. Fortfahren?</string>
     <string name="none">Nichts</string>
     <string name="check_permission">%1$s — Erlaubnis verweigert. Jetzt in den Einstellungen die Erlaubnis erteilen?</string>
     <string name="restore_tabs_hint">Sollen die zuletzt geöffneten Seiten wiederhergestellt werden?</string>
@@ -245,7 +235,6 @@
     <string name="ask_first">Auf Nachfrage</string>
     <string name="disable_restore">Nicht wiederherstellen</string>
     <string name="data_file">Daten-Export</string>
-    <string name="bookmarks_data_to_long">Lesezeichen sind zu groß für das Hochladen, aber andere Daten sollte normal hochgeladen werden. Fortfahren?</string>
     <string name="restore_tabs_hint_settings">Tabs werden nicht wiederhergestellt, wenn Sie im \"Inkognito-Modus\" sind.</string>
     <string name="web_page_debug">Webseiten-Debugger aktivieren</string>
     <string name="web_page_debug_info">Nun können Sie Ihr Telefon mit dem Computer verbinden, dann mit Chrome (PC) und via \"chrome://inspect\" debuggen. Beachten Sie, USB Debugging muss zuerst in den Einstellungen (Werkzeuge > Entwicklerwerkzeuge) aktiviert sein.</string>
@@ -262,10 +251,8 @@
     <string name="play_with">Abspielen mit&#8230;</string>
     <string name="show_sniffer_btn_automatically">Zeige Ressource-Sniffer-Knopf automatisch</string>
     <string name="open_file_failed">Zugehörige App zum Öffnen der Datei kann nicht gefunden werden</string>
-    <string name="cloud_data_server">Cloud Daten-Server</string>
-    <string name="chinese_server">Chinesisch</string>
-    <string name="global_server">Global</string>
-    <string name="switch_cloud_server">Die Daten dieser Server sind nicht synchronisiert. Es ist erforderlich, sich erneut anzumelden.</string>
+    <string name="chinese_server">Chinesischer Server</string>
+    <string name="global_server">Globaler Server</string>
     <string name="delete_bookmark_folder">Dadurch werden der Ordner %1$s und die darin enthaltenen Lesezeichen gelöscht.</string>
     <string name="new_item">Neu</string>
     <string name="rule_blocked">Blockiert: %1$s\nAktualisieren zum Aktivieren.</string>
@@ -319,18 +306,11 @@
     <string name="agree_and_continue">Akzeptieren und fortfahren</string>
     <string name="disagree">Ablehnen</string>
     <string name="exit">Beenden</string>
-    <string name="delete_account">Account löschen</string>
-    <string name="delete_account_request_submitted">Die Anfrage zur Konto-Löschung wurde übermittelt.</string>
-    <string name="delete_account_hint">Das Konto von unserem Server entfernen</string>
-    <string name="delete_account_description">Nach Übermittlung der Löschanfrage, wird das Konto abgemeldet und geht in einen 15-Tage Löschung-Warte-Zeitraum über. Melden Sie sich während dieses Zeitraum erneut an und übertragen Daten, so wird die Löschanforderung zurückgezogen. Nach Ablauf der Wartezeit, wird das Konto und alle damit verbundenen Daten von unserem Server komplett entfernt.\nBitte geben Sie ihr Passwort ein, um die Anforderung zu übermitteln.</string>
-    <string name="confirm_to_delete">Löschung bestätigen</string>
     <string name="select_all">Alle auswählen</string>
     <string name="open_source_licenses">Open-Source Lizenzen</string>
     <string name="debugging_info">Debug-Informationen</string>
     <string name="join_qq_group">QQ-Gruppe beitreten</string>
     <string name="join_telegram_group">Telegram-Gruppe beitreten</string>
-    <string name="follow_me_on_twitter">Folge mir auf Twitter</string>
-    <string name="follow_me_on_weibo">Folge mir auf Weibo</string>
     <string name="paste_and_go">Einfügen &amp; Los</string>
     <string name="night_filter_for_web_contents">Nachtfilter für Webinhalte</string>
     <string name="force_dark_mode_for_web_contents">Dunklen Modus für Webinhalte erzwingen</string>

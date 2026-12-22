@@ -121,15 +121,7 @@
     <string name="color_mode">Režim farieb</string>
     <string name="confirm_proceed">Naozaj to chcete spraviť?</string>
     <string name="settings_cloud">Účet</string>
-    <string name="user">Prihlásiť sa/Zaregistrovať sa</string>
-    <string name="user_syns">Synchronizácia</string>
-    <string name="user_update">Nahrať</string>
-    <string name="wrong_password">Nesprávne heslo.</string>
-    <string name="sign_up_success">Registrácia úspešná.</string>
-    <string name="server_error">Služba je nedostupná.</string>
     <string name="sync_completed">Synchronizácia úspešná</string>
-    <string name="upload_success">Nahrávanie je dokončené</string>
-    <string name="log_out">Odhlásiť sa?</string>
     <string name="crash_restart">Reštartovať aplikáciu</string>
     <string name="crash_close">Zavrieť aplikáciu</string>
     <string name="ui_mode">Režim UI</string>
@@ -169,8 +161,6 @@
 
     <string name="set_to_default">Bude nastavený na predvolenú po použití otvoreného odkazu (%1$s). Zvolte prosím otvorenie odkazu.</string>
 
-    <string name="sync_prompt">Prepíše aktuálnu miestnu záložku a nastavenia. Pokračovať?</string>
-    <string name="upload_prompt">Nahrať aktuálnu miestnu záložku a nastavenia. Pokračovať?</string>
     <string name="none">Žiadny</string>
     <string name="check_permission">%1$s — Prístup odmietnutý. Nastaviť teraz v nastaveniach?</string>
     <string name="restore_tabs_hint">Obnoviť nedávno ukončené karty?</string>
@@ -227,4 +217,6 @@
     <string name="cancel">Zrušiť</string>
     <string name="copy">Skopírovať</string>
     <string name="paste">Prilepiť</string>
+    <string name="chinese_server">Čínsky server</string>
+    <string name="global_server">Globálny server</string>
 </resources>

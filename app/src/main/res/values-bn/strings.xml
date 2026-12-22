@@ -125,15 +125,7 @@
     <string name="color_mode">রঙ মোড</string>
     <string name="confirm_proceed">আপনি কি নিশ্চিত যে আপনি এটি করতে চান?</string>
     <string name="settings_cloud">অ্যাকাউন্ট</string>
-    <string name="user">লগ ইন / সাইন আপ</string>
-    <string name="user_syns">সিঙ্ক</string>
-    <string name="user_update">আপলোড</string>
-    <string name="wrong_password">ভুল পাসওয়ার্ড</string>
-    <string name="sign_up_success">সাইন আপ সফল</string>
-    <string name="server_error">পরিষেবা অনুপলব্ধ</string>
     <string name="sync_completed">সিঙ্ক সম্পূর্ণ</string>
-    <string name="upload_success">আপলোড সম্পূর্ণ</string>
-    <string name="log_out">লগ আউট?</string>
     <string name="crash_restart">পুনঃসূচনা</string>
     <string name="crash_close">বন্ধ করুন</string>
     <string name="ui_mode">অপারেশন বার ইউআই মোড</string>
@@ -173,8 +165,6 @@
 
     <string name="set_to_default">লিঙ্কটি(%1$s), খোলার পরে এটি ডিফল্ট হিসাবে সেট করা হবে, দয়া করে লিঙ্কটি খোলার মাধ্যমে চয়ন করুন.</string>
 
-    <string name="sync_prompt">এটি আপনার বর্তমান স্থানীয় বুকমার্ক এবং সেটিংস ওভাররাইট করে। চালিয়ে যেতে চান?</string>
-    <string name="upload_prompt">এটি আপনার বর্তমান স্থানীয় বুকমার্ক এবং সেটিংস আপলোড করবে। চালিয়ে যেতে চান?</string>
     <string name="none">কিছুই নয়</string>
     <string name="check_permission">%1$s — অনুমতি অস্বীকার করা হয়েছে, এখনই সেটিংসে সেট করবেন?</string>
     <string name="restore_tabs_hint">শেষ বার থেকে অনাবৃত ট্যাবগুলি পুনরুদ্ধার করবেন?</string>
@@ -243,7 +233,6 @@
     <string name="ask_first">প্রথমে জিজ্ঞাসা করুন</string>
     <string name="disable_restore">পুনরুদ্ধার করবেন না</string>
     <string name="data_file">ডেটা এক্সপোর্ট</string>
-    <string name="bookmarks_data_to_long">বুকমার্কগুলির ডেটা আপলোড করার জন্য খুব বড় তবে অন্যান্য ডেটা সাধারণত আপলোড করা হবে। চালিয়ে যেতে চান?</string>
     <string name="restore_tabs_hint_settings">আপনি যখন \"ছদ্মবেশী মোডে \" থাকবেন তখন ট্যাবগুলি পুনরুদ্ধার করা হবে না</string>
     <string name="web_page_debug">ওয়েব পৃষ্ঠা ডিবাগিং সক্ষম করুন</string>
     <string name="web_page_debug_info">এখন আপনি আপনার ফোনটি কম্পিউটারের সাথে সংযুক্ত করতে পারেন, তারপরে ("ক্রোম://inspect\". \" ব্যবহার করে ক্রোম (পিসি) দিয়ে ওয়েব পৃষ্ঠাটি ডিবাগ করতে পারেন। প্রথমে সেটিংস> বিকাশকারী বিকল্পগুলিতে ইউএসবি ডিবাগিং সক্ষম করতে ভুলবেন না</string>
@@ -260,10 +249,8 @@
     <string name="play_with">সাথে খেলুন&#8230;</string>
     <string name="show_sniffer_btn_automatically">স্নিফার বোতামটি স্বয়ংক্রিয়ভাবে দেখান</string>
     <string name="open_file_failed">ফাইল খুলতে সম্পর্কিত অ্যাপ্লিকেশন খুঁজে পেতে অক্ষম</string>
-    <string name="cloud_data_server">ক্লাউড ডেটা সার্ভার</string>
-    <string name="chinese_server">চাইনিজ </string>
-    <string name="global_server">গ্লোবাল </string>
-    <string name="switch_cloud_server">এই সার্ভারগুলির ডেটা সিঙ্ক্রোনাইজ করা হয় না। আপনাকে আবার লগ ইন করতে হবে।</string>
+    <string name="chinese_server">চীনের সার্ভার</string>
+    <string name="global_server">গ্লোবাল সার্ভার</string>
     <string name="delete_bookmark_folder">এতে %1$s ফোল্ডার ও এর বুকমার্কগুলো মুছে যাবে।</string>
     <string name="new_item">নতুন</string>
     <string name="rule_blocked">অবরুদ্ধ: কার্যকর করতে %1$s\n নতুন করে নেওয়া হয়েছে</string>

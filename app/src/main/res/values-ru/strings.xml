@@ -129,14 +129,6 @@
     <string name="color_mode">Цветной режим</string>
     <string name="confirm_proceed">Вы уверены, что хотите это сделать?</string>
     <string name="settings_cloud">Учётная запись</string>
-    <string name="user">Вход/регистрация</string>
-    <string name="user_syns">Импорт из облака</string>
-    <string name="user_update">Экспорт в облако</string>
-    <string name="wrong_password">Неправильный пароль</string>
-    <string name="sign_up_success">Регистрация выполнена успешно</string>
-    <string name="server_error">Сервис недоступен</string>
-    <string name="upload_success">Экспорт в облако выполнен успешно</string>
-    <string name="log_out">Выйти?</string>
     <string name="crash_restart">Перезапуск</string>
     <string name="crash_close">Закрыть</string>
     <string name="ui_mode">Вид интерфейса</string>
@@ -165,8 +157,6 @@
     <string name="conn_timeout">Истекло время ожидания подключения</string>
     <string name="already_default">Via уже установлен браузером по умолчанию</string>
     <string name="set_to_default">Via будет установлен браузером по умолчанию после использования его для открытия ссылки %1$s. Выберите Via для её открытия.</string>
-    <string name="sync_prompt">Будут перезаписаны текущие локальные закладки и настройки. Продолжить?</string>
-    <string name="upload_prompt">Будут отправлены текущие локальные закладки и настройки. Продолжить?</string>
     <string name="none">Нет</string>
     <string name="check_permission">%1$s — Отсутствует разрешение. Предоставить его в настройках сейчас?</string>
     <string name="permission_storage">Хранилище</string>
@@ -238,7 +228,6 @@
     <string name="ask_first">Спрашивать</string>
     <string name="disable_restore">Не восстанавливать</string>
     <string name="data_file">DataExport</string>
-    <string name="bookmarks_data_to_long">Объём данных закладок слишком велик, но другие данные будут переданы нормально. Продолжить?</string>
     <string name="restore_tabs_hint_settings">Вкладки не будут восстановлены, когда вы находитесь в режиме \"инкогнито\"</string>
     <string name="web_page_debug">Отладка страниц</string>
     <string name="web_page_debug_info">Теперь вы можете подключить своё устройство к компьютеру и отладить страницу с помощью Chrome (ПК), используя \"chrome://inspect\". Не забудьте предварительно включить отладку по USB в меню \"Настройки\" → \"Для разработчиков\".</string>
@@ -255,10 +244,8 @@
     <string name="play_with">Воспроизвести в…</string>
     <string name="show_sniffer_btn_automatically">Автоотображение кнопки анализа</string>
     <string name="open_file_failed">Не найдено соответствующее приложение для открытия данного файла</string>
-    <string name="cloud_data_server">Облачный сервер данных</string>
-    <string name="chinese_server">Китайский</string>
-    <string name="global_server">Основной</string>
-    <string name="switch_cloud_server">Данные этих серверов не синхронизированы. Вам потребуется снова войти в систему.</string>
+    <string name="chinese_server">Китайский сервер</string>
+    <string name="global_server">Глобальный сервер</string>
     <string name="delete_bookmark_folder">Папка %1$s и закладки в ней будут удалены</string>
     <string name="new_item">Добавить</string>
     <string name="rule_blocked">Заблокировано: %1$s\nОбновите для применения.</string>
@@ -312,18 +299,11 @@
     <string name="agree_and_continue">Принять</string>
     <string name="disagree">Отклонить</string>
     <string name="exit">Выйти</string>
-    <string name="delete_account">Удалить учётную запись</string>
-    <string name="delete_account_request_submitted">Запрос на удаление учётной записи отправлен</string>
-    <string name="delete_account_hint">Удаление учётной записи с сервера</string>
-    <string name="delete_account_description">После отправки запроса на удаление учётная запись будет выведена из системы и перейдёт в 15-дневный период ожидания удаления. Если за это время вы снова войдёте в учётную запись и загрузите данные, запрос на удаление будет отозван. По истечении периода ожидания учётная запись и связанные с ней данные будут полностью удалены с сервера.\nВведите пароль, чтобы отправить запрос.</string>
-    <string name="confirm_to_delete">Удалить</string>
     <string name="select_all">Выбрать все</string>
     <string name="open_source_licenses">Лицензии открытого исходного кода</string>
     <string name="debugging_info">Отладочная информация</string>
     <string name="join_qq_group">Присоединиться к группе в QQ</string>
     <string name="join_telegram_group">Присоединиться к группе в Telegram</string>
-    <string name="follow_me_on_twitter">Подписаться на мой Twitter</string>
-    <string name="follow_me_on_weibo">Подписаться на мой Weibo</string>
     <string name="paste_and_go">Вставить и перейти</string>
     <string name="night_filter_for_web_contents">Ночной фильтр содержимого страниц</string>
     <string name="force_dark_mode_for_web_contents">Принудительный тёмный режим страниц</string>
@@ -372,9 +352,6 @@
     <string name="reset_to_default_settings">Сброс настроек по умолчанию</string>
     <string name="manage_favorites">Управление избранным</string>
     <string name="check_for_updates">Проверить обновления</string>
-    <string name="checking_for_updates">Проверка обновлений</string>
-    <string name="latest_version_already_installed">Установлена последняя версия</string>
-    <string name="new_version_available">Доступна новая версия</string>
     <string name="download_file">Загрузить</string>
     <string name="delete_hint">Удалить (%1$d)</string>
     <string name="follow_system_dark_mode_on">Использовать тёмный режим системы, если включено</string>
@@ -468,8 +445,6 @@
     <string name="blob_error_cache">Невозможно обработать файл кеша двоичного объекта</string>
     <string name="blob_error_data">Неправильные данные передачи двоичного объекта</string>
     <string name="tineye">TinEye</string>
-    <string name="login_username">Пользователь (создание при отсутствии)</string>
-    <string name="read_and_agree">Необходимо прочитать и принять %1$s и %2$s</string>
     <string name="wechat_official_account">Официальная учётная запись WeChat</string>
     <string name="notification_channel_downloads">Загрузки</string>
     <string name="notification_channel_foreground">Основное уведомление</string>
@@ -605,7 +580,6 @@
     <string name="keep">Оставить</string>
     <string name="folder_with_name">Папка %1$s</string>
     <string name="splash_agreement">Используя Via, вы соглашаетесь с %1$s и %2$s.</string>
-    <string name="feedback">Обратная связь</string>
     <string name="view_cookies">Просмотр cookies</string>
     <string name="cookies_for_site">Cookies для %1$s</string>
     <string name="no_cookies">Нет cookies.</string>
@@ -618,7 +592,6 @@
     <string name="search_suggestions_description">При использовании адресной строки предлагать</string>
     <string name="open_tabs">Открытые вкладки</string>
     <string name="fill_in_text">Заполнить текст</string>
-    <string name="directory_name">Имя папки</string>
     <string name="default_location">Папка по умолчанию</string>
     <string name="choose_folder">Выбор папки…</string>
     <string name="permission_denied">В разрешении отказано</string>
@@ -1018,7 +991,6 @@
     <string name="oops">Ой</string>
     <string name="disable_custom_tabs">Отключить пользовательские вкладки</string>
     <string name="disable_custom_tabs_description">Пропускать страницу перенаправления, когда сторонние приложения открывают ссылки через пользовательские вкладки</string>
-    <string name="open_file_no_available_options">Невозможно открыть файл.</string>
     <string name="open_option_pdf_preview">Просмотр PDF</string>
     <string name="image_saved_to_gallery">Изображение сохранено в галерее</string>
     <string name="download_image">Загрузить изображение</string>
@@ -1036,8 +1008,7 @@
     <string name="site_conf_exists">Настройки сайта %1$s уже существуют</string>
     <string name="disable_predictive_back_gesture">Отключить жест возврата назад</string>
     <string name="fab_settings_title">Плавающая кнопка</string>
-    <string name="fab_actions_summary">Вверх: %1$s\nВниз: %2$s\nВлево: %3$s\nВправо: %4$s</string>
-    <string name="fab_preview_hint">Перетащите плавающую кнопку вверх, вниз, влево или вправо, чтобы назначить соответствующее действие</string>
+    <string name="fab_preview_hint">Нажмите на значок, чтобы изменить действие</string>
     <string name="operation_show_tabs_panel">Показать панель вкладок</string>
     <string name="select_text">Выбрать текст</string>
     <string name="translate_panel_title">Перевод страницы</string>

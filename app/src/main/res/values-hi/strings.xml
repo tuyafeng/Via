@@ -126,15 +126,7 @@
     <string name="color_mode">रंग मोड</string>
     <string name="confirm_proceed">क्या आप वाकई ऐसा करना चाहते हैं?</string>
     <string name="settings_cloud">लेखा</string>
-    <string name="user">लॉग इन करें/साइन अप करें</string>
-    <string name="user_syns">सिंक</string>
-    <string name="user_update">अपलोड</string>
-    <string name="wrong_password">गलत पासवर्ड</string>
-    <string name="sign_up_success">सफल पंजीकरण</string>
-    <string name="server_error">सेवा उप्लब्ध् नहीं है</string>
     <string name="sync_completed">सिंक पूर्ण</string>
-    <string name="upload_success">अपलोड पूरा हुआ</string>
-    <string name="log_out">लोग आउट?</string>
     <string name="crash_restart">पुनः आरंभ करें</string>
     <string name="crash_close">बंद करे</string>
     <string name="ui_mode">ऑपरेशन बार यूआई मोड</string>
@@ -174,8 +166,6 @@
 
     <string name="set_to_default">यह लिंक (% s) खोलने के बाद डिफ़ॉल्ट के रूप में सेट किया जाएगा, कृपया लिंक खोलने के लिए इसके माध्यम से चुनें।</string>
 
-    <string name="sync_prompt">यह आपके वर्तमान स्थानीय बुकमार्क और सेटिंग्स को अधिलेखित कर देगा। जारी रहना?</string>
-    <string name="upload_prompt">यह आपके वर्तमान स्थानीय बुकमार्क और सेटिंग्स को अपलोड करेगा। जारी रहना?</string>
     <string name="none">कोई नहीं</string>
     <string name="check_permission">%1$s — अनुमति नहीं मिली। इसे अब सेटिंग में सेट करें?</string>
     <string name="restore_tabs_hint">पिछली बार से अशुद्ध टैब पुनर्स्थापित करें?</string>
@@ -244,7 +234,6 @@
     <string name="ask_first">पहले पूछो</string>
     <string name="disable_restore">पुनर्स्थापित न करें</string>
     <string name="data_file">डेटा निर्यात</string>
-    <string name="bookmarks_data_to_long">बुकमार्क डेटा अपलोड करने के लिए बहुत बड़ा है, लेकिन अन्य डेटा सामान्य रूप से अपलोड किया जाएगा। जारी रहना?</string>
     <string name="rule_blocked">%1$s ब्लॉक किया गया\nप्रभावी होने के लिए ताज़ा करें।</string>
     <string name="rule_unblocked">%1$s अनब्लॉक किया\nप्रभावी होने के लिए ताज़ा करें।</string>
     <string name="restore_tabs_hint_settings">जब आप \ "गुप्त मोड \" में हो तब टैब को पुनर्स्थापित नहीं किया जाएगा</string>
@@ -263,10 +252,8 @@
     <string name="play_with">&#8230; के साथ खोलें</string>
     <string name="show_sniffer_btn_automatically">स्निफर बटन को स्वचालित रूप से दिखाएं</string>
     <string name="open_file_failed">संबंधित एप्लिकेशन को फ़ाइल खोलने में असमर्थ</string>
-    <string name="cloud_data_server">क्लाउड डेटा सर्वर</string>
-    <string name="chinese_server">चीनी</string>
-    <string name="global_server">वैश्विक</string>
-    <string name="switch_cloud_server">इन सर्वरों का डेटा सिंक्रनाइज़ नहीं है। आपको फिर से लॉग इन करना होगा।</string>
+    <string name="chinese_server">चीन का सर्वर</string>
+    <string name="global_server">वैश्विक सर्वर</string>
     <string name="delete_bookmark_folder">इससे %1$s फ़ोल्डर और उसके बुकमार्क मिट जाएंगे।</string>
     <string name="ok">ठीक है</string>
     <string name="cancel">अभी नहीं</string>

@@ -129,14 +129,6 @@
     <string name="color_mode">Barevný režim</string>
     <string name="confirm_proceed">Opravdu chcete pokračovat?</string>
     <string name="settings_cloud">Účet</string>
-    <string name="user">Přihlásit se / Zaregistrovat</string>
-    <string name="user_syns">Synchronizovat</string>
-    <string name="user_update">Nahrát data</string>
-    <string name="wrong_password">Nesprávné heslo.</string>
-    <string name="sign_up_success">Registrace byla úspěšná</string>
-    <string name="server_error">Služba není dostupná.</string>
-    <string name="upload_success">Nahrávání bylo dokončeno</string>
-    <string name="log_out">Odhlásit se?</string>
     <string name="crash_restart">Restartovat</string>
     <string name="crash_close">Zavřít</string>
     <string name="ui_mode">Režim lišty nástrojů</string>
@@ -165,8 +157,6 @@
     <string name="conn_timeout">Časový limit připojení vypršel</string>
     <string name="already_default">Aplikace je již nastavena jako výchozí prohlížeč</string>
     <string name="set_to_default">Bude nastavena jako výchozí po otevření odkazu %1$s. Zvolte prosím Via pro otevření tohoto odkazu.</string>
-    <string name="sync_prompt">Vaše aktuální místní záložky a nastavení budou přepsány. Pokračovat?</string>
-    <string name="upload_prompt">Vaše aktuální místní záložky a nastavení budou nahrány na server. Pokračovat?</string>
     <string name="none">Žádné</string>
     <string name="check_permission">Vyžadováno oprávnění: %1$s. Otevřít nastavení?</string>
     <string name="permission_storage">Úložiště</string>
@@ -238,7 +228,6 @@
     <string name="ask_first">Vždy se zeptat</string>
     <string name="disable_restore">Neobnovovat</string>
     <string name="data_file">Exportovaná data</string>
-    <string name="bookmarks_data_to_long">Data záložek jsou příliš velká pro nahrání, ostatní data však budou nahrána normálně. Pokračovat?</string>
     <string name="restore_tabs_hint_settings">V anonymním režimu nebudou karty po spuštění obnoveny.</string>
     <string name="web_page_debug">Povolit ladění webových stránek</string>
     <string name="web_page_debug_info">Nyní můžete připojit telefon k počítači a ladit webové stránky pomocí prohlížeče Chrome na PC na adrese "chrome://inspect". Nezapomeňte nejprve povolit ladění přes USB v Možnostech pro vývojáře.</string>
@@ -255,10 +244,8 @@
     <string name="play_with">Přehrát v…</string>
     <string name="show_sniffer_btn_automatically">Automaticky zobrazovat tlačítko detekce médií</string>
     <string name="open_file_failed">Nepodařilo se nalézt aplikaci pro otevření souboru</string>
-    <string name="cloud_data_server">Cloudový server</string>
-    <string name="chinese_server">Čínský</string>
-    <string name="global_server">Globální</string>
-    <string name="switch_cloud_server">Data na těchto serverech nejsou synchronizována. Bude vyžadováno opětovné přihlášení.</string>
+    <string name="chinese_server">Čínský server</string>
+    <string name="global_server">Globální server</string>
     <string name="delete_bookmark_folder">Tím se odstraní složka %1$s a záložky v ní.</string>
     <string name="new_item">Nová</string>
     <string name="rule_blocked">Zablokováno: %1$s\nZměny se projeví po obnovení stránky.</string>
@@ -304,18 +291,11 @@
     <string name="agree_and_continue">Souhlasím</string>
     <string name="disagree">Nesouhlasím</string>
     <string name="exit">Ukončit</string>
-    <string name="delete_account">Smazat účet</string>
-    <string name="delete_account_request_submitted">Žádost o smazání účtu byla odeslána.</string>
-    <string name="delete_account_hint">Smazat účet ze serveru</string>
-    <string name="delete_account_description">Po odeslání žádosti o smazání dojde k odhlášení z účtu a začne běžet 15denní lhůta. Pokud se během této lhůty k účtu znovu přihlásíte a nahrajete data, vaše žádost o smazání bude zrušena. Po uplynutí lhůty bude účet i veškerá související data trvale smazána ze serveru.\nPro odeslání žádosti zadejte své heslo.</string>
-    <string name="confirm_to_delete">Potvrdit smazání</string>
     <string name="select_all">Vybrat vše</string>
     <string name="open_source_licenses">Open source licence</string>
     <string name="debugging_info">Ladicí informace</string>
     <string name="join_qq_group">Připojit se ke skupině QQ</string>
     <string name="join_telegram_group">Připojit se ke skupině na Telegramu</string>
-    <string name="follow_me_on_twitter">Sledovat na Twitteru (X)</string>
-    <string name="follow_me_on_weibo">Sledovat na Weibo</string>
     <string name="paste_and_go">Vložit a přejít</string>
     <string name="night_filter_for_web_contents">Noční filtr obsahu stránek</string>
     <string name="force_dark_mode_for_web_contents">Vynutit tmavý režim pro obsah stránek</string>
@@ -364,9 +344,6 @@
     <string name="reset_to_default_settings">Obnovit výchozí nastavení</string>
     <string name="manage_favorites">Správce oblíbených</string>
     <string name="check_for_updates">Zkontrolovat aktualizace</string>
-    <string name="checking_for_updates">Kontrola aktualizací…</string>
-    <string name="latest_version_already_installed">Máte nainstalovanou nejnovější verzi</string>
-    <string name="new_version_available">Je k dispozici nová verze</string>
     <string name="download_file">Stáhnout</string>
     <string name="delete_hint">Smazat (%1$d)</string>
     <string name="follow_system_dark_mode_on">Přizpůsobení tmavému režimu systému je zapnuto</string>
@@ -458,8 +435,6 @@
     <string name="blob_error_cache">Nelze zpracovat soubor mezipaměti objektu Blob</string>
     <string name="blob_error_data">Neplatná data pro přenos objektu Blob</string>
     <string name="tineye">TinEye</string>
-    <string name="login_username">Uživatelské jméno (pokud účet neexistuje, bude vytvořen)</string>
-    <string name="read_and_agree">Přečtěte si a odsouhlaste %1$s a %2$s</string>
     <string name="wechat_official_account">Oficiální účet WeChat</string>
     <string name="notification_channel_downloads">Stahování souborů</string>
     <string name="notification_channel_foreground">Oznámení na popředí</string>
@@ -600,7 +575,6 @@
     <string name="keep">Ponechat</string>
     <string name="folder_with_name">Složka %1$s</string>
     <string name="splash_agreement">Používáním prohlížeče Via vyjadřujete souhlas s %1$s a %2$s.</string>
-    <string name="feedback">Zpětná vazba</string>
     <string name="view_cookies">Zobrazit cookies</string>
     <string name="cookies_for_site">Cookies pro %1$s</string>
     <string name="no_cookies">Žádné cookies.</string>
@@ -613,7 +587,6 @@
     <string name="search_suggestions_description">Při psaní do adresního řádku navrhovat</string>
     <string name="open_tabs">Otevřené karty</string>
     <string name="fill_in_text">Vyplnit text</string>
-    <string name="directory_name">Název složky (ponechte prázdné pro výchozí)</string>
     <string name="default_location">Výchozí umístění</string>
     <string name="choose_folder">Vybrat složku…</string>
     <string name="permission_denied">Oprávnění odepřeno</string>
@@ -1015,7 +988,6 @@
     <string name="oops">Jejda</string>
     <string name="disable_custom_tabs">Vypnout vlastní karty</string>
     <string name="disable_custom_tabs_description">Přeskočit stránku přesměrování, když aplikace třetích stran otevírají odkazy přes vlastní karty</string>
-    <string name="open_file_no_available_options">Nejsou k dispozici žádné způsoby otevření tohoto souboru.</string>
     <string name="open_option_pdf_preview">Náhled PDF</string>
     <string name="image_saved_to_gallery">Obrázek byl uložen do galerie</string>
     <string name="download_image">Stáhnout obrázek</string>
@@ -1033,8 +1005,7 @@
     <string name="site_conf_exists">Konfigurace webu pro %1$s již existuje.</string>
     <string name="disable_predictive_back_gesture">Vypnout prediktivní gesto zpět</string>
     <string name="fab_settings_title">Plovoucí tlačítko</string>
-    <string name="fab_actions_summary">Nahoru: %1$s\nDolů: %2$s\nVlevo: %3$s\nVpravo: %4$s</string>
-    <string name="fab_preview_hint">Přetažením plovoucího tlačítka nahoru, dolů, doleva nebo doprava přiřaďte akci</string>
+    <string name="fab_preview_hint">Klepnutím na ikonu změníte akci</string>
     <string name="operation_show_tabs_panel">Zobrazit panel karet</string>
     <string name="select_text">Vybrat text</string>
     <string name="translate_panel_title">Přeložit webovou stránku</string>

@@ -125,14 +125,6 @@
     <string name="color_mode">حالت رنگی</string>
     <string name="confirm_proceed">آیا می‌خواهید ادامه دهید؟</string>
     <string name="settings_cloud">حساب</string>
-    <string name="user">ورود / ثبت نام</string>
-    <string name="user_syns">همگام سازی</string>
-    <string name="user_update">آپلود</string>
-    <string name="wrong_password">پسورد اشتباه است.</string>
-    <string name="sign_up_success">با موفقیت وارد شدید</string>
-    <string name="server_error">سرویس در دسترس نیست.</string>
-    <string name="upload_success">آپلود انجام شد</string>
-    <string name="log_out">خارج می‌شوید؟</string>
     <string name="crash_restart">شروع مجدد</string>
     <string name="crash_close">بستن</string>
     <string name="ui_mode">حالت نوار ابزار</string>
@@ -161,8 +153,6 @@
     <string name="conn_timeout">اتصال منقضی شد</string>
     <string name="already_default">قبلاً به عنوان پیش فرض تنظیم شده است</string>
     <string name="set_to_default">بعد از با کردن لینک %1$s به عنوان یش فرض تنظیم میشود. لطفا ویا را برای بازکردن لیک انتخاب کنید.</string>
-    <string name="sync_prompt">تنظیمات و نشانک های فعلی شما جایگزین میشوند. ادامه میدهید؟</string>
-    <string name="upload_prompt">تنظیمات و نشانک های فعلی شما ارسال میشود. ادامه میدهید؟</string>
     <string name="none">هیچ‌کدام</string>
     <string name="check_permission">%1$s — دسترسی رد شد. آیا میخواهید از تنظیمات فعال کنید؟</string>
     <string name="restore_tabs_hint">آیا می خواهید برگه های بسته نشده را از جلسه گذشته بازیابی کنید؟</string>
@@ -229,7 +219,6 @@
     <string name="ask_first">اول سوال کن</string>
     <string name="disable_restore">اصلا بازیابی نکن</string>
     <string name="data_file">داده‌ها صادر شد</string>
-    <string name="bookmarks_data_to_long">داده‌های نشانک‌ها برای ارسال خیلی بزرگ است, اما سایر داده‌ها به‌طور معمول بارگذاری می شوند. ادامه میدهید؟?</string>
     <string name="restore_tabs_hint_settings">شما ناشناس شدید. زبانه ها بازگردانی نمیشوند.</string>
     <string name="web_page_debug">فعال کردن دیباگ صفحات وب</string>
     <string name="web_page_debug_info">حالا می‌توانید گوشی خود را به کامپیوتر متصل کنید، سپس در کروم (کامپیوتر) دیباگ کنید  با استفاده از \"chrome://inspect\". یادتان باشد اول حالت دیباگ با USB را از منو: ابزارهای بیشتر &gt; ابزارهای توسعه دهنگان فعال کنید.</string>
@@ -246,10 +235,8 @@
     <string name="play_with">اجرا با&#8230;</string>
     <string name="show_sniffer_btn_automatically">دکمه رهگیری را به صورت خودکار نشان دهید</string>
     <string name="open_file_failed">برنامه مرتبط برای باز کردن پرونده یافت نشد</string>
-    <string name="cloud_data_server">سرور داده ابری</string>
-    <string name="chinese_server">چینی</string>
-    <string name="global_server">جهانی</string>
-    <string name="switch_cloud_server">داده های این سرورها هماهنگ نیستند. شما نیاز دارید که دوباره وارد سیستم شوید.</string>
+    <string name="chinese_server">سرور چین</string>
+    <string name="global_server">سرور جهانی</string>
     <string name="delete_bookmark_folder">پوشهٔ %1$s و نشانک‌های درون آن حذف خواهند شد.</string>
     <string name="new_item">جدید</string>
     <string name="rule_blocked">مسدود شده: %1$s\nبرای تاثیر گذاری دوباره بارگذاری کنید.</string>
@@ -302,18 +289,11 @@
     <string name="agree_and_continue">می‌پذیرم</string>
     <string name="disagree">نمی‌پذیرم</string>
     <string name="exit">خروج</string>
-    <string name="delete_account">حذف حساب</string>
-    <string name="delete_account_request_submitted">درخواست حذف حساب ارسال شده است.</string>
-    <string name="delete_account_hint">حذف حساب از سرور</string>
-    <string name="delete_account_description">پس از ارسال درخواست حذف حساب کاربری، شما از حساب خارج می‌شوید و وارد دوره‌ی انتظار ۱۵ روزه می‌شوید. اگر در طول این دوره‌ی انتظار دوباره به حساب خود وارد شوید و داده‌ای بارگذاری کنید، درخواست حذف شما لغو خواهد شد. پس از انقضای دوره‌ی انتظار، حساب کاربری و داده‌های مربوطه به طور کامل از سرور حذف خواهند شد.\nلطفاً برای ارسال درخواست، رمز عبور خود را وارد کنید.</string>
-    <string name="confirm_to_delete">تأیید برای حذف</string>
     <string name="select_all">انتخاب همه</string>
     <string name="open_source_licenses">مجوزهای منبع باز</string>
     <string name="debugging_info">اطلاعات اشکال‌زدایی</string>
     <string name="join_qq_group">به گروه QQ بپیوندید</string>
     <string name="join_telegram_group">به گروه تلگرام بپیوندید</string>
-    <string name="follow_me_on_twitter">ما را در توییتر دنبال کنید</string>
-    <string name="follow_me_on_weibo">ما را در ویبو دنبال کنید</string>
     <string name="paste_and_go">چسباندن &amp; رفتن</string>
     <string name="night_filter_for_web_contents">فیلتر شب برای محتوای وب</string>
     <string name="force_dark_mode_for_web_contents">انجام تاریکی اجباری برای محتوای وب</string>
@@ -357,9 +337,6 @@
     <string name="reset_to_default_settings">بازگشت به تنظیمات پیش‌فرض</string>
     <string name="manage_favorites">مدیر علاقه‌مندی‌ها</string>
     <string name="check_for_updates">بررسی به‌روزرسانی ها</string>
-    <string name="checking_for_updates">در حال بررسی برای به‌روزرسانی‌ها</string>
-    <string name="latest_version_already_installed">آخرین نسخه از قبل نصب شده است</string>
-    <string name="new_version_available">نسخه جدید موجود است</string>
     <string name="download_file">بارگیری</string>
     <string name="delete_hint">حذف (%1$d)</string>
     <string name="follow_system_dark_mode_on">دنبال کردن حالت تاریک سیستم فعال است</string>
@@ -440,8 +417,6 @@
     <string name="theme_color_light">روشن</string>
     <string name="processing_blob_data">در حال پردازش داده های حباب…</string>
     <string name="tineye">تین‌آی</string>
-    <string name="login_username">نام کاربری (حساب کاربری ایجاد خواهد شد اگر موجود نباشد)</string>
-    <string name="read_and_agree">لطفاً %1$s و %2$s را بخوانید و بپذیرید.</string>
     <string name="wechat_official_account">حساب رسمی Wechat</string>
     <string name="notification_channel_downloads">بارگیری محتوا</string>
     <string name="notification_channel_foreground">اعلان پیش‌زمینه</string>
@@ -574,7 +549,6 @@
     <string name="keep">نگه‌داشتن</string>
     <string name="folder_with_name">%1$s پوشه</string>
     <string name="splash_agreement">با استفاده از ویا، با %1$s و %2$s ما موافقت می کنید.</string>
-    <string name="feedback">ﺑﺎﺯﺧﻮﺭﺩ</string>
     <string name="view_cookies">مشاهده کوکی‌ها</string>
     <string name="cookies_for_site">کوکی‌ها برای %1$s</string>
     <string name="no_cookies">بدون کوکی‌</string>
@@ -587,7 +561,6 @@
     <string name="search_suggestions_description">هنگام استفاده از نوار آدرس، پیشنهاد بده</string>
     <string name="open_tabs">باز‌کردن زبانه‌ها</string>
     <string name="fill_in_text">پر‌کردن متن</string>
-    <string name="directory_name">نام مسیر</string>
     <string name="default_location">مکان پیش‌فرض</string>
     <string name="choose_folder">یک پوشه انتخاب کنید...</string>
     <string name="permission_denied">مجوز رد شد</string>
@@ -967,7 +940,6 @@
     <string name="oops">اوخ</string>
     <string name="disable_custom_tabs">غیرفعال کردن برگ‌های سفارشی</string>
     <string name="disable_custom_tabs_description">وقتی برنامه‌های شخص ثالث از طریق برگ‌های سفارشی، لینک‌ها را باز می‌کنند، از تغییر مسیر صرف‌نظر کنید</string>
-    <string name="open_file_no_available_options">راهی برای باز کردن این فایل وجود ندارد.</string>
     <string name="open_option_pdf_preview">پیش‌نمایش پی‌دی‌اف</string>
     <string name="image_saved_to_gallery">تصویر در گالری ذخیره شد</string>
     <string name="download_image">بارگیری تصویر</string>

@@ -128,14 +128,6 @@
     <string name="color_mode">Kolorowe paski</string>
     <string name="confirm_proceed">Na pewno?</string>
     <string name="settings_cloud">Konto</string>
-    <string name="user">Zaloguj / zarejestruj się</string>
-    <string name="user_syns">Synchronizuj dane</string>
-    <string name="user_update">Wyślij dane</string>
-    <string name="wrong_password">Niepoprawne hasło</string>
-    <string name="sign_up_success">Zarejestrowano konto.</string>
-    <string name="server_error">Usługa niedostępna</string>
-    <string name="upload_success">Wysłano.</string>
-    <string name="log_out">Wylogować?</string>
     <string name="crash_restart">Uruchom aplikację ponownie</string>
     <string name="crash_close">Zamnknij aplikację</string>
     <string name="ui_mode">Układ pasków narzędzi</string>
@@ -170,8 +162,6 @@
     <string name="conn_timeout">Upłynął limit czasu połączenia</string>
     <string name="already_default">Via jest już domyślną przeglądarką.</string>
     <string name="set_to_default">Przeglądarka Via zostanie ustawiona jako domyślna po użyciu jej do otwarcia linku (%1$s). Wybierz ją, aby otworzyć link.</string>
-    <string name="sync_prompt">Lokalne zakładki i ustawienia zostaną nadpisane. Kontynuować?</string>
-    <string name="upload_prompt">Obecne zakładki i ustawienia zostaną wysłane. Kontynuować?</string>
     <string name="none">Nic</string>
     <string name="check_permission">Wymagane uprawnienie: %1$s. Otworzyć teraz ustawienia?</string>
     <string name="permission_storage">Pamięć masowa</string>
@@ -249,7 +239,6 @@
     <string name="ask_first">Zawsze pytaj</string>
     <string name="disable_restore">Nigdy</string>
     <string name="data_file">dane</string>
-    <string name="bookmarks_data_to_long">Dane zakładek są za duże do przesłania, ale inne dane zostaną przesłane. Kontynuować?</string>
     <string name="restore_tabs_hint_settings">Kiedy jesteś w trybie prywatnym, nie zostaną przywrócone żadne karty.</string>
     <string name="web_page_debug">Debugowanie stron</string>
     <string name="web_page_debug_info">Możesz podłączyć urządzenie do komputera i debugować strony przez Chrome\'a (PC), używając adresu \"chrome://inspect\". Pamiętaj, aby przedtem włączyć Debugowanie USB (Ustawienia > Opcje programistyczne).</string>
@@ -266,10 +255,8 @@
     <string name="play_with">Odtwórz w&#8230;</string>
     <string name="show_sniffer_btn_automatically">Pokazuj przycisk wykrywacza automatycznie</string>
     <string name="open_file_failed">Nie znaleziono aplikacji mogącej otworzyć ten plik.</string>
-    <string name="cloud_data_server">Serwer chmury danych</string>
-    <string name="chinese_server">Chiński</string>
-    <string name="global_server">Globalny</string>
-    <string name="switch_cloud_server">Dane serwerów nie są zsynchronizowane. Konieczne będzie ponowne zalogowanie się.</string>
+    <string name="chinese_server">Serwer chiński</string>
+    <string name="global_server">Serwer globalny</string>
     <string name="delete_bookmark_folder">Spowoduje to usunięcie folderu %1$s i znajdujących się w nim zakładek.</string>
     <string name="new_item">Stwórz</string>
     <string name="rule_blocked">Zablokowano: %1$s\nOdśwież, aby zastosować zmiany.</string>
@@ -323,18 +310,11 @@
     <string name="agree_and_continue">Akceptuję</string>
     <string name="disagree">Nie akceptuję</string>
     <string name="exit">Wyjdź</string>
-    <string name="delete_account">Usuń konto</string>
-    <string name="delete_account_request_submitted">Przesłano prośbę o usunięcie konta.</string>
-    <string name="delete_account_hint">Usuń konto z serwera</string>
-    <string name="delete_account_description">Po przesłaniu prośby o usunięcie konta nastąpi wylogowanie z niego, a następnie zostanie ono wprowadzone w 15-dniowy stan hibernacji. Jeśli w tym czasie się na nie zalogujesz, proces zostanie anulowany. Gdy okres hibernacji minie, konto i wszelkie znajdujące się na nim dane zostaną usunięte.\nWprowadź hasło, aby przesłać prośbę.</string>
-    <string name="confirm_to_delete">Potwierdź usunięcie</string>
     <string name="select_all">Zaznacz wszystko</string>
     <string name="open_source_licenses">Licencje kodu źródłowego</string>
     <string name="debugging_info">Szczegóły</string>
     <string name="join_qq_group">Grupa na QQ</string>
     <string name="join_telegram_group">Grupa na Telegramie</string>
-    <string name="follow_me_on_twitter">Profil na X</string>
-    <string name="follow_me_on_weibo">Profil na Weibo</string>
     <string name="paste_and_go">Wklej i przejdź</string>
     <string name="night_filter_for_web_contents">Poziom przyciemnienia stron</string>
     <string name="force_dark_mode_for_web_contents">Wymuszaj ciemny motyw zawartości stron</string>
@@ -383,9 +363,6 @@
     <string name="reset_to_default_settings">Zresetuj do ust. domyślnych</string>
     <string name="manage_favorites">Menedżer ulubionych</string>
     <string name="check_for_updates">Sprawdź aktualizacje</string>
-    <string name="checking_for_updates">Sprawdzam aktualizacje</string>
-    <string name="latest_version_already_installed">Korzystasz z najnowszej wersji</string>
-    <string name="new_version_available">Dostępna nowa wersja</string>
     <string name="download_file">Pobierz</string>
     <string name="delete_hint">Usuń (%1$d)</string>
     <string name="follow_system_dark_mode_on">Śledzenie systemowego trybu ciemnego włączone</string>
@@ -477,8 +454,6 @@
     <string name="blob_error_cache">Nie można przetworzyć pliku pamięci podręcznej obiektu Blob</string>
     <string name="blob_error_data">Nieprawidłowe dane transferu obiektu Blob</string>
     <string name="tineye">TinEye</string>
-    <string name="login_username">Nazwa użytkownika (jeśli konto nie istnieje, zostanie utworzone)</string>
-    <string name="read_and_agree">%1$s i %2$s - akceptuję</string>
     <string name="wechat_official_account">Oficjalne konto Wechat</string>
     <string name="notification_channel_downloads">Download contents</string>
     <string name="notification_channel_foreground">Foreground notification</string>
@@ -623,7 +598,6 @@
     <string name="keep">Zachowaj</string>
     <string name="folder_with_name">%1$s folder</string>
     <string name="splash_agreement">Korzystając z aplikacji Via, akceptujesz treść dokumentów: %1$s i %2$s.</string>
-    <string name="feedback">Opinia</string>
     <string name="view_cookies">Pokaż ciasteczka</string>
     <string name="cookies_for_site">Ciasteczka dla strony %1$s</string>
     <string name="no_cookies">Brak ciasteczek.</string>
@@ -636,7 +610,6 @@
     <string name="search_suggestions_description">Przy korzystaniu z paska adresu sugeruj poniższą zawartość:</string>
     <string name="open_tabs">Otwarte karty</string>
     <string name="fill_in_text">Wypełnij tekst</string>
-    <string name="directory_name">Nazwa folderu</string>
     <string name="default_location">Domyślne miejsce</string>
     <string name="choose_folder">Wybierz folder…</string>
     <string name="permission_denied">Odmowa uprawnień</string>
@@ -1038,7 +1011,6 @@
     <string name="oops">Ups</string>
     <string name="disable_custom_tabs">Wyłącz karty niestandardowe</string>
     <string name="disable_custom_tabs_description">Pomijaj stronę przekierowania, gdy aplikacje firm trzecich otwierają linki poprzez karty niestandardowe</string>
-    <string name="open_file_no_available_options">Brak dostępnych sposobów otwarcia tego pliku.</string>
     <string name="open_option_pdf_preview">Podgląd PDF</string>
     <string name="image_saved_to_gallery">Obraz zapisano w galerii</string>
     <string name="download_image">Pobierz obraz</string>
@@ -1056,8 +1028,7 @@
     <string name="site_conf_exists">Konfiguracja strony dla %1$s już istnieje.</string>
     <string name="disable_predictive_back_gesture">Wyłącz predykcyjny gest powrotu</string>
     <string name="fab_settings_title">Pływający przycisk</string>
-    <string name="fab_actions_summary">W górę: %1$s\nW dół: %2$s\nW lewo: %3$s\nW prawo: %4$s</string>
-    <string name="fab_preview_hint">Przeciągnij pływający przycisk w górę, w dół, w lewo lub w prawo, aby przypisać do niego działanie</string>
+    <string name="fab_preview_hint">Dotknij ikony, aby zmienić działanie</string>
     <string name="operation_show_tabs_panel">Pokaż panel kart</string>
     <string name="select_text">Zaznacz tekst</string>
     <string name="translate_panel_title">Tłumacz stronę internetową</string>

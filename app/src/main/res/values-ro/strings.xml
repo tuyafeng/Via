@@ -127,15 +127,7 @@
     <string name="color_mode">Mod culoare</string>
     <string name="confirm_proceed">Sunteți sigur(ă) că doriți să continuați?</string>
     <string name="settings_cloud">Cont</string>
-    <string name="user">Autentificare/Înregistrare</string>
-    <string name="user_syns">Sincronizare</string>
-    <string name="user_update">Încărcare</string>
-    <string name="wrong_password">Parolă greșită</string>
-    <string name="sign_up_success">Înregistrare completă</string>
-    <string name="server_error">Serviciu indisponibil.</string>
     <string name="sync_completed">Sincronizare finalizată</string>
-    <string name="upload_success">Încărcare finalizată</string>
-    <string name="log_out">Doriți să vă deconectați?</string>
     <string name="crash_restart">Repornire</string>
     <string name="crash_close">Închidere</string>
     <string name="ui_mode">Mod bară de instrumente</string>
@@ -175,8 +167,6 @@
 
     <string name="set_to_default">Va fi setat ca prestabilit după deschiderea linkului %1$s. Alegeți Via pentru a deschide linkul.</string>
 
-    <string name="sync_prompt">Preferințele și setările locale vor fi suprascrise. Continuați?</string>
-    <string name="upload_prompt">Preferințele și setările locale vor fi încărcate. Continuați?</string>
     <string name="none">Niciuna</string>
     <string name="check_permission">%1$s — Permisiune respinsă. Doriți s-o setați acum în setări?</string>
     <string name="restore_tabs_hint">Doriți să restaurați filele din sesiunea trecută?</string>
@@ -245,7 +235,6 @@
     <string name="ask_first">Întreabă înainte</string>
     <string name="disable_restore">Nu întreba</string>
     <string name="data_file">Exportare date</string>
-    <string name="bookmarks_data_to_long">Datele preferințelor sunt prea mari, dar celelalte date for fi importate normal. Continuați?</string>
     <string name="restore_tabs_hint_settings">Filele nu vor fi restaurate când ești în modul Incognito.</string>
     <string name="web_page_debug">Activare depanare pagină</string>
     <string name="web_page_debug_info">Acum puteți conecta telefonul la computer, apoi să depanați pagina web cu Chrome (PC) utilizând \"chrome://inspect\". Nu uitați întâi să activați depanarea USB în meniu: Mai multe instrumente > Instrumente pt. dezvoltatori.</string>
@@ -262,10 +251,8 @@
     <string name="play_with">Redare cu&#8230;</string>
     <string name="show_sniffer_btn_automatically">Afișare buton sniffer automat</string>
     <string name="open_file_failed">Nu se poate găsi aplicația asociată cu deschiderea acestui tip de fișier.</string>
-    <string name="cloud_data_server">Server Cloud</string>
-    <string name="chinese_server">Chinez</string>
-    <string name="global_server">Global</string>
-    <string name="switch_cloud_server">Datele acestor servere nu sunt sincronizate. Va trebui să vă autentificați din nou.</string>
+    <string name="chinese_server">Server chinezesc</string>
+    <string name="global_server">Server global</string>
     <string name="delete_bookmark_folder">Se vor șterge dosarul %1$s și marcajele din el.</string>
     <string name="new_item">Nou</string>
     <string name="rule_blocked">Blocat: %1$s\nReîmprospătați ca să ia efect.</string>
@@ -319,18 +306,11 @@
     <string name="agree_and_continue">Sunt de acord</string>
     <string name="disagree">Nu sunt de acord</string>
     <string name="exit">Ieșire</string>
-    <string name="delete_account">Ștergere cont</string>
-    <string name="delete_account_request_submitted">Cererea de ștergere a contului a fost trimisă</string>
-    <string name="delete_account_hint">Șterge contul de pe server</string>
-    <string name="delete_account_description">După trimiterea cererii de ștergere, contul va fi deconectat și va intra într-o perioadă de ștergere de 15 zile. Dacă vă reconectați și încărcați date în perioada de ștergere, cererea de ștergere va fi anulată. După ce perioada de ștergere se termină, contul și toate datele asociate sunt șterse de pe server.\nVă rugăm introduceți-vă parola pentru a trimite cererea de ștergere.</string>
-    <string name="confirm_to_delete">Confirmare ștergere</string>
     <string name="select_all">Selectați tot</string>
     <string name="open_source_licenses">Licențe open source</string>
     <string name="debugging_info">Informații de depanare</string>
     <string name="join_qq_group">Alăturare în grupul QQ</string>
     <string name="join_telegram_group">Alăturare în grupul Telegram</string>
-    <string name="follow_me_on_twitter">Urmărește-mă pe Twitter</string>
-    <string name="follow_me_on_weibo">Urmărește-mă pe Weibo</string>
     <string name="paste_and_go">Paste &amp; Go</string>
     <string name="night_filter_for_web_contents">Filtru de noapte pentru conținutul web</string>
     <string name="force_dark_mode_for_web_contents">Forțare Mod Întunecat pentru conținutul web</string>
@@ -374,9 +354,6 @@
     <string name="reset_to_default_settings">Resetare la setările prestabilite</string>
     <string name="manage_favorites">Manager de favorite</string>
     <string name="check_for_updates">Căutare actualizări</string>
-    <string name="checking_for_updates">Se caută actualizări…</string>
-    <string name="latest_version_already_installed">Cea mai recentă versiune este deja instalată</string>
-    <string name="new_version_available">Versiune nouă disponibilă</string>
     <string name="download_file">Descărcare</string>
     <string name="delete_hint">Ștergere(%1$d)</string>
     <string name="follow_system_dark_mode_on">Urmarea setării Mod Întunecat a sistemului este activată</string>

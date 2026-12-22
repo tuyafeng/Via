@@ -198,7 +198,6 @@
     </plurals>
     <string name="open_tabs">Onglets ouverts</string>
     <string name="fill_in_text">Remplir le texte</string>
-    <string name="directory_name">Nom du dossier (laisser vide pour la valeur par défaut)</string>
     <string name="default_location">Emplacement par défaut</string>
     <string name="choose_folder">Choisir un dossier…</string>
     <string name="permission_denied">Autorisation refusée</string>
@@ -313,7 +312,6 @@
     <string name="keep">Conserver</string>
     <string name="folder_with_name">Dossier %1$s</string>
     <string name="splash_agreement">En utilisant Via, vous acceptez nos %1$s et %2$s.</string>
-    <string name="feedback">Commentaires</string>
     <string name="view_cookies">Voir les cookies</string>
     <string name="cookies_for_site">Cookies de %1$s</string>
     <string name="no_cookies">Aucun cookie.</string>
@@ -345,12 +343,6 @@
     <string name="color_mode">Affichage en couleur</string>
     <string name="confirm_proceed">Voulez-vous poursuivre cette opération ?</string>
     <string name="settings_cloud">Compte</string>
-    <string name="user">Se connecter/s\'inscrire</string>
-    <string name="user_syns">Restaurer les paramètres</string>
-    <string name="user_update">Sauvegarder les paramètres</string>
-    <string name="wrong_password">Mot de passe erroné</string>
-    <string name="sign_up_success">Inscription réussie</string>
-    <string name="server_error">Service indisponible</string>
     <string name="sync_completed">Synchronisation réussie</string>
     <string name="sync_failed">Échec de la synchronisation</string>
     <string name="password_unchanged">Mot de passe (inchangé)</string>
@@ -406,8 +398,6 @@
     <string name="site_info">Informations sur le site</string>
     <string name="is_on">%s : activé</string>
     <string name="is_off">%s : désactivé</string>
-    <string name="upload_success">Envoi réussi</string>
-    <string name="log_out">Se déconnecter ?</string>
     <string name="crash_restart">Redémarrer l\'application</string>
     <string name="crash_close">Fermer l\'application</string>
     <string name="ui_mode">Mode d\'affichage</string>
@@ -447,8 +437,6 @@
 
     <string name="set_to_default">Sera paramétré par défaut après avoir utilisé le lien ouvert (%1$s), choisir Via pour ouvrir le lien.</string>
 
-    <string name="sync_prompt">Cette action remplacera vos favoris et vos paramètres locaux actuels par ceux du serveur. Continuer ?</string>
-    <string name="upload_prompt">Cette action enverra vos favoris et paramètres locaux actuels vers le serveur. Continuer ?</string>
     <string name="none">Aucun</string>
     <string name="check_permission">%1$s — Permission refusée. Autoriser dans les paramètres maintenant ?</string>
     <string name="permission_storage">Stockage</string>
@@ -759,7 +747,6 @@
     <string name="oops">Oups</string>
     <string name="disable_custom_tabs">Désactiver les onglets personnalisés</string>
     <string name="disable_custom_tabs_description">Ignorer la page de redirection lorsque des applications tierces ouvrent des liens via les onglets personnalisés</string>
-    <string name="open_file_no_available_options">Aucun moyen disponible pour ouvrir ce fichier.</string>
     <string name="open_option_pdf_preview">Prévisualiser le PDF</string>
     <string name="image_saved_to_gallery">Image enregistrée dans la galerie</string>
     <string name="download_image">Télécharger l\'image</string>
@@ -777,8 +764,7 @@
     <string name="site_conf_exists">Une configuration du site existe déjà pour %1$s.</string>
     <string name="disable_predictive_back_gesture">Désactiver le geste de retour prédictif</string>
     <string name="fab_settings_title">Bouton flottant</string>
-    <string name="fab_actions_summary">Haut : %1$s\nBas : %2$s\nGauche : %3$s\nDroite : %4$s</string>
-    <string name="fab_preview_hint">Faites glisser le bouton flottant vers le haut, le bas, la gauche ou la droite pour définir une action</string>
+    <string name="fab_preview_hint">Appuyez sur une icône pour modifier son action</string>
     <string name="operation_show_tabs_panel">Afficher le panneau des onglets</string>
     <string name="select_text">Sélectionner le texte</string>
     <string name="translate_panel_title">Traduire la page web</string>
@@ -824,7 +810,6 @@
     <string name="ask_first">Demander</string>
     <string name="disable_restore">Ne pas restaurer</string>
     <string name="data_file">DataExport</string>
-    <string name="bookmarks_data_to_long">Les données de favoris sont trop volumineuses, mais les autres données vont être envoyées normalement. Continuer ?</string>
     <string name="restore_tabs_hint_settings">Les onglets ne seront pas restaurés quand vous êtes en \"Mode Incognito\".</string>
     <string name="web_page_debug">Activer le débogage des pages web</string>
     <string name="web_page_debug_info">Vous pouvez maintenant connecter votre téléphone à l\'ordinateur, puis déboguer la page web avec Chrome (PC) via \"chrome://inspect\". N\'oubliez pas d\'activer d\'abord le débogage USB dans le menu : Plus d\'outils > Outils de développement.</string>
@@ -841,10 +826,8 @@
     <string name="play_with">Lire avec&#8230;</string>
     <string name="show_sniffer_btn_automatically">Afficher automatiquement le bouton du renifleur</string>
     <string name="open_file_failed">Impossible de trouver une application associée pour ouvrir le fichier</string>
-    <string name="cloud_data_server">Serveur de données cloud</string>
-    <string name="chinese_server">Chinois</string>
-    <string name="global_server">Mondial</string>
-    <string name="switch_cloud_server">Les données de ces serveurs ne sont pas synchronisées. Vous devrez vous reconnecter.</string>
+    <string name="chinese_server">Serveur chinois</string>
+    <string name="global_server">Serveur mondial</string>
     <string name="delete_bookmark_folder">Le dossier %1$s et les favoris qu\'il contient seront supprimés.</string>
     <string name="new_item">Nouveau</string>
     <string name="rule_blocked">Bloqué: %1$s\nactualiser pour prendre en compte le paramètre.</string>
@@ -897,18 +880,11 @@
     <string name="agree_and_continue">Accepter</string>
     <string name="disagree">Refuser</string>
     <string name="exit">Quitter</string>
-    <string name="delete_account">Supprimer le compte</string>
-    <string name="delete_account_request_submitted">La demande de suppression du compte a été envoyée.</string>
-    <string name="delete_account_hint">Supprimer le compte du serveur</string>
-    <string name="delete_account_description">Après l\'envoi de la demande de suppression, le compte sera déconnecté et un délai d\'attente de 15 jours commencera. Si vous vous reconnectez au compte et envoyez des données pendant ce délai, votre demande de suppression sera annulée. À l\'expiration du délai, le compte et les données associées seront entièrement supprimés du serveur.\nVeuillez saisir votre mot de passe pour envoyer la demande.</string>
-    <string name="confirm_to_delete">Confirmer la suppression</string>
     <string name="select_all">Tout sélectionner</string>
     <string name="open_source_licenses">Licences open source</string>
     <string name="debugging_info">Informations de débogage</string>
     <string name="join_qq_group">Rejoindre le groupe QQ</string>
     <string name="join_telegram_group">Rejoindre le groupe Telegram</string>
-    <string name="follow_me_on_twitter">Me suivre sur Twitter</string>
-    <string name="follow_me_on_weibo">Me suivre sur Weibo</string>
     <string name="paste_and_go">Coller et ouvrir</string>
     <string name="night_filter_for_web_contents">Filtre de nuit pour le contenu web</string>
     <string name="force_dark_mode_for_web_contents">Forcer le mode sombre pour le contenu web</string>
@@ -957,9 +933,6 @@
     <string name="reset_to_default_settings">Rétablir les paramètres par défaut</string>
     <string name="manage_favorites">Gestionnaire de favoris</string>
     <string name="check_for_updates">Rechercher des mises à jour</string>
-    <string name="checking_for_updates">Recherche de mises à jour</string>
-    <string name="latest_version_already_installed">La dernière version est déjà installée</string>
-    <string name="new_version_available">Nouvelle version disponible</string>
     <string name="download_file">Télécharger</string>
     <string name="delete_hint">Supprimer (%1$d)</string>
     <string name="follow_system_dark_mode_on">Le suivi du mode sombre du système est activé</string>
@@ -1051,8 +1024,6 @@
     <string name="blob_error_cache">Impossible de traiter le fichier de cache du Blob</string>
     <string name="blob_error_data">Données de transfert du Blob non valides</string>
     <string name="tineye">TinEye</string>
-    <string name="login_username">Nom d\'utilisateur (le compte sera créé s\'il n\'existe pas)</string>
-    <string name="read_and_agree">Veuillez lire et accepter %1$s et %2$s</string>
     <string name="wechat_official_account">Compte officiel WeChat</string>
     <string name="notification_channel_downloads">Téléchargements</string>
     <string name="notification_channel_foreground">Notification de premier plan</string>

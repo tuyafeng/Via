@@ -127,15 +127,7 @@
     <string name="color_mode">Color mode</string>
     <string name="confirm_proceed">Sigurado ka bang gusto mong magpatuloy?</string>
     <string name="settings_cloud">Account</string>
-    <string name="user">Maglog in/sign up</string>
-    <string name="user_syns">Sync</string>
-    <string name="user_update">Upload</string>
-    <string name="wrong_password">Maling password.</string>
-    <string name="sign_up_success">Matagumpay na nakasign-up</string>
-    <string name="server_error">Walang Service</string>
     <string name="sync_completed">Kompletong nai-sync</string>
-    <string name="upload_success">Kompletong na-upload</string>
-    <string name="log_out">Log out?</string>
     <string name="crash_restart">Restart</string>
     <string name="crash_close">Close</string>
     <string name="ui_mode">Toolbar UI mode</string>
@@ -175,8 +167,6 @@
 
     <string name="set_to_default">Ito ay nakaset na sa default pagkatapos mabuksan ang link na %1$s. Pakipili ng Via para mabuksan ang link.</string>
 
-    <string name="sync_prompt">Ang mga kasalukuyang local na bookmark at setting ay mapapatungan. Patuloy?</string>
-    <string name="upload_prompt">Ang mga kasalukuyang local na bookmark ay iu-upload. Patuloy?</string>
     <string name="none">Wala</string>
     <string name="check_permission">%1$s — Bigong makapermiso. Gusto mo bang iset mismo sa Settings?</string>
     <string name="restore_tabs_hint">Gusto mo bang ibalik ang mga hindi nasarang tabs galing sa huling sesyon?</string>
@@ -245,7 +235,6 @@
     <string name="ask_first">Unahing magtanong </string>
     <string name="disable_restore">Huwag i-restore</string>
     <string name="data_file">Pagluwas ng data</string>
-    <string name="bookmarks_data_to_long">Ang data ng mga bookmark ay sobrang laki para maupload ngunit ang ibang data ay matagumpay na naupload. Patuloy?</string>
     <string name="restore_tabs_hint_settings">Ang mga tab ay hindi marerestore kung ikaw ay naka-incognito.</string>
     <string name="web_page_debug">I-enable webpage debugging</string>
     <string name="web_page_debug_info">Ngayong pwede mo na makonekta ang phone mo sa kompyuter, i-debug ang webpage gamit ang Chrome(PC) gamit ang \"chrome://inspect\". Tandaan na i-enable muna ang USB Debugging sa menu: More Tools > Developer Tools.</string>
@@ -262,10 +251,8 @@
     <string name="play_with">I-play gamit &#8230;</string>
     <string name="show_sniffer_btn_automatically">Awtomatikong ipakita ang sniffer button</string>
     <string name="open_file_failed">Hindi makahanap ng associated app para mabuksan ang file</string>
-    <string name="cloud_data_server">Cloud data server</string>
-    <string name="chinese_server">Chinese</string>
-    <string name="global_server">Global</string>
-    <string name="switch_cloud_server">Ang data ng mga server na ito ay hindi masynchonize. Kailangan mong mag-log muli.</string>
+    <string name="chinese_server">Server sa China</string>
+    <string name="global_server">Pandaigdigang server</string>
     <string name="delete_bookmark_folder">Made-delete ang folder na %1$s at ang mga bookmark na nasa loob nito.</string>
     <string name="new_item">Bago</string>
     <string name="rule_blocked">Nablock: %1$s\nI-refresh para umipekto.</string>
@@ -319,18 +306,11 @@
     <string name="agree_and_continue">Sang-ayon</string>
     <string name="disagree">Hindi sang-ayon</string>
     <string name="exit">Exit</string>
-    <string name="delete_account">I-delete ang account</string>
-    <string name="delete_account_request_submitted">Ang account deletion request ay naisumite na.</string>
-    <string name="delete_account_hint">Delete the account from the server</string>
-    <string name="delete_account_description">Pagkatapos mong magsumite ng deletion request, ang account mo ay malolog-out at papasok sa 15-day deletion waiting-period.Kung maglologin ka muli at maguupload ng data habang nasa waiting-period, ang deletion request mo ay babawiin. Pagkatapos maexpire ang waiting-period, ang account mo at ibang data ay kompletong madedelete sa server.\nPakilagay ng iyong password para masumite ang request.</string>
-    <string name="confirm_to_delete">Kompirmahin para madelete</string>
     <string name="select_all">Piliin lahat</string>
     <string name="open_source_licenses">Open source licenses</string>
     <string name="debugging_info">Debugging Impormasyon</string>
     <string name="join_qq_group">Sumali sa QQ group</string>
     <string name="join_telegram_group">Sumali sa Telegram group</string>
-    <string name="follow_me_on_twitter">I-follow ako sa Twitter</string>
-    <string name="follow_me_on_weibo">I-follow ako sa Weibo</string>
     <string name="paste_and_go">I-paste &amp; Go</string>
     <string name="night_filter_for_web_contents">Panggabing filter para sa web contents</string>
     <string name="force_dark_mode_for_web_contents">Pwersahang idilim para sa web contents</string>
@@ -374,9 +354,6 @@
     <string name="reset_to_default_settings">I-reset sa default settings</string>
     <string name="manage_favorites">Favorite manager</string>
     <string name="check_for_updates">I-check kung may updates</string>
-    <string name="checking_for_updates">Chinecheck kung may updates</string>
-    <string name="latest_version_already_installed">Pinakabagong beryon ay nainstall na</string>
-    <string name="new_version_available">May bagong version</string>
     <string name="download_file">I-download</string>
     <string name="delete_hint">I-delete ang(%1$d)</string>
     <string name="follow_system_dark_mode_on">Sundin ang system dark mode is nakaenable</string>

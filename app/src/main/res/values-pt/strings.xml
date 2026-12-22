@@ -120,15 +120,7 @@
     <string name="color_mode">Modo colorido</string>
     <string name="confirm_proceed">Você tem certeza de que quer fazer isso?</string>
     <string name="settings_cloud">Conta</string>
-    <string name="user">Entrar/Inscreva-se</string>
-    <string name="user_syns">Sincronizar</string>
-    <string name="user_update">Enviar</string>
-    <string name="wrong_password">Senha incorreta.</string>
-    <string name="sign_up_success">Registrado com sucesso.</string>
-    <string name="server_error">Serviço indisponível.</string>
     <string name="sync_completed">Sincronização concluída</string>
-    <string name="upload_success">Envio concluído</string>
-    <string name="log_out">Sair?</string>
     <string name="crash_restart">Reiniciar app</string>
     <string name="crash_close">Fechar app</string>
     <string name="ui_mode">Interface</string>
@@ -168,8 +160,6 @@
     
     <string name="set_to_default">Ele será definido como padrão após usá-lo para abrir um link (%1$s). Por favor, escolha o Via para abrir o link.</string>
 
-    <string name="sync_prompt">Isso irá substituir os seus favoritos e configurações locais. Continuar?</string>
-    <string name="upload_prompt">Isso carregará os seus favoritos e as configurações locais atuais. Continuar?</string>
     <string name="none">Nenhum</string>
     <string name="check_permission">%1$s — Permissão negada. Defini-las nas configurações agora?</string>
     <string name="restore_tabs_hint">Restaurar as guias não fechadas da última vez?</string>
@@ -215,4 +205,6 @@
     <string name="cancel">Cancelar</string>
     <string name="copy">Copiar</string>
     <string name="paste">Colar</string>
+    <string name="chinese_server">Servidor da China</string>
+    <string name="global_server">Servidor global</string>
 </resources>

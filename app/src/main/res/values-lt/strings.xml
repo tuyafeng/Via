@@ -126,15 +126,7 @@
     <string name="color_mode">Spalvotas režimas</string>
     <string name="confirm_proceed">Ar jūs tikrai norite tai padaryti?</string>
     <string name="settings_cloud">Paskyra</string>
-    <string name="user">Prisijungti/sukurti paskyrą</string>
-    <string name="user_syns">Sinchronizuoti</string>
-    <string name="user_update">Nusiųsti</string>
-    <string name="wrong_password">Neteisingas slaptažodis</string>
-    <string name="sign_up_success">Paskyros sukūrimas sėkmingas</string>
-    <string name="server_error">Paslauga negalima</string>
     <string name="sync_completed">Sinchronizavimas sėkmingas</string>
-    <string name="upload_success">Nusiuntimas sėkmingas</string>
-    <string name="log_out">Atsijungti?</string>
     <string name="crash_restart">Perkrauti programėlę</string>
     <string name="crash_close">Uždaryti programėlę</string>
     <string name="ui_mode">UI Režimas</string>
@@ -174,8 +166,6 @@
 
     <string name="set_to_default">Tai taps pagrindiniu po to kai atidarysimi šį adresą(%1$s), prašome pasirinkti Via adreso atidarymui</string>
 
-    <string name="sync_prompt">Tai perrašys dabartines žymes ir nustatymus. Tęsti?</string>
-    <string name="upload_prompt">Tai išsiųs dabartines žymes ir nustatymus. Tęsti?</string>
     <string name="none">Tuščia</string>
     <string name="check_permission">%1$s — Leidimas negautas. Nustatyti nustatymuose?</string>
     <string name="restore_tabs_hint">Grąžinti neuždarytus skirtukus iš praėjusios naršymo sesijos?</string>
@@ -244,7 +234,6 @@
     <string name="ask_first">Paklausti</string>
     <string name="disable_restore">Negrąžinti</string>
     <string name="data_file">Duomenų eksportavimas</string>
-    <string name="bookmarks_data_to_long">Žymės užima per daug vietos, tačiau kiti duomenys bus įkelti. Tęsti?</string>
     <string name="restore_tabs_hint_settings">Kai esate \"Inkognito\" skirtukai nebus grąžinami</string>
     <string name="web_page_debug">Įjungti puslapių derinimą</string>
     <string name="web_page_debug_info">Galite prijungti savo įrenginį prie kompiuterio ir derinti su Chrome naudojant \"chrome://inspect\". Nepamirškite įjungti USB derinimo Nustatymai > Kūrėjo nustatymai.</string>
@@ -261,10 +250,8 @@
     <string name="play_with">Paleisti naudojant&#8230;</string>
     <string name="show_sniffer_btn_automatically">Automatiškai rodyti media atsisiuntimo mygtuką</string>
     <string name="open_file_failed">Programėlė nesurasta</string>
-    <string name="cloud_data_server">Debesų serveris</string>
-    <string name="chinese_server">Kinijos</string>
-    <string name="global_server">Pasaulio</string>
-    <string name="switch_cloud_server">Šių serverių duomenys nesinchronizuoti. Jums gali prireikti prisijungti iš naujo.</string>
+    <string name="chinese_server">Kinijos serveris</string>
+    <string name="global_server">Pasaulinis serveris</string>
     <string name="delete_bookmark_folder">Bus pašalintas aplankas %1$s ir jame esančios žymės.</string>
     <string name="rule_blocked">Blokuota: %1$s\perkraukite puslapį.</string>
     <string name="rule_unblocked">Atblokuota: %1$s\perkraukite puslapį.</string>

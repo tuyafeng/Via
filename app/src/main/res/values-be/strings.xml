@@ -121,15 +121,7 @@
     <string name="color_mode">Колеравы рэжым</string>
    <string name="confirm_proceed">Вы ўпэўнены, што хочаце гэтага?</string>
     <string name="settings_cloud">Уліковы запіс</string>
-   <string name="user">Увайсці або стварыць улік. запіс</string>
-   <string name="user_syns">Сінхранізаваць</string>
-   <string name="user_update">Запампаваць</string>
-   <string name="wrong_password">Няправільны пароль.</string>
-   <string name="sign_up_success">Уліковы запіс быў створаны.</string>
-   <string name="server_error">Сэрвіс недаступны.</string>
    <string name="sync_completed">Сінхранізацыя завершана</string>
-   <string name="upload_success">Запампоўка завершана</string>
-   <string name="log_out">Выйсці?</string>
    <string name="crash_restart">Перазапусціць праграму</string>
    <string name="crash_close">Закрыць праграму</string>
    <string name="ui_mode">Выгляд UI</string>
@@ -158,8 +150,6 @@
    <string name="conn_timeout">Тэрмін злучэння выйшаў</string>
    <string name="already_default">Ужо перадвызначаны</string>
    <string name="set_to_default">Via будзе ўсталяваны перадвызначаным пасля адкрыцця спасылкі: %1$s. І выбару Via для яе адкрыцця.</string>
-   <string name="sync_prompt">Будуць перазапісаны ўсе лакальныя закладкі і налады. Працягнуць?</string>
-   <string name="upload_prompt">Будуць запампаваны лакальныя закладкі і налады. Працягнуць?</string>
    <string name="none">Няма</string>
    <string name="check_permission">%1$s — Доступ заблакаваны. Дазволіць у наладах зараз?</string>
     <string name="restore_tabs_hint">Аднавіць мінулыя незакрытыя укладкі?</string>
@@ -232,7 +222,6 @@
    <string name="unblock_domain">Unblock Domain</string>
    <string name="unblock_url">Unblock Link</string>
    <string name="block_url">Block Link</string>
-    <string name="bookmarks_data_to_long">Bookmarks data is too big to upload, but other data will be normally uploaded. Continue?</string>
    <string name="restore_tabs_hint_settings">Tabs will not be restored when you are in \"Incognito Mode\"</string>
    <string name="web_page_debug">Enable Web Page Debugging</string>
    <string name="web_page_debug_info">Now You can connect your phone to computer, then debug web page with Chrome(PC) using \"chrome://inspect\". Remember to enable USB Debugging in Settings &gt; Developer options first.</string>
@@ -249,10 +238,8 @@
    <string name="play_with">Play with…</string>
    <string name="show_sniffer_btn_automatically">Show Sniffer Button Automatically</string>
    <string name="open_file_failed">Unable to find associated app to open file</string>
-   <string name="cloud_data_server">Cloud Data Server</string>
-   <string name="chinese_server">Chinese</string>
-   <string name="global_server">Global</string>
-   <string name="switch_cloud_server">The data of these servers are not synchronized. You will be required to log in again.</string>
+   <string name="chinese_server">Кітайскі сервер</string>
+   <string name="global_server">Глабальны сервер</string>
    <string name="delete_bookmark_folder">Папка %1$s і закладкі ў ёй будуць выдалены.</string>
    <string name="new_item">New</string>
    <string name="rule_blocked">Blocked: %1$s\nrefresh to take effect.</string>

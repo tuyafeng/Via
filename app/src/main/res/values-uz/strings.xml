@@ -125,15 +125,7 @@
     <string name="color_mode">Rangli rejim</string>
     <string name="confirm_proceed">Davom etishni istaysizmi?</string>
     <string name="settings_cloud">Hisob</string>
-    <string name="user">Kirish/Ro‘yxatdan o‘tish</string>
-    <string name="user_syns">Sinxronlash</string>
-    <string name="user_update">Yuklash</string>
-    <string name="wrong_password">Parol noto‘g‘ri.</string>
-    <string name="sign_up_success">Ro‘yxatdan o‘tish yakunlandi</string>
-    <string name="server_error">Xizmat mavjud emas.</string>
     <string name="sync_completed">Sinxronlash yakunlandi</string>
-    <string name="upload_success">Muvaffaqiyatli yuklandi</string>
-    <string name="log_out">Chiqish?</string>
     <string name="crash_restart">Qayta ishga tushirish</string>
     <string name="crash_close">Yopish</string>
     <string name="ui_mode">Interfeys ko‘rinishi</string>
@@ -173,8 +165,6 @@
 
     <string name="set_to_default">%1$s havolasi ochilganidan keyin doimiy brauzer sifatida o‘rnatiladi. Havolani ochish uchun Via brauzerini tanlang.</string>
 
-    <string name="sync_prompt">Joriy mahalliy bukmarklar va sozlamalar ustiga yoziladi. Davom etasizmi?</string>
-    <string name="upload_prompt">Joriy mahalliy bukmarklar va sozlamalar yuklanadi. Davom etasizmi?</string>
     <string name="none">Yo‘q</string>
     <string name="check_permission">%1$s — Ruxsat berilmadi. Hoziroq sozlamalarda o‘rnatilsinmi?</string>
     <string name="restore_tabs_hint">Oxirgi marta yopilmagan varaqlar tiklansinmi?</string>
@@ -243,7 +233,6 @@
     <string name="ask_first">Avval so‘ralsin</string>
     <string name="disable_restore">Tiklanmasin</string>
     <string name="data_file">Ma’lumotlarni eksport qilish</string>
-    <string name="bookmarks_data_to_long">Bukmarkdagi ma’lumotlar yuklash uchun juda katta, lekin boshqa ma’lumotlar odatdagidek yuklanadi. Davom etasizmi?</string>
     <string name="restore_tabs_hint_settings">\"Inkognito rejimi\" bilan kirsangiz varaqlarni tiklab bo‘lmaydi.</string>
     <string name="web_page_debug">Nosozlik sahifalari</string>
     <string name="web_page_debug_info">Endi siz telefoningizni kompyuterga ulashingiz, keyin \"chrome://inspect\" yordamida saytni Chrome (ShK) yordamida tuzatishingiz mumkin. Menyuda avval USB nosozlikni tuzatishni yoqishni unutmang: Qo‘shimcha sozlamalar > Dasturchi sozlamalari.</string>
@@ -260,10 +249,8 @@
     <string name="play_with">Ijro etish&#8230;</string>
     <string name="show_sniffer_btn_automatically">Tahlil tugmasini avtomatik ko‘rsatish</string>
     <string name="open_file_failed">Faylni ochish uchun ilova topilmadi</string>
-    <string name="cloud_data_server">Bulutli server</string>
-    <string name="chinese_server">Xitoy</string>
-    <string name="global_server">Global</string>
-    <string name="switch_cloud_server">Serverdagi ma’lumotlar sinxronlashtirilmagan. Buning uchun tizimga kirishingiz kerak.</string>
+    <string name="chinese_server">Xitoy serveri</string>
+    <string name="global_server">Global server</string>
     <string name="delete_bookmark_folder">%1$s jildi va undagi xatchoʻplar oʻchiriladi.</string>
     <string name="new_item">Yangi</string>
     <string name="rule_blocked">Bloklangan: %1$s\nKuchga kirishi uchun yangilang.</string>
@@ -317,18 +304,11 @@
     <string name="agree_and_continue">Roziman</string>
     <string name="disagree">Rad etish</string>
     <string name="exit">Chiqish</string>
-    <string name="delete_account">Hisobni o‘chirish</string>
-    <string name="delete_account_request_submitted">Hisobni o‘chirish so‘rovi yuborildi.</string>
-    <string name="delete_account_hint">Hisob serverdan o‘chirib tashlanadi</string>
-    <string name="delete_account_description">O‘chirish so‘rovi yuborilganidan so‘ng, hisob tizimdan chiqariladi va 15 kunlik o‘chirish muddatini kiritadi. Agar shu vaqt ichida qaytadan kirsangiz va ma’lumotlarni yuklasangiz, o‘chirish so‘rovi bekor qilinadi. Kutish muddati tugagandan so‘ng, hisob va tegishli ma’lumotlar serverdan butunlay o‘chiriladi.\nSo‘rovni yuborish uchun parolingizni kiriting.</string>
-    <string name="confirm_to_delete">O‘chirishni tasdiqlang</string>
     <string name="select_all">Hammasini tanlash</string>
     <string name="open_source_licenses">Ochiq kodli litsenziyalar</string>
     <string name="debugging_info">Nosozlik haqida</string>
     <string name="join_qq_group">QQ guruhiga qo‘shilish</string>
     <string name="join_telegram_group">Telegram guruhiga qo‘shilish</string>
-    <string name="follow_me_on_twitter">Twitterda kuzatish</string>
-    <string name="follow_me_on_weibo">Weiboda kuzatish</string>
     <string name="paste_and_go">Joylash &amp; o‘tish</string>
     <string name="night_filter_for_web_contents">Kontentlar uchun tungi filtr</string>
     <string name="force_dark_mode_for_web_contents">Majburiy qorong‘i sahifa rejimi</string>
@@ -372,9 +352,6 @@
     <string name="reset_to_default_settings">Asliga qaytarish</string>
     <string name="manage_favorites">Boshqaruv</string>
     <string name="check_for_updates">Yangilanishlarni tekshirish</string>
-    <string name="checking_for_updates">Yangilanishlar tekshirilmoqda</string>
-    <string name="latest_version_already_installed">Oxirgi versiya allaqachon o‘rnatilgan</string>
-    <string name="new_version_available">Yangi versiya mavjud</string>
     <string name="download_file">Yuklab olish</string>
     <string name="delete_hint">O‘chirish (%1$d)</string>
     <string name="follow_system_dark_mode_on">Tizim qorong‘i rejimidan foydalanish</string>
@@ -457,8 +434,6 @@
     <string name="theme_color_light">Yorqin</string>
     <string name="processing_blob_data">Pufakli ma’lumotlar qayta ishlanmoqda…</string>
     <string name="tineye">TinEye</string>
-    <string name="login_username">Ism (agar mavjud bo‘lmasa, hisob yaratiladi)</string>
-    <string name="read_and_agree">Iltimos, %1$s va %2$sni o‘qing va rozilik bildiring</string>
     <string name="wechat_official_account">Wechat rasmiy hisob</string>
     <string name="notification_channel_downloads">Kontentni yuklab olish</string>
     <string name="notification_channel_foreground">Oldindan bildirishnoma</string>

@@ -122,15 +122,7 @@
     <string name="color_mode">Szín Mód</string>
     <string name="confirm_proceed">Biztosan ezt szeretnéd tenni?</string>
     <string name="settings_cloud">Profil</string>
-    <string name="user">Bejelentkezés/Regisztráció</string>
-    <string name="user_syns">Szinkronizálás</string>
-    <string name="user_update">Feltöltés</string>
-    <string name="wrong_password">Hibás jelszó.</string>
-    <string name="sign_up_success">Sikeres regisztáció.</string>
-    <string name="server_error">A szolgáltatás nem elérhető.</string>
     <string name="sync_completed">Szinkronizáció kész</string>
-    <string name="upload_success">Feltöltés kész</string>
-    <string name="log_out">Kijelentkezel?</string>
     <string name="crash_restart">Alkalmazás újraindítása</string>
     <string name="crash_close">Alkalmazád bezárása</string>
     <string name="ui_mode">Felület típusa</string>
@@ -170,8 +162,6 @@
 
     <string name="set_to_default">Alapértelmezésként lesz beállítva egy link megnyitása után, kérlek válaszd ki a Via-t link megnyitásához.</string>
 
-    <string name="sync_prompt">Ez felül fogja írni az aktuális helyi könyvjelzőidet és beállításaidat. Folytatod?</string>
-    <string name="upload_prompt">Ez fel fogja tölteni az aktuális helyi könyvjelzőidet és beállításaidat. Folytatod?</string>
     <string name="none">Semmi</string>
     <string name="check_permission">%1$s — Hozzáférés megtagadva. Beállítod most a beállításoknál?</string>
     <string name="restore_tabs_hint">Visszaállítod a legutóbbi böngészés nem bezárt lapjait?</string>
@@ -235,4 +225,6 @@
     <string name="cancel">Mégse</string>
     <string name="copy">Másolás</string>
     <string name="paste">Beillesztés</string>
+    <string name="chinese_server">Kínai szerver</string>
+    <string name="global_server">Globális szerver</string>
 </resources>
