@@ -773,7 +773,7 @@
     <string name="site_info">Informace o webu</string>
     <string name="is_on">%s je zapnuto</string>
     <string name="is_off">%s je vypnuto</string>
-    <string name="is_required">%s je vyžadováno</string>
+    <string name="is_required">Zadejte prosím %1$s</string>
     <string name="close_tab_description">Zavřít %s</string>
     <string name="choose_toolbar_mode_to_enable_tab_bar">Pro povolení lišty karet prosím vyberte jiný režim rozhraní lišty</string>
     <string name="import_data_failed_file_too_large">Soubor je příliš velký a nelze jej importovat</string>
@@ -966,6 +966,8 @@
     <string name="font">Písmo</string>
     <string name="unable_to_add_font">Písmo nelze přidat, kód chyby: %1$d</string>
     <string name="export_thread">Exportovat konverzaci</string>
+    <string name="hide_password">Skrýt heslo</string>
+    <string name="show_password">Zobrazit heslo</string>
     <string name="password_manager">Správce hesel</string>
     <string name="offer_to_save_passwords">Nabízet ukládání hesel</string>
     <string name="sites_that_never_save_passwords">Weby, kde se hesla nikdy neukládají</string>
