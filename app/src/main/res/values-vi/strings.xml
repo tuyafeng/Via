@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources tools:ignore="MissingTranslation" xmlns:tools="http://schemas.android.com/tools">
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="app_name">Via</string>
     <string name="new_tab">Tab mới</string>
     <string name="open_in_new_tab">Mở trong tab mới</string>
@@ -9,6 +9,7 @@
     <string name="bookmarks">Dấu trang</string>
     <string name="add_bookmark">Thêm dấu trang</string>
     <string name="night_mode">Chế độ tối</string>
+    <string name="day_mode">Chế độ sáng</string>
     <string name="copy_link">Sao chép liên kết</string>
     <string name="block_domain">Chặn tên miền</string>
     <string name="unblock_domain">Bỏ chặn tên miền</string>
@@ -49,6 +50,7 @@
     <string name="edit_bookmark">Chỉnh sửa dấu trang</string>
     <string name="edit">Chỉnh sửa</string>
     <string name="incognito">Ẩn danh</string>
+    <string name="exit_incognito">Thoát ẩn danh</string>
     <string name="find_in_page">Tìm trong trang</string>
     <string name="download_pending">Đang bắt đầu tải xuống\u2026</string>
     <string name="cannot_download">Chỉ có thể tải xuống từ các URL \"http\" hoặc \"https\".</string>
@@ -65,6 +67,7 @@
     <string name="google">Google</string>
     <string name="sougou">Sogou</string>
     <string name="block_ads">Chặn quảng cáo</string>
+    <string name="disable_adblock">Vô hiệu hóa chặn</string>
     <string name="form_resubmission">Gửi lại biểu mẫu</string>
     <string name="confirm_form_resubmission">Bạn có muốn gửi lại dữ liệu không?</string>
     <string name="refuse">Từ chối</string>
@@ -113,6 +116,7 @@
     <string name="url_box">Nội dung thanh URL</string>
     <string name="url_box_domain">Tên miền</string>
     <string name="desktop_site">Web máy tính</string>
+    <string name="mobile_site">Trang di động</string>
     <string name="view_source">Xem mã nguồn</string>
     <string name="translate">Dịch</string>
     <string name="edit_folder">Chỉnh sửa thư mục</string>
@@ -155,6 +159,9 @@
     <string name="set_to_default">Sẽ được đặt làm mặc định sau khi mở liên kết %1$s. Vui lòng chọn Via để mở liên kết.</string>
     <string name="none">Không có</string>
     <string name="check_permission">%1$s — Quyền bị từ chối. Bạn có muốn mở Cài đặt để cấp quyền không?</string>
+    <string name="permission_storage">Bộ nhớ</string>
+    <string name="permission_local_network">Mạng nội bộ</string>
+    <string name="permission_camera_and_microphone">Máy ảnh và micrô</string>
     <string name="restore_tabs_hint">Bạn có muốn khôi phục các tab chưa đóng từ phiên trước không?</string>
     <string name="restore_tabs">Khôi phục tab khi khởi động</string>
     <string name="log_page_hint">Danh sách chặn nằm ở %1$s.\nBạn có thể chỉnh sửa danh sách hoặc nhấn giữ mục bên dưới để bật/tắt chặn.</string>
@@ -179,6 +186,7 @@
     <string name="open_in_background">Mở ở chế độ nền</string>
     <string name="requires_http_or_https">Chỉ hoạt động với các URL \"http\" hoặc \"https\".</string>
     <string name="full_screen">Toàn màn hình</string>
+    <string name="exit_fullscreen">Thoát toàn màn hình</string>
     <string name="settings_general">Chung</string>
     <string name="no_bookmark">Không có dấu trang</string>
     <string name="import_or_export_bookmarks">Nhập/xuất dấu trang</string>
@@ -273,8 +281,6 @@
     <string name="help">Trợ giúp</string>
     <string name="learn_more">Tìm hiểu thêm</string>
     <plurals name="filters">
-        <item quantity="zero">0 bộ lọc</item>
-        <item quantity="one">1 bộ lọc</item>
         <item quantity="other">%d bộ lọc</item>
     </plurals>
     <string name="updated_">đã cập nhật %1$s</string>
@@ -315,6 +321,9 @@
     <string name="done">Xong</string>
     <string name="root_folder">Thư mục gốc</string>
     <string name="delete_item">Thao tác này sẽ xóa %1$s.</string>
+    <string name="clear_debug_logs">Điều này sẽ xóa nhật ký gỡ lỗi.</string>
+    <string name="password_will_be_deleted">Thao tác này sẽ xóa mật khẩu đã lưu cho %2$s trên %1$s.</string>
+    <string name="no_username">Không có tên người dùng</string>
     <string name="item_has_been_deleted">Đã xóa \"%1$s\"</string>
     <string name="undo">Khôi phục</string>
     <string name="opened_in_background">Đã mở tab mới ở chế độ nền</string>
@@ -336,6 +345,8 @@
     <string name="clear_website_icon_cache_description">Lưu ý rằng thao tác này sẽ xóa tất cả biểu tượng yêu thích trên trang chủ. Mỗi biểu tượng sẽ được tải lại vào lần tiếp theo bạn truy cập trang web tương ứng.</string>
     <string name="favorite_icon">Biểu tượng mục yêu thích</string>
     <string name="save">Lưu</string>
+    <string name="reset_menu">Điều này sẽ khôi phục menu mặc định.</string>
+    <string name="reset_context_menu">Điều này sẽ khôi phục menu ngữ cảnh mặc định.</string>
     <string name="reset_to_default_settings">Khôi phục cài đặt mặc định</string>
     <string name="manage_favorites">Quản lý mục yêu thích</string>
     <string name="check_for_updates">Kiểm tra cập nhật</string>
@@ -391,6 +402,7 @@
     <string name="today_and_yesterday">Hôm nay và hôm qua</string>
     <string name="last_seven_days">7 ngày qua</string>
     <string name="all_time">Mọi lúc</string>
+    <string name="history_will_be_cleared">Thao tác này sẽ xóa lịch sử duyệt web của %1$s.</string>
     <string name="save_as_pdf">Lưu dưới dạng PDF</string>
     <string name="export">Xuất</string>
     <string name="export_successfully">Xuất thành công</string>
@@ -432,6 +444,7 @@
     <string name="blob_error_data">Dữ liệu truyền Blob không hợp lệ</string>
     <string name="tineye">TinEye</string>
     <string name="wechat_official_account">Tài khoản chính thức WeChat</string>
+    <string name="wechat_scan_to_follow">Quét bằng WeChat để theo dõi tài khoản chính thức “Trình duyệt Via”</string>
     <string name="notification_channel_downloads">Nội dung tải xuống</string>
     <string name="notification_channel_foreground">Thông báo chạy nền</string>
     <string name="download_progress">%1$s/%2$s</string>
@@ -461,26 +474,18 @@
     <string name="go_back">Quay lại</string>
     <string name="hide_popup_window">Ẩn cửa sổ bật lên</string>
     <plurals name="open_tabs">
-        <item quantity="zero">0 tab</item>
-        <item quantity="one">1 tab</item>
         <item quantity="other">%d tab</item>
     </plurals>
     <string name="qr_code">Mã QR</string>
     <string name="download_speed_unknown">Không rõ</string>
     <string name="download_eta_unknown">-</string>
     <plurals name="hours_left">
-        <item quantity="zero">Còn 0 giờ</item>
-        <item quantity="one">Còn 1 giờ</item>
         <item quantity="other">Còn %d giờ</item>
     </plurals>
     <plurals name="mins_left">
-        <item quantity="zero">Còn 0 phút</item>
-        <item quantity="one">Còn 1 phút</item>
         <item quantity="other">Còn %d phút</item>
     </plurals>
     <plurals name="secs_left">
-        <item quantity="zero">Còn 0 giây</item>
-        <item quantity="one">Còn 1 giây</item>
         <item quantity="other">Còn %d giây</item>
     </plurals>
     <string name="ignore_site_message_for_a_minute">Bỏ qua thông báo của trang này trong một phút</string>
@@ -656,6 +661,9 @@
     <string name="load_skin">Tải giao diện</string>
     <string name="load_skin_failed">Tải giao diện thất bại</string>
     <string name="skin_changed">Đã đổi giao diện</string>
+    <string name="skin_icons">Skin icons</string>
+    <string name="skin_icon_ui">Interface icons</string>
+    <string name="skin_icon_menu">Menu icons</string>
     <string name="import_script_from_url">Nhập script từ URL</string>
     <string name="import_script_from_file">Nhập script từ tệp</string>
     <string name="script_invalid">Script không hợp lệ</string>
@@ -685,7 +693,34 @@
     <string name="sync_data">Dữ liệu đồng bộ</string>
     <string name="delimiter">, </string>
     <string name="sync_completed">Đồng bộ xong</string>
+    <string name="sync_partial_failure">Đồng bộ hóa không thành công một phần</string>
+    <string name="sync_type_separator">", "</string>
+    <string name="sync_type_error">%1$s: %2$s</string>
     <string name="sync_failed">Đồng bộ thất bại</string>
+    <string name="webdav_error_request">Yêu cầu WebDAV không thành công.</string>
+    <string name="webdav_error_sync">Đồng bộ hóa WebDAV không thành công. Hãy thử lại sau.</string>
+    <string name="webdav_error_with_details">%1$s (%2$s)</string>
+    <string name="webdav_trust_self_signed">Tin tưởng chứng chỉ tự ký (không an toàn)</string>
+    <string name="webdav_error_host">Không thể giải quyết địa chỉ máy chủ WebDAV. Kiểm tra địa chỉ và kết nối mạng của bạn.</string>
+    <string name="webdav_error_connection">Không thể kết nối với máy chủ WebDAV. Kiểm tra địa chỉ máy chủ và cổng.</string>
+    <string name="webdav_error_route">Máy chủ WebDAV không thể truy cập được. Kiểm tra kết nối mạng của bạn.</string>
+    <string name="webdav_error_timeout">Yêu cầu WebDAV đã hết thời gian chờ. Hãy thử lại sau.</string>
+    <string name="webdav_error_socket">Kết nối WebDAV không thành công. Hãy kiểm tra mạng của bạn và thử lại.</string>
+    <string name="webdav_error_eof">Kết nối WebDAV kết thúc bất ngờ. Hãy thử lại sau.</string>
+    <string name="webdav_error_certificate">Không thể xác minh chứng chỉ máy chủ WebDAV. Kiểm tra địa chỉ máy chủ và chứng chỉ.</string>
+    <string name="webdav_error_tls">Kết nối an toàn tới máy chủ WebDAV không thành công. Kiểm tra cài đặt TLS mạng và máy chủ của bạn.</string>
+    <string name="webdav_error_401">Xác thực WebDAV không thành công. Kiểm tra tên người dùng và mật khẩu của bạn.</string>
+    <string name="webdav_error_403">Truy cập WebDAV bị từ chối. Kiểm tra quyền của thư mục.</string>
+    <string name="webdav_error_404">Không tìm thấy tài nguyên WebDAV. Kiểm tra địa chỉ và đường dẫn máy chủ.</string>
+    <string name="webdav_error_405">Máy chủ không cho phép hoạt động WebDAV này. Kiểm tra địa chỉ máy chủ.</string>
+    <string name="webdav_error_407">Máy chủ proxy yêu cầu xác thực.</string>
+    <string name="webdav_error_413">Tệp vượt quá giới hạn tải lên WebDAV.</string>
+    <string name="webdav_bookmark_locked">Dấu trang trên đám mây đã bị khóa. Hãy thử lại sau 15 phút.</string>
+    <string name="webdav_bookmark_lock_unknown_age">Máy chủ không cung cấp thời gian sửa đổi hợp lệ cho bookmarks.html.lock. Chỉ xóa tệp này sau khi xác nhận rằng không có thiết bị nào đang đồng bộ hóa dấu trang.</string>
+    <string name="webdav_error_423">Tài nguyên WebDAV bị khóa. Hãy thử lại sau.</string>
+    <string name="webdav_error_429">Quá nhiều yêu cầu WebDAV. Hãy thử lại sau.</string>
+    <string name="webdav_error_503">Dịch vụ WebDAV tạm thời không khả dụng. Hãy thử lại sau.</string>
+    <string name="webdav_error_507">Không đủ dung lượng lưu trữ trên máy chủ WebDAV.</string>
     <string name="password_unchanged">Mật khẩu (Không đổi)</string>
     <string name="enable_video_player_gestures">Bật cử chỉ trình phát video</string>
     <string name="enable_video_player_gestures_description">Cho phép vuốt để điều chỉnh tiến độ video, độ sáng màn hình, âm lượng thiết bị khi phát video toàn màn hình nếu được hỗ trợ</string>
@@ -695,9 +730,18 @@
     <string name="request_to_download_full_script">Script chưa đầy đủ và không hoạt động, bạn có muốn tải bản đầy đủ không?</string>
     <string name="data_app_cache">Bộ nhớ đệm ứng dụng</string>
     <string name="sync_manually">Đồng bộ thủ công</string>
+    <string name="migration_guide">Hướng dẫn chuyển</string>
+    <string name="cloud_migration_notice">Via Cloud sẽ ngừng hoạt động vào ngày 31 tháng 1 năm 2027.\n\nKhi các cuộc tấn công mạng do AI hỗ trợ ngày càng thường xuyên, việc duy trì dịch vụ càng trở nên khó khăn hơn. Sau khi cân nhắc kỹ lưỡng, chúng tôi đã đưa ra quyết định khó khăn là đóng cửa nó. Chúng tôi tin rằng đây là một bước có trách nhiệm để bảo vệ dữ liệu của bạn. Nó cũng sẽ cho phép chúng tôi tập trung hơn vào việc cải thiện các tính năng của Via và giúp ứng dụng dễ sử dụng hơn.\n\nĐể đồng bộ hóa ổn định và đáng tin cậy hơn trên các thiết bị, bạn có thể chuyển sang WebDAV. Nó hỗ trợ đồng bộ hóa tự động và cho phép bạn đồng bộ hóa nhiều loại dữ liệu hơn.\n\nCảm ơn bạn đã tiếp tục hỗ trợ Via. Để tránh mất bất kỳ dữ liệu nào, vui lòng chọn máy chủ của bạn bên dưới và tải xuống dấu trang của bạn trước khi dịch vụ ngừng hoạt động:</string>
     <string name="sync_push_description">Ghi đè dữ liệu từ xa bằng dữ liệu cục bộ</string>
     <string name="sync_push_confirm">Bạn có chắc chắn muốn ghi đè dữ liệu từ xa bằng dữ liệu cục bộ không?</string>
     <string name="sync_pull_description">Ghi đè dữ liệu cục bộ bằng dữ liệu từ xa</string>
+    <string name="bookmark_conflict_title">Xung đột dấu trang</string>
+    <string name="bookmark_conflict">Chọn một phiên bản dữ liệu. Cập nhật lần cuối trên đám mây: %1$s.</string>
+    <string name="unknown">Không xác định</string>
+    <string name="bookmark_conflict_changed">Dấu trang đã thay đổi kể từ khi phát hiện xung đột này. Đồng bộ hóa lại để xem lại những thay đổi mới nhất.</string>
+    <string name="bookmark_use_cloud">Đám mây</string>
+    <string name="bookmark_use_local">Trên máy</string>
+    <string name="bookmarks_updated">Đã cập nhật dấu trang</string>
     <string name="sync_pull_confirm">Bạn có chắc chắn muốn ghi đè dữ liệu cục bộ bằng dữ liệu từ xa không?</string>
     <string name="mark_as_ad_expand">Mở rộng</string>
     <string name="mark_as_ad_shrink">Thu nhỏ</string>
@@ -822,6 +866,9 @@
     <string name="disable_webrtc">Tắt WebRTC</string>
     <string name="lock">Khóa</string>
     <string name="unlock">Mở khóa</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="other">%1$d mục đã chọn sẽ bị xóa.</item>
+    </plurals>
     <string name="pip">Hình trong hình (PiP)</string>
     <string name="game_mode">Chế độ trò chơi</string>
     <string name="game_mode_on">Chế độ trò chơi đang bật, nhấn phím quay lại hai lần để thoát</string>
@@ -829,8 +876,6 @@
     <string name="show_details">Hiện chi tiết</string>
     <string name="hide_details">Ẩn chi tiết</string>
     <plurals name="items">
-        <item quantity="zero">0 mục</item>
-        <item quantity="one">1 mục</item>
         <item quantity="other">%d mục</item>
     </plurals>
     <string name="no_images">Không có hình ảnh</string>
@@ -863,10 +908,9 @@
     <string name="toolbar">Thanh công cụ</string>
     <string name="user_agent_in_desktop_mode">User-agent ở chế độ máy tính</string>
     <string name="operation_opendownloads">Mở mục tải xuống</string>
+    <string name="closed_tabs">Các tab đã đóng</string>
     <string name="closed_tab">Đã đóng %1$s</string>
     <plurals name="tabs_closed">
-        <item quantity="zero">Đã đóng 0 tab</item>
-        <item quantity="one">Đã đóng 1 tab</item>
         <item quantity="other">Đã đóng %d tab</item>
     </plurals>
     <string name="find">Tìm</string>
@@ -920,6 +964,8 @@
     <string name="font">Phông chữ</string>
     <string name="unable_to_add_font">Không thể thêm phông chữ, mã lỗi: %1$d</string>
     <string name="export_thread">Xuất cuộc trò chuyện</string>
+    <string name="hide_password">Ẩn mật khẩu</string>
+    <string name="show_password">Hiển thị mật khẩu</string>
     <string name="password_manager">Trình quản lý mật khẩu</string>
     <string name="offer_to_save_passwords">Đề nghị lưu mật khẩu</string>
     <string name="sites_that_never_save_passwords">Các trang không bao giờ lưu mật khẩu</string>
@@ -996,6 +1042,7 @@
     <string name="translation_paused">Đã tạm dừng dịch sau 5 lần yêu cầu HTTP thất bại liên tiếp. Tác vụ vẫn được giữ; nhấn \"Dịch\" để tiếp tục.</string>
     <string name="open_translation_settings">Mở cài đặt dịch thuật</string>
     <string name="translation_settings">Cài đặt dịch thuật</string>
+    <string name="translation_invalid_response">Phản hồi không hợp lệ từ nhà cung cấp dịch vụ</string>
     <string name="translation_provider_test_idle">Kiểm tra kết nối nhà cung cấp dịch thuật</string>
     <string name="translation_provider_test_testing">Đang kiểm tra kết nối nhà cung cấp dịch thuật</string>
     <string name="translation_provider_test_success">Nhà cung cấp dịch thuật khả dụng; nhấn để kiểm tra lại</string>
